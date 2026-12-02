@@ -832,7 +832,7 @@
 },
 "brevard|2000576|260358": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2000576",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2000576"
 },
@@ -1180,7 +1180,7 @@
 },
 "brevard|2624207|260422": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2624207",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2624207"
 },
@@ -1210,7 +1210,7 @@
 },
 "brevard|2712878|260323": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2712878",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2712878"
 },
@@ -1270,7 +1270,7 @@
 },
 "brevard|2742939|260371": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2742939",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2742939"
 },
@@ -1372,7 +1372,7 @@
 },
 "brevard|2835885|260337": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2835885",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2835885"
 },
@@ -1414,7 +1414,7 @@
 },
 "brevard|2848055|260413": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2848055",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2848055"
 },
@@ -1600,13 +1600,13 @@
 },
 "brevard|2949546|260472": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2949546",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2949546"
 },
 "brevard|2951109|260481": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2951109",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2951109"
 },
@@ -1642,7 +1642,7 @@
 },
 "brevard|3004355|260394": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/3004355",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/3004355"
 },
@@ -13176,7 +13176,7 @@
 },
 "gilchrist|150816-02200000-0090|26-0016-TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=15-08-16-0220-0000-0090",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=15-08-16-0220-0000-0090"
 },
@@ -13243,7 +13243,7 @@
 },
 "gilchrist|240816-08920000-0130|26-0015-TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=24-08-16-0892-0000-0130",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=24-08-16-0892-0000-0130"
 },
@@ -13367,19 +13367,19 @@
 },
 "hendry|1 29 43 17 040 0000-006.0|25-146": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
 "hendry|1 29 43 27 010 0001-012.2|25-140": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
 "hendry|1 29 43 27 010 0002-011.0|25-141": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
@@ -13391,7 +13391,7 @@
 },
 "hendry|1 29 43 27 010 00D2-007.0|25-151": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
@@ -13421,7 +13421,7 @@
 },
 "hendry|1 32 44 25 A00 0115.0100|25-137": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
@@ -13445,7 +13445,7 @@
 },
 "hendry|1 34 43 21 010 0005-019.0|25-148": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
@@ -13463,7 +13463,7 @@
 },
 "hendry|2 29 43 02 670 000G-002.1|25-160": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
@@ -13475,7 +13475,7 @@
 },
 "hendry|3 34 43 01 010 0191-004.0|25-162": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
@@ -13487,13 +13487,13 @@
 },
 "hendry|4 29 43 10 040 2166-004.0|25-170": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
 "hendry|4 29 43 10 060 000E-001.2|25-171": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
@@ -14238,7 +14238,7 @@
 }
 },
 "hernando|01428734|2026-146TD": {
-"fetched_at": "2026-11-02T11:43:18+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "mailing_address": "2050 CENTER AVE STE 440 FORT LEE NJ 07024-4934",
 "ok": true,
 "owner_name": "ROYAL PALM BCH COLONY LTD PARTNERSHIP 2050 CENTER AVE STE 440 FORT LEE NJ 07024-4934",
@@ -19047,7 +19047,7 @@
 },
 "indianriver|32392100003012000009.0|2026-0068TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1109&LayerID=27655&PageTypeID=4&PageID=11279&Q=1438314085&KeyValue=32392100003012000009.0",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1109&LayerID=27655&PageTypeID=4&PageID=11279&Q=1438314085&KeyValue=32392100003012000009.0"
 },
@@ -19065,7 +19065,7 @@
 },
 "indianriver|32392300003001000026.0|2026-0067TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1109&LayerID=27655&PageTypeID=4&PageID=11279&Q=1438314085&KeyValue=32392300003001000026.0",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1109&LayerID=27655&PageTypeID=4&PageID=11279&Q=1438314085&KeyValue=32392300003001000026.0"
 },
@@ -19143,7 +19143,7 @@
 },
 "indianriver|33392600001014000001.0|2026-0069TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1109&LayerID=27655&PageTypeID=4&PageID=11279&Q=1438314085&KeyValue=33392600001014000001.0",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1109&LayerID=27655&PageTypeID=4&PageID=11279&Q=1438314085&KeyValue=33392600001014000001.0"
 },
@@ -19685,7 +19685,7 @@
 },
 "jackson|02-2N-11-0086-1120-0130|2071 OF 2019": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=02-2N-11-0086-1120-0130",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=02-2N-11-0086-1120-0130"
 },
@@ -20320,7 +20320,7 @@
 },
 "lake|05-24-25-000300003700|02322-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-02T11:43:18+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "18305 BISCAYNE BLVD STE 400 AVENTURA, FL 33160 Update Mailing Address",
 "ok": true,
@@ -20479,6 +20479,15 @@
 "ok": true,
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=11-19-26-010004301400"
+},
+"lake|11-22-25-100000001100|02093-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-02T14:23:43+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "10718 LAKE MINNEOLA SHORES CLERMONT, FL 34711 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=11-22-25-100000001100"
 },
 "lake|11-22-26-040000030100|03261-2024": {
 "assessed_value": "Taxable Value",
@@ -38459,7 +38468,7 @@
 },
 "nassau|29-2N-28-0000-0001-0040|452026XX000022TDAXYX": {
 "error": "HTTPSConnectionPool(host='maps.nassauflpa.com', port=443): Max retries exceeded with url: /NassauDetails/ParcelSearchResults.html?PIN=29-2N-28-0000-0001-0040 (Caused by SSLError(SSLCertVerificationErr",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://maps.nassauflpa.com/NassauDetails/ParcelSearchResults.html?PIN=29-2N-28-0000-0001-0040"
 },
@@ -41305,7 +41314,7 @@
 },
 "osceola|122730495000010061|23312022": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=122730495000010061",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=122730495000010061"
 },
@@ -58884,7 +58893,7 @@
 },
 "santarosa|01-1N-28-0000-00418-0000|2026260": {
 "error": "HTTPConnectionPool(host='srcpa.gov', port=80): Max retries exceeded with url: /Parcel/Index2?parcel=01-1N-28-0000-00418-0000 (Caused by ConnectTimeoutError(<HTTPConnection(host='srcpa.gov', port=80) a",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "http://srcpa.gov/Parcel/Index2?parcel=01-1N-28-0000-00418-0000"
 },
@@ -58914,7 +58923,7 @@
 },
 "santarosa|05-1N-27-0000-00150-0000|2026232": {
 "error": "HTTPConnectionPool(host='srcpa.gov', port=80): Max retries exceeded with url: /Parcel/Index2?parcel=05-1N-27-0000-00150-0000 (Caused by ConnectTimeoutError(<HTTPConnection(host='srcpa.gov', port=80) a",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "http://srcpa.gov/Parcel/Index2?parcel=05-1N-27-0000-00150-0000"
 },
@@ -58976,7 +58985,7 @@
 },
 "santarosa|10-1N-28-3040-00400-0030|2026261": {
 "error": "HTTPConnectionPool(host='srcpa.gov', port=80): Max retries exceeded with url: /Parcel/Index2?parcel=10-1N-28-3040-00400-0030 (Caused by ConnectTimeoutError(<HTTPConnection(host='srcpa.gov', port=80) a",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "http://srcpa.gov/Parcel/Index2?parcel=10-1N-28-3040-00400-0030"
 },
@@ -58994,13 +59003,13 @@
 },
 "santarosa|15-1N-29-1290-00C00-0040|2026253": {
 "error": "HTTPConnectionPool(host='srcpa.gov', port=80): Max retries exceeded with url: /Parcel/Index2?parcel=15-1N-29-1290-00C00-0040 (Caused by ConnectTimeoutError(<HTTPConnection(host='srcpa.gov', port=80) a",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "http://srcpa.gov/Parcel/Index2?parcel=15-1N-29-1290-00C00-0040"
 },
 "santarosa|16-2N-28-0000-04501-0000|2026236": {
 "error": "HTTPConnectionPool(host='srcpa.gov', port=80): Max retries exceeded with url: /Parcel/Index2?parcel=16-2N-28-0000-04501-0000 (Caused by ConnectTimeoutError(<HTTPConnection(host='srcpa.gov', port=80) a",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "http://srcpa.gov/Parcel/Index2?parcel=16-2N-28-0000-04501-0000"
 },
@@ -59060,7 +59069,7 @@
 },
 "santarosa|22-5N-28-0000-01309-0000|2026259": {
 "error": "HTTPConnectionPool(host='srcpa.gov', port=80): Max retries exceeded with url: /Parcel/Index2?parcel=22-5N-28-0000-01309-0000 (Caused by ConnectTimeoutError(<HTTPConnection(host='srcpa.gov', port=80) a",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "http://srcpa.gov/Parcel/Index2?parcel=22-5N-28-0000-01309-0000"
 },
@@ -59072,7 +59081,7 @@
 },
 "santarosa|24-3N-30-0000-00903-0000|2026254": {
 "error": "HTTPConnectionPool(host='srcpa.gov', port=80): Max retries exceeded with url: /Parcel/Index2?parcel=24-3N-30-0000-00903-0000 (Caused by ConnectTimeoutError(<HTTPConnection(host='srcpa.gov', port=80) a",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "http://srcpa.gov/Parcel/Index2?parcel=24-3N-30-0000-00903-0000"
 },
@@ -59120,7 +59129,7 @@
 },
 "santarosa|40-1N-28-0090-22500-0090|2026224": {
 "error": "HTTPConnectionPool(host='srcpa.gov', port=80): Max retries exceeded with url: /Parcel/Index2?parcel=40-1N-28-0090-22500-0090 (Caused by ConnectTimeoutError(<HTTPConnection(host='srcpa.gov', port=80) a",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "http://srcpa.gov/Parcel/Index2?parcel=40-1N-28-0090-22500-0090"
 },
@@ -59210,13 +59219,13 @@
 },
 "santarosa|40-1N-28-0090-63700-0100|2026221": {
 "error": "HTTPConnectionPool(host='srcpa.gov', port=80): Max retries exceeded with url: /Parcel/Index2?parcel=40-1N-28-0090-63700-0100 (Caused by ConnectTimeoutError(<HTTPConnection(host='srcpa.gov', port=80) a",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "http://srcpa.gov/Parcel/Index2?parcel=40-1N-28-0090-63700-0100"
 },
 "santarosa|40-1N-28-0090-63700-0110|2026258": {
 "error": "HTTPConnectionPool(host='srcpa.gov', port=80): Max retries exceeded with url: /Parcel/Index2?parcel=40-1N-28-0090-63700-0110 (Caused by ConnectTimeoutError(<HTTPConnection(host='srcpa.gov', port=80) a",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "http://srcpa.gov/Parcel/Index2?parcel=40-1N-28-0090-63700-0110"
 },
@@ -62831,13 +62840,13 @@
 },
 "walton|15-3N-20-28070-026-0060|2026-0137TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=15-3N-20-28070-026-0060",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=15-3N-20-28070-026-0060"
 },
 "walton|18-3N-20-28130-002-0130|2026-0138TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=18-3N-20-28130-002-0130",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=18-3N-20-28130-002-0130"
 },
@@ -62855,7 +62864,7 @@
 },
 "walton|25-3N-19-19330-000-0017|2026-0135TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=25-3N-19-19330-000-0017",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=25-3N-19-19330-000-0017"
 },
@@ -62873,7 +62882,7 @@
 },
 "walton|30-3N-18-10000-027-0130|2026-0128TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=30-3N-18-10000-027-0130",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=30-3N-18-10000-027-0130"
 },
@@ -62891,7 +62900,7 @@
 },
 "walton|33-6N-20-31010-000-0500|2026-0133TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=33-6N-20-31010-000-0500",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=33-6N-20-31010-000-0500"
 },
@@ -62903,7 +62912,7 @@
 },
 "walton|36-4N-20-29000-015-0000|2026-0139TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=36-4N-20-29000-015-0000",
-"fetched_at": "2026-11-25T13:30:03+00:00",
+"fetched_at": "2026-12-02T14:23:43+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=36-4N-20-29000-015-0000"
 },
