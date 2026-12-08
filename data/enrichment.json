@@ -6125,17 +6125,35 @@
 "source": "reportall"
 }
 },
+"clay|210823-002366-000-00|2026-0117TD": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-002366-000-00",
+"fetched_at": "2026-12-08T14:20:44+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-002366-000-00"
+},
 "clay|210823-002384-000-00|2026-0113TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-002384-000-00",
 "fetched_at": "2026-12-01T21:42:42+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-002384-000-00"
 },
+"clay|210823-003176-000-00|2026-0116TD": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-003176-000-00",
+"fetched_at": "2026-12-08T14:20:44+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-003176-000-00"
+},
 "clay|210823-003514-000-00|2026-0110TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-003514-000-00",
 "fetched_at": "2026-12-01T14:23:32+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-003514-000-00"
+},
+"clay|210823-004184-000-00|2026-0114TD": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-004184-000-00",
+"fetched_at": "2026-12-08T14:20:44+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-004184-000-00"
 },
 "clay|210823-004592-000-00|2026-0108TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-004592-000-00",
@@ -61482,6 +61500,18 @@
 },
 "url": "https://www.suwanneepa.com/gis/"
 },
+"suwannee|10785000290|4669": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-08T14:20:44+00:00",
+"ok": false,
+"url": "https://www.suwanneepa.com/gis/"
+},
+"suwannee|10978001000|4804": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-08T14:20:44+00:00",
+"ok": false,
+"url": "https://www.suwanneepa.com/gis/"
+},
 "suwannee|11189000000|4802": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-09-28T16:22:54+00:00",
@@ -61503,6 +61533,12 @@
 "suwannee|11666000116|4718": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-10-06T11:00:40+00:00",
+"ok": false,
+"url": "https://www.suwanneepa.com/gis/"
+},
+"suwannee|11895000030|4670": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-08T14:20:44+00:00",
 "ok": false,
 "url": "https://www.suwanneepa.com/gis/"
 },
