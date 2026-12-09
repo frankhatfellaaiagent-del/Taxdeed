@@ -832,7 +832,7 @@
 },
 "brevard|2000576|260358": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2000576",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2000576"
 },
@@ -1288,7 +1288,7 @@
 },
 "brevard|2624207|260422": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2624207",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2624207"
 },
@@ -1330,7 +1330,7 @@
 },
 "brevard|2712878|260323": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2712878",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2712878"
 },
@@ -1504,7 +1504,7 @@
 },
 "brevard|2835885|260337": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2835885",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2835885"
 },
@@ -1546,7 +1546,7 @@
 },
 "brevard|2848055|260413": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2848055",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2848055"
 },
@@ -1732,13 +1732,13 @@
 },
 "brevard|2949546|260472": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2949546",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2949546"
 },
 "brevard|2951109|260481": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2951109",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2951109"
 },
@@ -4740,6 +4740,24 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1028868&jur=19&LMparent=20"
 },
+"citrus|1040531|2026-0411TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "33960 GOLDEN CROWN WAY",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1040531&jur=19&LMparent=20"
+},
+"citrus|1041996|2026-0401TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "141 REVERE DR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1041996&jur=19&LMparent=20"
+},
 "citrus|1053731|2026-0270TD": {
 "fetched_at": "2026-11-11T11:34:18+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -4748,6 +4766,15 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1053731&jur=19&LMparent=20"
+},
+"citrus|1054419|2026-0390TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "274 FATHON LOOP APT 143",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1054419&jur=19&LMparent=20"
 },
 "citrus|1055342|2026-0191TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
@@ -4758,6 +4785,15 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1055342&jur=19&LMparent=20"
 },
+"citrus|1063051|2026-0359TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "3651 N HIAWATHA TER",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1063051&jur=19&LMparent=20"
+},
 "citrus|1073081|2026-0301TD": {
 "fetched_at": "2026-11-11T11:34:18+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -4766,6 +4802,15 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1073081&jur=19&LMparent=20"
+},
+"citrus|1078199|2026-0351TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "16851 JEFFERSON HWY STE 9A",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1078199&jur=19&LMparent=20"
 },
 "citrus|1088364|2026-0193TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
@@ -4920,6 +4965,15 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1234263&jur=19&LMparent=20"
 },
+"citrus|1249180|2026-0370TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "PO BOX 226",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1249180&jur=19&LMparent=20"
+},
 "citrus|1256674|2026-0328TD": {
 "fetched_at": "2026-11-11T11:34:18+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -4992,6 +5046,96 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1298393&jur=19&LMparent=20"
 },
+"citrus|1303826|2026-0384TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "2607 JEROME AVE APT 24",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1303826&jur=19&LMparent=20"
+},
+"citrus|1311250|2026-0368TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "6811 CARRIAGE HILLS DR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1311250&jur=19&LMparent=20"
+},
+"citrus|1314232|2026-0376TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "103 E 97TH ST APT 3W",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1314232&jur=19&LMparent=20"
+},
+"citrus|1321115|2026-0344TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "6 JASMINE CIR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1321115&jur=19&LMparent=20"
+},
+"citrus|1322600|2026-0347TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "613 PERRY AVE",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1322600&jur=19&LMparent=20"
+},
+"citrus|1335019|2026-0409TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "6 WESTBURY LN",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1335019&jur=19&LMparent=20"
+},
+"citrus|1344841|2026-0348TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "69 CARRIAGE DR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1344841&jur=19&LMparent=20"
+},
+"citrus|1350212|2026-0345TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "BOX 0843",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1350212&jur=19&LMparent=20"
+},
+"citrus|1351138|2026-0417TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "11 S FAIRVIEW ST",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1351138&jur=19&LMparent=20"
+},
+"citrus|1361869|2026-0352TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "815 SILVER LAKE RD",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1361869&jur=19&LMparent=20"
+},
 "citrus|1365244|2026-0335TD": {
 "fetched_at": "2026-11-11T11:34:18+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5001,6 +5145,24 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1365244&jur=19&LMparent=20"
 },
+"citrus|1366186|2026-0402TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "946 RED FIR RD",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1366186&jur=19&LMparent=20"
+},
+"citrus|1366429|2026-0353TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "13210 W 21ST ST",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1366429&jur=19&LMparent=20"
+},
 "citrus|1374529|2026-0337TD": {
 "fetched_at": "2026-11-11T11:34:18+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5009,6 +5171,15 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1374529&jur=19&LMparent=20"
+},
+"citrus|1380791|2026-0354TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "29 DOE DR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1380791&jur=19&LMparent=20"
 },
 "citrus|1380847|2026-0218TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
@@ -5028,6 +5199,24 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1382122&jur=19&LMparent=20"
 },
+"citrus|1383676|2026-0377TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "PO BOX 834",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1383676&jur=19&LMparent=20"
+},
+"citrus|1385008|2026-0355TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "5491 PINE FOREST CIR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1385008&jur=19&LMparent=20"
+},
 "citrus|1390796|2026-0318TD": {
 "fetched_at": "2026-11-11T11:34:18+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5037,6 +5226,33 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1390796&jur=19&LMparent=20"
 },
+"citrus|1391440|2026-0410TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "234 VANDERWALKER RD",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1391440&jur=19&LMparent=20"
+},
+"citrus|1391458|2026-0427TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "76 STONECROP CIR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1391458&jur=19&LMparent=20"
+},
+"citrus|1391466|2026-0426TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "76 STONECROP CIR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1391466&jur=19&LMparent=20"
+},
 "citrus|1393884|2026-0235TD": {
 "fetched_at": "2026-11-01T11:05:14+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5045,6 +5261,69 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1393884&jur=19&LMparent=20"
+},
+"citrus|1396620|2026-0356TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "1302 3975 GRAND PARK DR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1396620&jur=19&LMparent=20"
+},
+"citrus|1409446|2026-0378TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "1117 CAMEO CIR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1409446&jur=19&LMparent=20"
+},
+"citrus|1411441|2026-0372TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "8100 S CRANDON 1",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1411441&jur=19&LMparent=20"
+},
+"citrus|1419000|2026-0389TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "PO BOX 164",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1419000&jur=19&LMparent=20"
+},
+"citrus|1422728|2026-0391TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "401 TALIA CIR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1422728&jur=19&LMparent=20"
+},
+"citrus|1428831|2026-0360TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "8793 16TH AVE",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1428831&jur=19&LMparent=20"
+},
+"citrus|1431590|2026-0361TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "51 CHIPPENHAM DR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1431590&jur=19&LMparent=20"
 },
 "citrus|1434351|2026-0259TD": {
 "fetched_at": "2026-10-01T10:50:35+00:00",
@@ -5154,6 +5433,24 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1545480&jur=19&LMparent=20"
 },
+"citrus|1547555|2026-0362TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "1533 SW WATERFALL CT",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1547555&jur=19&LMparent=20"
+},
+"citrus|1549809|2026-0350TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "7 MIDDLESEX DRIVE",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1549809&jur=19&LMparent=20"
+},
 "citrus|1577977|2026-0221TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5198,6 +5495,15 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1607108&jur=19&LMparent=20"
+},
+"citrus|1639361|2026-0403TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "9707 DUBLIN CT",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1639361&jur=19&LMparent=20"
 },
 "citrus|1651531|2026-0171TD": {
 "fetched_at": "2026-08-28T02:16:31+00:00",
@@ -5279,6 +5585,15 @@
 "source": "reportall"
 }
 },
+"citrus|1659884|2026-0412TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "18305 BISCAYNE BLVD STE 400",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1659884&jur=19&LMparent=20"
+},
 "citrus|1660033|2026-0164TD": {
 "fetched_at": "2026-08-28T02:16:31+00:00",
 "geom_backfilled_at": "2026-08-28T02:16:31+00:00",
@@ -5359,6 +5674,105 @@
 "source": "reportall"
 }
 },
+"citrus|1683505|2026-0393TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "130 W 11TH ST",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1683505&jur=19&LMparent=20"
+},
+"citrus|1683513|2026-0404TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "130 W 11TH ST",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1683513&jur=19&LMparent=20"
+},
+"citrus|1684994|2026-0405TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "783 AVENUE C",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1684994&jur=19&LMparent=20"
+},
+"citrus|1685052|2026-0400TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "783 AVENUE C",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1685052&jur=19&LMparent=20"
+},
+"citrus|1685061|2026-0413TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "783 AVENUE C",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1685061&jur=19&LMparent=20"
+},
+"citrus|1685095|2026-0406TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "783 AVENUE C",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1685095&jur=19&LMparent=20"
+},
+"citrus|1687306|2026-0407TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "W CANTON ST 104",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1687306&jur=19&LMparent=20"
+},
+"citrus|1687314|2026-0397TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "W CANTON ST 104",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1687314&jur=19&LMparent=20"
+},
+"citrus|1687322|2026-0398TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "W CANTON ST 104",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1687322&jur=19&LMparent=20"
+},
+"citrus|1687331|2026-0394TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "W CANTON ST 104",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1687331&jur=19&LMparent=20"
+},
+"citrus|1689970|2026-0396TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "719 FLEMISH CT",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1689970&jur=19&LMparent=20"
+},
 "citrus|1696399|2026-0276TD": {
 "fetched_at": "2026-11-11T11:34:18+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5429,6 +5843,24 @@
 "source": "reportall"
 }
 },
+"citrus|1771749|2026-0395TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "94 20 86TH RD",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1771749&jur=19&LMparent=20"
+},
+"citrus|1774195|2026-0414TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "705 PINEAIRE ST",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1774195&jur=19&LMparent=20"
+},
 "citrus|1776511|2026-0159TD": {
 "fetched_at": "2026-08-28T02:16:31+00:00",
 "geom_backfilled_at": "2026-08-28T02:16:31+00:00",
@@ -5453,6 +5885,15 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1777194&jur=19&LMparent=20"
+},
+"citrus|1777411|2026-0415TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "644 BOHEMIA PKWY",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1777411&jur=19&LMparent=20"
 },
 "citrus|1779251|2026-0178TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
@@ -5498,6 +5939,24 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1849110&jur=19&LMparent=20"
+},
+"citrus|1854792|2026-0374TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "8182 E ORANGE AVE",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1854792&jur=19&LMparent=20"
+},
+"citrus|1873231|2026-0375TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "9607 E SOUTHGATE DR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1873231&jur=19&LMparent=20"
 },
 "citrus|1883156|2026-0298TD": {
 "fetched_at": "2026-11-11T11:34:18+00:00",
@@ -5553,6 +6012,24 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=1995922&jur=19&LMparent=20"
 },
+"citrus|2013010|2026-0418TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "13192 DASHCO WAY",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2013010&jur=19&LMparent=20"
+},
+"citrus|2015462|2026-0419TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "15 BARBARA CT",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2015462&jur=19&LMparent=20"
+},
 "citrus|2020342|2026-0212TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5562,6 +6039,15 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2020342&jur=19&LMparent=20"
 },
+"citrus|2022167|2026-0422TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "1221 N ST RD 7",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2022167&jur=19&LMparent=20"
+},
 "citrus|2024887|2026-0209TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5570,6 +6056,24 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2024887&jur=19&LMparent=20"
+},
+"citrus|2034637|2026-0420TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "6958 S SORRELL AVE",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2034637&jur=19&LMparent=20"
+},
+"citrus|2035307|2026-0365TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "59 LINDEN AVE",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2035307&jur=19&LMparent=20"
 },
 "citrus|2038357|2026-0180TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
@@ -5616,6 +6120,15 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2064706&jur=19&LMparent=20"
 },
+"citrus|2071656|2026-0416TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "22 HOMESTEAD AVE",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2071656&jur=19&LMparent=20"
+},
 "citrus|2071974|2026-0237TD": {
 "fetched_at": "2026-11-01T11:05:14+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5643,6 +6156,15 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2089016&jur=19&LMparent=20"
 },
+"citrus|2113928|2026-0363TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "1312 E 52ND ST",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2113928&jur=19&LMparent=20"
+},
 "citrus|2121874|2026-0189TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5651,6 +6173,15 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2121874&jur=19&LMparent=20"
+},
+"citrus|2125021|2026-0367TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "438 BEACH 40TH ST APR 8H",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2125021&jur=19&LMparent=20"
 },
 "citrus|2133074|2026-0183TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
@@ -5670,6 +6201,15 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2134593&jur=19&LMparent=20"
 },
+"citrus|2147962|2026-0379TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "1695 WOODLAND AVE",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2147962&jur=19&LMparent=20"
+},
 "citrus|2165138|2026-0282TD": {
 "fetched_at": "2026-11-11T11:34:18+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5687,6 +6227,15 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2169711&jur=19&LMparent=20"
+},
+"citrus|2176971|2026-0380TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "BLOCK 12A PROVIDENT CENTRE",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2176971&jur=19&LMparent=20"
 },
 "citrus|2185481|2026-0185TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
@@ -5877,6 +6426,15 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2490209&jur=19&LMparent=20"
 },
+"citrus|2498072|2026-0423TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "116 SHERBURN RD",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2498072&jur=19&LMparent=20"
+},
 "citrus|2498439|2026-0228TD": {
 "fetched_at": "2026-11-01T11:05:14+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5931,6 +6489,15 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2567902&jur=19&LMparent=20"
 },
+"citrus|2629525|2026-0381TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "4923 A WOODRIDGE DR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2629525&jur=19&LMparent=20"
+},
 "citrus|2677058|2026-0214TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -5948,6 +6515,15 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2797169&jur=19&LMparent=20"
+},
+"citrus|2908009|2026-0425TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "9550 W SAHARA AVE",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=2908009&jur=19&LMparent=20"
 },
 "citrus|2956429|2026-0343TD": {
 "fetched_at": "2026-11-11T11:34:18+00:00",
@@ -5994,6 +6570,15 @@
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=3129859&jur=19&LMparent=20"
 },
+"citrus|3211440|2026-0369TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "415 BROADWAY GREENLAWN RD",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=3211440&jur=19&LMparent=20"
+},
 "citrus|3220074|2026-0224TD": {
 "fetched_at": "2026-10-01T10:50:35+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -6002,6 +6587,15 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=3220074&jur=19&LMparent=20"
+},
+"citrus|3228304|2026-0382TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "120D SOLAR DR",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=3228304&jur=19&LMparent=20"
 },
 "citrus|3229882|2026-0272TD": {
 "fetched_at": "2026-11-11T11:34:18+00:00",
@@ -6037,6 +6631,24 @@
 "source": "reportall"
 }
 },
+"citrus|3280508|2026-0383TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "3400 NE 192ND ST UNIT 1401",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=3280508&jur=19&LMparent=20"
+},
+"citrus|3280510|2026-0386TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "3400 NE 192ND ST UNIT 1401",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=3280510&jur=19&LMparent=20"
+},
 "citrus|3425525|2026-0217TD": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
 "just_value": "Non-Sch. Assessed",
@@ -6045,6 +6657,15 @@
 "owner_name": "Address Search",
 "property_use": "Type",
 "url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=3425525&jur=19&LMparent=20"
+},
+"citrus|3439475|2026-0421TD": {
+"fetched_at": "2026-12-09T17:19:27+00:00",
+"just_value": "Non-Sch. Assessed",
+"mailing_address": "9456 N PERSEUS TER",
+"ok": true,
+"owner_name": "Address Search",
+"property_use": "Type",
+"url": "http://www.citruspa.org/_Web/datalets/datalet.aspx?mode=profileall&UseSearch=no&pin=3439475&jur=19&LMparent=20"
 },
 "citrus|3474021|2026-0307TD": {
 "fetched_at": "2026-11-11T11:34:18+00:00",
@@ -13322,7 +13943,7 @@
 },
 "gilchrist|150816-02200000-0090|26-0016-TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=15-08-16-0220-0000-0090",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=15-08-16-0220-0000-0090"
 },
@@ -13389,7 +14010,7 @@
 },
 "gilchrist|240816-08920000-0130|26-0015-TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=24-08-16-0892-0000-0130",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=24-08-16-0892-0000-0130"
 },
@@ -13519,7 +14140,7 @@
 },
 "hendry|1 29 43 27 010 0001-012.2|25-140": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
@@ -13537,7 +14158,7 @@
 },
 "hendry|1 29 43 27 010 00D2-007.0|25-151": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
@@ -13567,7 +14188,7 @@
 },
 "hendry|1 32 44 25 A00 0115.0100|25-137": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
@@ -13609,7 +14230,7 @@
 },
 "hendry|2 29 43 02 670 000G-002.1|25-160": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
@@ -13633,7 +14254,7 @@
 },
 "hendry|4 29 43 10 040 2166-004.0|25-170": {
 "error": "403 Client Error: Forbidden for url: https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://beacon.schneidercorp.com/Application.aspx?AppID=1105&LayerID=27399&PageTypeID=2&PageID=11144"
 },
@@ -19936,7 +20557,7 @@
 },
 "jackson|02-2N-11-0086-1120-0130|2071 OF 2019": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=02-2N-11-0086-1120-0130",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=02-2N-11-0086-1120-0130"
 },
@@ -39085,7 +39706,7 @@
 },
 "nassau|29-2N-28-0000-0001-0040|452026XX000022TDAXYX": {
 "error": "HTTPSConnectionPool(host='maps.nassauflpa.com', port=443): Max retries exceeded with url: /NassauDetails/ParcelSearchResults.html?PIN=29-2N-28-0000-0001-0040 (Caused by SSLError(SSLCertVerificationErr",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://maps.nassauflpa.com/NassauDetails/ParcelSearchResults.html?PIN=29-2N-28-0000-0001-0040"
 },
@@ -42153,7 +42774,7 @@
 },
 "osceola|122730495000010061|23312022": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=122730495000010061",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=122730495000010061"
 },
@@ -63761,13 +64382,13 @@
 },
 "walton|15-3N-20-28070-026-0060|2026-0137TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=15-3N-20-28070-026-0060",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=15-3N-20-28070-026-0060"
 },
 "walton|18-3N-20-28130-002-0130|2026-0138TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=18-3N-20-28130-002-0130",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=18-3N-20-28130-002-0130"
 },
@@ -63803,7 +64424,7 @@
 },
 "walton|30-3N-18-10000-027-0130|2026-0128TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=30-3N-18-10000-027-0130",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=30-3N-18-10000-027-0130"
 },
@@ -63821,7 +64442,7 @@
 },
 "walton|33-6N-20-31010-000-0500|2026-0133TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=33-6N-20-31010-000-0500",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=33-6N-20-31010-000-0500"
 },
@@ -63833,7 +64454,7 @@
 },
 "walton|36-4N-20-29000-015-0000|2026-0139TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=36-4N-20-29000-015-0000",
-"fetched_at": "2026-12-02T14:23:43+00:00",
+"fetched_at": "2026-12-09T17:19:27+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=36-4N-20-29000-015-0000"
 },
