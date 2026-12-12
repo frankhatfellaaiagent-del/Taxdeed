@@ -65020,8 +65020,8 @@
 "url": "http://publicaccess.vcgov.org/volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=700959000110"
 },
 "volusia|701033000291|08659-19": {
-"error": "HTTPConnectionPool(host='publicaccess.vcgov.org', port=80): Max retries exceeded with url: /volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=701033000291 (Caused by ConnectTimeoutErr",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-12T18:49:48+00:00",
 "ok": false,
 "url": "http://publicaccess.vcgov.org/volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=701033000291"
 },
