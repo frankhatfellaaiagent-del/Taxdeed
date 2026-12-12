@@ -159,7 +159,7 @@
 },
 "alachua|06770-178-000|TD 2026-042": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=06770-178-000",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=06770-178-000"
 },
@@ -284,7 +284,7 @@
 },
 "alachua|11908-000-000|TD 2026-040": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=11908-000-000",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=11908-000-000"
 },
@@ -13885,7 +13885,7 @@
 },
 "flagler|2110282775000400340|26-077 TDC": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=598&LayerID=9801&PageTypeID=4&PageID=4330&Q=1542956115&KeyValue=21-10-28-2775-00040-0340",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=598&LayerID=9801&PageTypeID=4&PageID=4330&Q=1542956115&KeyValue=21-10-28-2775-00040-0340"
 },
@@ -13943,7 +13943,7 @@
 },
 "gilchrist|091015-01080000-0860|26-0024-TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=09-10-15-0108-0000-0860",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=09-10-15-0108-0000-0860"
 },
@@ -14010,7 +14010,7 @@
 },
 "gilchrist|161015-00000049-0000|26-0025-TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=16-10-15-0000-0049-0000",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=16-10-15-0000-0049-0000"
 },
@@ -14034,7 +14034,7 @@
 },
 "gilchrist|250814-00200009-0010|26-0022-TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=25-08-14-0020-0009-0010",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=820&LayerID=15174&PageTypeID=4&PageID=6883&Q=1071567062&KeyValue=25-08-14-0020-0009-0010"
 },
@@ -20373,7 +20373,7 @@
 },
 "jackson|02-2N-11-0084-0410-0930|1699 OF 2024": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=02-2N-11-0084-0410-0930",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=02-2N-11-0084-0410-0930"
 },
@@ -20385,7 +20385,7 @@
 },
 "jackson|02-2N-11-0084-0460-0040|1710 OF 2024": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=02-2N-11-0084-0460-0040",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=02-2N-11-0084-0460-0040"
 },
@@ -20473,7 +20473,7 @@
 },
 "jackson|02-2N-11-0084-0570-0020|1774 OF 2024": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=02-2N-11-0084-0570-0020",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=02-2N-11-0084-0570-0020"
 },
@@ -20991,7 +20991,7 @@
 },
 "jackson|02-6N-12-0000-0700-0000|3216 OF 2024": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=02-6N-12-0000-0700-0000",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=02-6N-12-0000-0700-0000"
 },
@@ -21087,7 +21087,7 @@
 },
 "jackson|26-5N-09-0000-0020-0000|726 OF 2024": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=26-5N-09-0000-0020-0000",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=26-5N-09-0000-0020-0000"
 },
@@ -21105,7 +21105,7 @@
 },
 "jackson|30-5N-11-0000-0150-0020|2892 OF 2024": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=30-5N-11-0000-0150-0020",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=851&LayerID=15884&PageTypeID=4&KeyValue=30-5N-11-0000-0150-0020"
 },
@@ -22266,7 +22266,7 @@
 },
 "lee|01-44-26-06-00061.0060|2026001012": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=01-44-26-06-00061.0060"
 },
@@ -22453,7 +22453,7 @@
 },
 "lee|02-44-26-11-00112.0120|2026000963": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-44-26-11-00112.0120"
 },
@@ -23814,13 +23814,13 @@
 },
 "lee|14-44-27-02-00005.024A|2026001276": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=14-44-27-02-00005.024A"
 },
 "lee|14-44-27-02-00006.0070|2026001163": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=14-44-27-02-00006.0070"
 },
@@ -23904,7 +23904,7 @@
 },
 "lee|15-44-27-02-00006.0230|2026001170": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=15-44-27-02-00006.0230"
 },
@@ -24584,13 +24584,13 @@
 },
 "lee|21-44-27-02-00007.013A|2026000908": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=21-44-27-02-00007.013A"
 },
 "lee|21-44-27-03-00010.013A|2026000969": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=21-44-27-03-00010.013A"
 },
@@ -24602,13 +24602,13 @@
 },
 "lee|21-44-27-05-00020.0040|2026001180": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=21-44-27-05-00020.0040"
 },
 "lee|21-44-27-07-00026.024B|2026000973": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=21-44-27-07-00026.024B"
 },
@@ -24839,7 +24839,7 @@
 },
 "lee|23-44-27-02-00005.0100|2026001200": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=23-44-27-02-00005.0100"
 },
@@ -24857,7 +24857,7 @@
 },
 "lee|23-44-27-03-00011.0100|2026000977": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=23-44-27-03-00011.0100"
 },
@@ -24875,7 +24875,7 @@
 },
 "lee|23-44-27-08-00030.013A|2026000913": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=23-44-27-08-00030.013A"
 },
@@ -25032,7 +25032,7 @@
 },
 "lee|24-44-27-03-00011.0200|2026000974": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=24-44-27-03-00011.0200"
 },
@@ -25302,7 +25302,7 @@
 },
 "lee|25-44-27-05-00020.0170|2026000975": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=25-44-27-05-00020.0170"
 },
@@ -25314,7 +25314,7 @@
 },
 "lee|25-44-27-09-00033.013A|2026000976": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=25-44-27-09-00033.013A"
 },
@@ -25413,7 +25413,7 @@
 },
 "lee|26-44-27-09-00035.0230|2026000984": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=26-44-27-09-00035.0230"
 },
@@ -25522,7 +25522,7 @@
 },
 "lee|27-44-27-01-00001.0160|2026000981": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=27-44-27-01-00001.0160"
 },
@@ -25645,7 +25645,7 @@
 },
 "lee|28-44-27-02-00008.0130|2026000985": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=28-44-27-02-00008.0130"
 },
@@ -25699,7 +25699,7 @@
 },
 "lee|28-45-27-07-00032.0290|2026001007": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=28-45-27-07-00032.0290"
 },
@@ -26021,7 +26021,7 @@
 },
 "lee|31-44-27-09-00006.0220|2026000944": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=31-44-27-09-00006.0220"
 },
@@ -26123,7 +26123,7 @@
 },
 "lee|32-44-27-20-00006.0150|2026000952": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=32-44-27-20-00006.0150"
 },
@@ -26388,7 +26388,7 @@
 },
 "lee|35-44-27-03-00010.0060|2026000987": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=35-44-27-03-00010.0060"
 },
@@ -26412,7 +26412,7 @@
 },
 "lee|35-44-27-11-00042.001B|2026001011": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=35-44-27-11-00042.001B"
 },
@@ -26583,7 +26583,7 @@
 },
 "lee|36-44-26-05-00030.0120|2026001212": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=36-44-26-05-00030.0120"
 },
@@ -26730,13 +26730,13 @@
 },
 "lee|36-44-27-09-00035.0080|2026000990": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=36-44-27-09-00035.0080"
 },
 "lee|36-44-27-11-00044.012B|2026001193": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=36-44-27-11-00044.012B"
 },
@@ -27852,7 +27852,7 @@
 },
 "manatee|1344200159|2026TD000244": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://www.manateepao.com/parcel/?parid=1344200159"
 },
@@ -27864,7 +27864,7 @@
 },
 "manatee|1371400001|2026TD000245": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://www.manateepao.com/parcel/?parid=1371400001"
 },
@@ -27936,7 +27936,7 @@
 },
 "manatee|2504300001|2026TD000274": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://www.manateepao.com/parcel/?parid=2504300001"
 },
@@ -28074,7 +28074,7 @@
 },
 "manatee|5485500002|2026TD000256": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://www.manateepao.com/parcel/?parid=5485500002"
 },
@@ -28116,7 +28116,7 @@
 },
 "manatee|5589715753|2026TD000272": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://www.manateepao.com/parcel/?parid=5589715753"
 },
@@ -28170,7 +28170,7 @@
 },
 "manatee|649200209|2026TD000277": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://www.manateepao.com/parcel/?parid=649200209"
 },
@@ -39951,7 +39951,7 @@
 },
 "martin|14-40-40-000-100-00940.4|2026-0048TD": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://www.pamartinfl.gov/app/search/pcn/14-40-40-000-100-00940.4 "
 },
@@ -41649,7 +41649,7 @@
 },
 "orange|032229419700070|2024-7472": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/032229419700070"
 },
@@ -41679,7 +41679,7 @@
 },
 "orange|032329140206140|2024-10611": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/032329140206140"
 },
@@ -41739,7 +41739,7 @@
 },
 "orange|052329962310160|2024-11149": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/052329962310160"
 },
@@ -41835,7 +41835,7 @@
 },
 "orange|072329735948360|2024-11256": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/072329735948360"
 },
@@ -41883,7 +41883,7 @@
 },
 "orange|092128019670260|2024-2361": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/092128019670260"
 },
@@ -41925,7 +41925,7 @@
 },
 "orange|092330733103201|2024-15876": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/092330733103201"
 },
@@ -42063,7 +42063,7 @@
 },
 "orange|122330130005160|2024-16128": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/122330130005160"
 },
@@ -42099,13 +42099,13 @@
 },
 "orange|132232621300340|2024-18363": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/132232621300340"
 },
 "orange|132232621301740|2024-18374": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/132232621301740"
 },
@@ -42183,7 +42183,7 @@
 },
 "orange|162128471500410|2024-2893": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/162128471500410"
 },
@@ -42201,7 +42201,7 @@
 },
 "orange|162229805601040|2024-8186": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/162229805601040"
 },
@@ -42353,13 +42353,13 @@
 },
 "orange|182233000000029|2024-19584": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/182233000000029"
 },
 "orange|182233000000047|2024-19587": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/182233000000047"
 },
@@ -42547,7 +42547,7 @@
 },
 "orange|242228757316070|2024-4507": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/242228757316070"
 },
@@ -42575,7 +42575,7 @@
 },
 "orange|242232621401430|2024-18895": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/242232621401430"
 },
@@ -42597,7 +42597,7 @@
 },
 "orange|242232621403960|2024-18929": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/242232621403960"
 },
@@ -43047,7 +43047,7 @@
 },
 "orange|312427300007250|2024-1615": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427300007250"
 },
@@ -43077,7 +43077,7 @@
 },
 "orange|312427700700101|2024-1688": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700101"
 },
@@ -43095,13 +43095,13 @@
 },
 "orange|312427700700108|2024-1691": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700108"
 },
 "orange|312427700700111|2024-1693": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700111"
 },
@@ -43125,7 +43125,7 @@
 },
 "orange|312427700700133|2024-1704": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700133"
 },
@@ -43143,7 +43143,7 @@
 },
 "orange|312427700700214|2024-1708": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700214"
 },
@@ -43161,7 +43161,7 @@
 },
 "orange|312427700700220|2024-1712": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700220"
 },
@@ -48888,9 +48888,10 @@
 "url": "https://www.pcpao.gov/property-details?s=163125371700000180"
 },
 "pinellas|25-31-16-66564-001-0130|2024-08206": {
-"error": "HTTPSConnectionPool(host='www.pcpao.gov', port=443): Read timed out. (read timeout=25)",
-"fetched_at": "2026-12-05T12:35:23+00:00",
-"ok": false,
+"fetched_at": "2026-12-12T14:23:23+00:00",
+"ok": true,
+"owner_name": "Parcel ID",
+"property_use": "Land Dimensions",
 "url": "https://www.pcpao.gov/property-details?s=163125665640010130"
 },
 "pinellas|25-31-16-80208-000-0110|2024-08236": {
@@ -62487,7 +62488,7 @@
 },
 "seminole|18-21-30-509-0000-024B|20260096/2024-002957": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://www.scpafl.org/search/parcels/details?PID=18-21-30-509-0000-024B"
 },
@@ -62569,7 +62570,7 @@
 },
 "seminole|25-19-30-5AG-0715-0010|20260080/2024-004167": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://www.scpafl.org/search/parcels/details?PID=25-19-30-5AG-0715-0010"
 },
@@ -62667,7 +62668,7 @@
 },
 "seminole|35-19-30-505-0000-0260|20260118/2024-006065": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://www.scpafl.org/search/parcels/details?PID=35-19-30-505-0000-0260"
 },
@@ -62707,7 +62708,7 @@
 },
 "seminole|36-19-30-514-0000-0080|20260123/2024-006421": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://www.scpafl.org/search/parcels/details?PID=36-19-30-514-0000-0080"
 },
@@ -63041,6 +63042,12 @@
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/242150600770002"
 },
+"stlucie|2507-234-0002-000-5|26-266": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-12T14:23:23+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/250723400020005"
+},
 "stlucie|3323-655-0008-000-9|26-079": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-09-28T18:34:04+00:00",
@@ -63107,6 +63114,12 @@
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/342051003220008"
 },
+"stlucie|3420-510-1042-000-8|26-279": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-12T14:23:23+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/342051010420008"
+},
 "stlucie|3420-515-0259-000-0|26-024": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-12-08T15:05:38+00:00",
@@ -63118,6 +63131,30 @@
 "fetched_at": "2026-10-22T09:14:52+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/342051508740007"
+},
+"stlucie|3420-520-0095-000-8|26-280": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-12T14:23:23+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/342052000950008"
+},
+"stlucie|3420-560-0016-000-5|26-283": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-12T14:23:23+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/342056000160005"
+},
+"stlucie|3420-560-1923-000-3|26-286": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-12T14:23:23+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/342056019230003"
+},
+"stlucie|3420-605-0453-000-6|26-290": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-12T14:23:23+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/342060504530006"
 },
 "stlucie|3420-610-0409-000-9|26-246": {
 "error": "no recognizable fields on page",
@@ -63175,13 +63212,13 @@
 },
 "sumter|F01-115|5088": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
 "sumter|F31B134|5087": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
@@ -63206,13 +63243,13 @@
 },
 "sumter|F32U009|5086": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
 "sumter|F35A152|5085": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
@@ -63273,7 +63310,7 @@
 },
 "sumter|G26B12104|5081": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
@@ -63285,7 +63322,7 @@
 },
 "sumter|G29A334|5079": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://sumterpa.com"
 },
@@ -63315,25 +63352,25 @@
 },
 "sumter|J23-075|5078": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://sumterpa.com"
 },
 "sumter|M18A123|5083": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
 "sumter|N09-016|5080": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
 "sumter|N15-034|5084": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
@@ -64079,8 +64116,8 @@
 "url": "http://publicaccess.vcgov.org/volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=424228040300"
 },
 "volusia|424229000020|05048-24": {
-"error": "HTTPConnectionPool(host='publicaccess.vcgov.org', port=80): Max retries exceeded with url: /volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=424229000020 (Caused by ConnectTimeoutErr",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://publicaccess.vcgov.org/volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=424229000020"
 },
@@ -64977,8 +65014,8 @@
 "url": "http://publicaccess.vcgov.org/volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=700603001080"
 },
 "volusia|700959000110|01283-24": {
-"error": "HTTPConnectionPool(host='publicaccess.vcgov.org', port=80): Max retries exceeded with url: /volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=700959000110 (Caused by ConnectTimeoutErr",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://publicaccess.vcgov.org/volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=700959000110"
 },
@@ -65355,8 +65392,8 @@
 "url": "http://publicaccess.vcgov.org/volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=802301190062"
 },
 "volusia|803601000291|02337-24": {
-"error": "HTTPConnectionPool(host='publicaccess.vcgov.org', port=80): Max retries exceeded with url: /volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=803601000291 (Caused by ConnectTimeoutErr",
-"fetched_at": "2026-12-05T12:35:23+00:00",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "http://publicaccess.vcgov.org/volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=803601000291"
 },
