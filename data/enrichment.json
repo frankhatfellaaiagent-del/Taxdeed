@@ -7175,7 +7175,7 @@
 "duval|002956-0000|2026-0934TD": {
 "acreage": "$3,500.00",
 "assessed_value": 3500.0,
-"fetched_at": "2026-11-13T11:35:53+00:00",
+"fetched_at": "2026-12-13T14:22:46+00:00",
 "just_value": 3500.0,
 "ok": true,
 "property_use": "9600 Waste Land",
@@ -7664,7 +7664,7 @@
 },
 "duval|019909-0000|2026-0922TD": {
 "assessed_value": 23288.0,
-"fetched_at": "2026-11-13T11:35:53+00:00",
+"fetched_at": "2026-12-13T14:22:46+00:00",
 "just_value": 75094.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -7856,7 +7856,7 @@
 },
 "duval|022610-0000|2026-0920TD": {
 "assessed_value": 12733.0,
-"fetched_at": "2026-11-13T11:35:53+00:00",
+"fetched_at": "2026-12-13T14:22:46+00:00",
 "just_value": 21229.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -7881,7 +7881,7 @@
 },
 "duval|022653-0000|2026-0919TD": {
 "assessed_value": 7111.0,
-"fetched_at": "2026-11-13T11:35:53+00:00",
+"fetched_at": "2026-12-13T14:22:46+00:00",
 "just_value": 11858.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8201,7 +8201,7 @@
 },
 "duval|029100-0000|2026-0933TD": {
 "assessed_value": 6806.0,
-"fetched_at": "2026-11-13T11:35:53+00:00",
+"fetched_at": "2026-12-13T14:22:46+00:00",
 "just_value": 11348.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8425,7 +8425,7 @@
 },
 "duval|035639-0000|2026-0921TD": {
 "assessed_value": 32624.0,
-"fetched_at": "2026-11-13T11:35:53+00:00",
+"fetched_at": "2026-12-13T14:22:46+00:00",
 "just_value": 32624.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9899,7 +9899,7 @@
 },
 "duval|059877-0000|2026-0731TD": {
 "assessed_value": 127925.0,
-"fetched_at": "2026-11-13T11:35:53+00:00",
+"fetched_at": "2026-12-13T14:22:46+00:00",
 "just_value": 127925.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -11858,7 +11858,7 @@
 },
 "duval|153701-0000|2026-0730TD": {
 "assessed_value": 122008.0,
-"fetched_at": "2026-11-13T11:35:53+00:00",
+"fetched_at": "2026-12-13T14:22:46+00:00",
 "just_value": 122008.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -22316,21 +22316,21 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=01-45-26-11-00118.0130"
 },
 "lee|01-45-27-L1-02014.0040|2026001213": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "HTTPConnectionPool(host='www.leepa.org', port=80): Max retries exceeded with url: /Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=01-45-27-L1-02014.0040 (Caused by ConnectTimeoutError(<HTTPConnection(",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=01-45-27-L1-02014.0040"
 },
 "lee|01-45-27-L1-05030.0130|2026001146": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "HTTPConnectionPool(host='www.leepa.org', port=80): Max retries exceeded with url: /Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=01-45-27-L1-05030.0130 (Caused by ConnectTimeoutError(<HTTPConnection(",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=01-45-27-L1-05030.0130"
 },
 "lee|01-45-27-L2-03017.0180|2026001214": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "HTTPConnectionPool(host='www.leepa.org', port=80): Max retries exceeded with url: /Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=01-45-27-L2-03017.0180 (Caused by ConnectTimeoutError(<HTTPConnection(",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=01-45-27-L2-03017.0180"
 },
 "lee|01-45-27-L2-04022.0110|2026001620": {
@@ -22346,9 +22346,9 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=01-45-27-L2-04028.0080"
 },
 "lee|01-45-27-L2-08046.0100|2026001215": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=01-45-27-L2-08046.0100"
 },
 "lee|01-45-27-L2-16088.0050|2026001217": {
@@ -22500,33 +22500,33 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-26-04-00030.0110"
 },
 "lee|02-45-27-L1-01004.0110|2026001156": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L1-01004.0110"
 },
 "lee|02-45-27-L1-01006.0060|2026001221": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L1-01006.0060"
 },
 "lee|02-45-27-L1-01007.0080|2026001222": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L1-01007.0080"
 },
 "lee|02-45-27-L1-01008.0040|2026001151": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L1-01008.0040"
 },
 "lee|02-45-27-L1-04032.0120|2026001153": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L1-04032.0120"
 },
 "lee|02-45-27-L1-06038.0010|2026001225": {
@@ -22542,33 +22542,33 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L2-02016.0090"
 },
 "lee|02-45-27-L2-05033.0480|2026001154": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L2-05033.0480"
 },
 "lee|02-45-27-L2-06039.0040|2026001227": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "HTTPSConnectionPool(host='www.leepa.org', port=443): Read timed out. (read timeout=25)",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L2-06039.0040"
 },
 "lee|02-45-27-L3-10060.0020|2026001229": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L3-10060.0020"
 },
 "lee|02-45-27-L3-12078.0120|2026001194": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L3-12078.0120"
 },
 "lee|02-45-27-L3-13085.0140|2026001233": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L3-13085.0140"
 },
 "lee|02-45-27-L4-04027.0080|2026001224": {
@@ -22584,21 +22584,21 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L4-06038.0140"
 },
 "lee|02-45-27-L4-08050.0140|2026001228": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L4-08050.0140"
 },
 "lee|02-45-27-L4-11063.0070|2026001230": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L4-11063.0070"
 },
 "lee|02-45-27-L4-11065.0090|2026001231": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=02-45-27-L4-11065.0090"
 },
 "lee|02-46-23-00-00010.0030|2026000792": {
@@ -22729,9 +22729,9 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=03-45-26-L2-09088.0170"
 },
 "lee|03-45-27-L2-03008.0180|2026001195": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=03-45-27-L2-03008.0180"
 },
 "lee|03-45-27-L2-03009.0210|2026001155": {
@@ -23015,9 +23015,9 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=06-45-27-L2-01007.0180"
 },
 "lee|06-46-24-05-00000.0670|2026001244": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=06-46-24-05-00000.0670"
 },
 "lee|06-46-24-32-00000.0140|2026000533": {
@@ -23108,9 +23108,9 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=07-45-27-L1-01003.0190"
 },
 "lee|07-45-27-L1-02010.0180|2026001251": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=07-45-27-L1-02010.0180"
 },
 "lee|07-45-27-L1-06027.0040|2026001253": {
@@ -23126,15 +23126,15 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=07-45-27-L2-04017.0130"
 },
 "lee|07-45-27-L2-10052.0010|2026001254": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=07-45-27-L2-10052.0010"
 },
 "lee|07-45-27-L2-10052.0040|2026001255": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=07-45-27-L2-10052.0040"
 },
 "lee|07-45-27-L2-31165.0130|2026001258": {
@@ -23144,15 +23144,15 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=07-45-27-L2-31165.0130"
 },
 "lee|07-45-27-L3-09040.0210|2026001207": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=07-45-27-L3-09040.0210"
 },
 "lee|07-45-27-L3-17090.0130|2026001257": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=07-45-27-L3-17090.0130"
 },
 "lee|07-46-24-02-00W00.0470|2026000676": {
@@ -23198,9 +23198,9 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=08-44-23-C2-04000.0280"
 },
 "lee|08-44-23-C3-03966.0230|2026001197": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=08-44-23-C3-03966.0230"
 },
 "lee|08-44-23-C3-03972.0310|2026000534": {
@@ -24182,9 +24182,9 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=18-43-23-C4-05535.0450"
 },
 "lee|18-43-24-C3-05585.0120|2026001174": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=18-43-24-C3-05585.0120"
 },
 "lee|18-43-24-C3-05748.0080|2026001564": {
@@ -24472,15 +24472,15 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=20-43-25-L2-01000.0420"
 },
 "lee|20-44-25-P1-00401.0270|2026001168": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=20-44-25-P1-00401.0270"
 },
 "lee|20-44-25-P1-00404.0140|2026001169": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=20-44-25-P1-00404.0140"
 },
 "lee|20-44-25-P4-00800.0570|2026001024": {
@@ -25265,9 +25265,9 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=25-43-24-03-00056.0040"
 },
 "lee|25-43-24-03-00075.1070|2026001183": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=25-43-24-03-00075.1070"
 },
 "lee|25-44-23-C2-00994.0320|2026001548": {
@@ -25581,9 +25581,9 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=27-47-25-B1-00819.0100"
 },
 "lee|27-47-25-B2-00208.0040|2026001443": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=27-47-25-B2-00208.0040"
 },
 "lee|27-47-25-B4-01919.0205|2026001362": {
@@ -25728,9 +25728,9 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=29-43-24-C3-02280.0060"
 },
 "lee|29-43-24-C4-02255.0460|2026001188": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=29-43-24-C4-02255.0460"
 },
 "lee|29-43-26-06-00067.0120|2026000396": {
@@ -26146,9 +26146,9 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=32-47-25-B3-00203.0180"
 },
 "lee|32-47-25-B3-03201.0060|2026001123": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=32-47-25-B3-03201.0060"
 },
 "lee|33-43-23-C1-03890.0300|2026000955": {
@@ -26158,9 +26158,9 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=33-43-23-C1-03890.0300"
 },
 "lee|33-43-23-C4-03849.0570|2026001125": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=33-43-23-C4-03849.0570"
 },
 "lee|33-43-24-01-00000.1120|2026001387": {
@@ -26188,9 +26188,9 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=33-44-27-08-00030.0070"
 },
 "lee|33-44-27-09-00037.0170|2026001127": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=33-44-27-09-00037.0170"
 },
 "lee|33-45-24-15-00000.0590|2026000797": {
@@ -26342,15 +26342,15 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=35-44-23-C2-01861.0270"
 },
 "lee|35-44-24-P3-01000.0A60|2026001190": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=35-44-24-P3-01000.0A60"
 },
 "lee|35-44-24-P3-01000.0B70|2026001191": {
-"fetched_at": "2026-11-13T11:35:53+00:00",
-"ok": true,
-"owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-13T14:22:46+00:00",
+"ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=35-44-24-P3-01000.0B70"
 },
 "lee|35-44-24-P4-02514.4630|2026001509": {
