@@ -6898,7 +6898,7 @@
 },
 "clay|210823-002366-000-00|2026-0117TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-002366-000-00",
-"fetched_at": "2026-12-08T14:20:44+00:00",
+"fetched_at": "2026-12-15T14:23:00+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-002366-000-00"
 },
@@ -6910,7 +6910,7 @@
 },
 "clay|210823-003176-000-00|2026-0116TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-003176-000-00",
-"fetched_at": "2026-12-08T14:20:44+00:00",
+"fetched_at": "2026-12-15T14:23:00+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-003176-000-00"
 },
@@ -6922,7 +6922,7 @@
 },
 "clay|210823-004184-000-00|2026-0114TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-004184-000-00",
-"fetched_at": "2026-12-08T14:20:44+00:00",
+"fetched_at": "2026-12-15T14:23:00+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=830&LayerID=15008&PageTypeID=4&PageID=6756&Q=172585046&KeyValue=210823-004184-000-00"
 },
@@ -7991,6 +7991,14 @@
 "source": "reportall"
 }
 },
+"duval|024834-0000|2026-1022TD": {
+"assessed_value": 25320.0,
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"just_value": 31388.0,
+"ok": true,
+"property_use": "0000 Vacant Res < 20 Acres",
+"url": "https://paopropertysearch.coj.net/Basic/Detail.aspx?RE=0248340000"
+},
 "duval|024977-0000|2026-0849TD": {
 "assessed_value": 107089.0,
 "fetched_at": "2026-11-25T13:30:03+00:00",
@@ -8238,6 +8246,14 @@
 "ok": true,
 "property_use": "1000 Vacant Comm",
 "url": "https://paopropertysearch.coj.net/Basic/Detail.aspx?RE=0294460000"
+},
+"duval|029865-0150|2026-1023TD": {
+"assessed_value": 15700.0,
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"just_value": 22688.0,
+"ok": true,
+"property_use": "0000 Vacant Res < 20 Acres",
+"url": "https://paopropertysearch.coj.net/Basic/Detail.aspx?RE=0298650150"
 },
 "duval|030107-0000|2026-0369TD": {
 "fetched_at": "2026-08-28T02:16:31+00:00",
@@ -62718,11 +62734,23 @@
 "ok": false,
 "url": "https://www.scpafl.org/search/parcels/details?PID=36-19-30-542-0000-013A"
 },
+"stlucie|11242|26-243": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/11242"
+},
 "stlucie|11250|26-224": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-12-05T12:35:23+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/11250"
+},
+"stlucie|11310|26-244": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/11310"
 },
 "stlucie|1301-612-0110-000-0|26-237": {
 "error": "no recognizable fields on page",
@@ -62735,6 +62763,12 @@
 "fetched_at": "2026-12-09T14:21:27+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/131350100630001"
+},
+"stlucie|136117|26-268": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/136117"
 },
 "stlucie|1416-601-0042-000-1|26-162": {
 "error": "no recognizable fields on page",
@@ -62790,6 +62824,24 @@
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/146649"
 },
+"stlucie|150309|26-256": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/150309"
+},
+"stlucie|153838|26-239": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/153838"
+},
+"stlucie|163997|26-270": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/163997"
+},
 "stlucie|167250|26-189": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-12-05T12:35:23+00:00",
@@ -62808,11 +62860,29 @@
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/18866"
 },
+"stlucie|19379|26-252": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/19379"
+},
+"stlucie|20242|26-253": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/20242"
+},
 "stlucie|20915|26-219": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-12-05T12:35:23+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/20915"
+},
+"stlucie|21093|26-254": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/21093"
 },
 "stlucie|21094|26-227": {
 "error": "no recognizable fields on page",
@@ -62825,6 +62895,18 @@
 "fetched_at": "2026-12-05T12:35:23+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/22050"
+},
+"stlucie|22063|26-257": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/22063"
+},
+"stlucie|22556|26-258": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/22556"
 },
 "stlucie|22826|26-229": {
 "error": "no recognizable fields on page",
@@ -63048,6 +63130,12 @@
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/250723400020005"
 },
+"stlucie|2867|26-237": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/2867"
+},
 "stlucie|3323-655-0008-000-9|26-079": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-09-28T18:34:04+00:00",
@@ -63071,6 +63159,12 @@
 "fetched_at": "2026-12-09T14:21:27+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/332580202460005"
+},
+"stlucie|33899|26-266": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/33899"
 },
 "stlucie|3402-602-0009-000-4|26-272": {
 "error": "no recognizable fields on page",
@@ -63168,6 +63262,18 @@
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/342064005800004"
 },
+"stlucie|36584|26-273": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/36584"
+},
+"stlucie|38973|26-274": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/38973"
+},
 "stlucie|4304-502-0141-000-6|26-159": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-09-30T10:20:59+00:00",
@@ -63198,11 +63304,53 @@
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/442760000960004"
 },
+"stlucie|45662|26-279": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/45662"
+},
 "stlucie|46497|26-024": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-12-05T12:35:23+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/46497"
+},
+"stlucie|47865|26-280": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/47865"
+},
+"stlucie|4797|26-248": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/4797"
+},
+"stlucie|58067|26-283": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/58067"
+},
+"stlucie|59796|26-286": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/59796"
+},
+"stlucie|73395|26-290": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/73395"
+},
+"stlucie|74592|26-246": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-15T14:23:00+00:00",
+"ok": false,
+"url": "https://apps.paslc.gov/rerecordcard/74592"
 },
 "sumter|D19A007|5069": {
 "error": "no recognizable fields on page",
@@ -63638,13 +63786,13 @@
 },
 "suwannee|10785000290|4669": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-08T14:20:44+00:00",
+"fetched_at": "2026-12-15T14:23:00+00:00",
 "ok": false,
 "url": "https://www.suwanneepa.com/gis/"
 },
 "suwannee|10978001000|4804": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-08T14:20:44+00:00",
+"fetched_at": "2026-12-15T14:23:00+00:00",
 "ok": false,
 "url": "https://www.suwanneepa.com/gis/"
 },
@@ -63674,7 +63822,7 @@
 },
 "suwannee|11895000030|4670": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-08T14:20:44+00:00",
+"fetched_at": "2026-12-15T14:23:00+00:00",
 "ok": false,
 "url": "https://www.suwanneepa.com/gis/"
 },
