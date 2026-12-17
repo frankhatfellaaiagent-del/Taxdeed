@@ -1306,7 +1306,7 @@
 },
 "brevard|2624207|260422": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2624207",
-"fetched_at": "2026-12-09T17:19:27+00:00",
+"fetched_at": "2026-12-17T10:26:55+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2624207"
 },
@@ -1348,7 +1348,7 @@
 },
 "brevard|2712878|260323": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2712878",
-"fetched_at": "2026-12-09T17:19:27+00:00",
+"fetched_at": "2026-12-17T10:26:55+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2712878"
 },
@@ -1522,7 +1522,7 @@
 },
 "brevard|2835885|260337": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2835885",
-"fetched_at": "2026-12-09T17:19:27+00:00",
+"fetched_at": "2026-12-17T10:26:55+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2835885"
 },
@@ -1564,7 +1564,7 @@
 },
 "brevard|2848055|260413": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2848055",
-"fetched_at": "2026-12-09T17:19:27+00:00",
+"fetched_at": "2026-12-17T10:26:55+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2848055"
 },
@@ -1750,13 +1750,13 @@
 },
 "brevard|2949546|260472": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2949546",
-"fetched_at": "2026-12-09T17:19:27+00:00",
+"fetched_at": "2026-12-17T10:26:55+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2949546"
 },
 "brevard|2951109|260481": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/2951109",
-"fetched_at": "2026-12-09T17:19:27+00:00",
+"fetched_at": "2026-12-17T10:26:55+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/2951109"
 },
@@ -9297,6 +9297,14 @@
 "property_use": "0100 Single Family",
 "url": "https://paopropertysearch.coj.net/Basic/Detail.aspx?RE=0498140000"
 },
+"duval|050160-0000|2026-1026TD": {
+"assessed_value": 7838.0,
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": 22050.0,
+"ok": true,
+"property_use": "0000 Vacant Res < 20 Acres",
+"url": "https://paopropertysearch.coj.net/Basic/Detail.aspx?RE=0501600000"
+},
 "duval|050425-0000|2026-0420TD": {
 "assessed_value": 17424.0,
 "fetched_at": "2026-09-29T12:21:51+00:00",
@@ -10681,6 +10689,14 @@
 "ok": true,
 "property_use": "0800 Multi-Family Units 2-9",
 "url": "https://paopropertysearch.coj.net/Basic/Detail.aspx?RE=0880010000"
+},
+"duval|088008-0000|2026-1025TD": {
+"assessed_value": 8955.0,
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": 14462.0,
+"ok": true,
+"property_use": "0000 Vacant Res < 20 Acres",
+"url": "https://paopropertysearch.coj.net/Basic/Detail.aspx?RE=0880080000"
 },
 "duval|088223-0000|2026-0718TD": {
 "assessed_value": 95919.0,
@@ -21710,6 +21726,15 @@
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=03-18-26-000400001900"
 },
+"lake|03-24-24-000300003200|01742-2023": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "1630 SEAWAY DR APT 109 FORT PIERCE, FL 34949 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=03-24-24-000300003200"
+},
 "lake|04-17-27-015000G04000|03788-2024": {
 "assessed_value": "Taxable Value",
 "fetched_at": "2026-11-02T11:43:18+00:00",
@@ -21791,6 +21816,15 @@
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=06-18-24-035000037600"
 },
+"lake|06-18-24-038100010850|00038-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "1460 PEBBLE CRK METAMORA, MI 48455-8729 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=06-18-24-038100010850"
+},
 "lake|06-18-24-039000018740|00054-2024": {
 "assessed_value": "Taxable Value",
 "fetched_at": "2026-09-21T15:26:16+00:00",
@@ -21835,6 +21869,15 @@
 "ok": true,
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=07-15-27-070000001800"
+},
+"lake|07-15-27-100000002301|03678-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "24312 MAXWELL ST ASTOR, FL 32102 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=07-15-27-100000002301"
 },
 "lake|07-15-27-100000002303|03680-2024": {
 "assessed_value": "Taxable Value",
@@ -21944,6 +21987,15 @@
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=10-19-24-022500014800"
 },
+"lake|11-18-27-000400002500|03946-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "22525 WILL MURPHY RD UMATILLA, FL 32784 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=11-18-27-000400002500"
+},
 "lake|11-19-26-010004301400|02670-2024": {
 "assessed_value": "Taxable Value",
 "fetched_at": "2026-11-26T13:09:17+00:00",
@@ -22006,6 +22058,15 @@
 "ok": true,
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=12-19-26-125000005700"
+},
+"lake|12-19-26-130000F01000|02740-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "1216 RUSSELL AVE EUSTIS, FL 32726 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=12-19-26-130000F01000"
 },
 "lake|12-20-24-010001300900|01022-2024": {
 "assessed_value": "Taxable Value",
@@ -22178,6 +22239,15 @@
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=17-17-29-020000J02300"
 },
+"lake|18-18-24-030000000100|00183-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "1 METROPLEX DR STE 202 BIRMINGHAM, AL 35209 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=18-18-24-030000000100"
+},
 "lake|18-20-25-000200001002|01942-2024": {
 "assessed_value": "Taxable Value",
 "fetched_at": "2026-11-16T11:54:09+00:00",
@@ -22195,6 +22265,24 @@
 "ok": true,
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=18-22-26-000300010100"
+},
+"lake|19-19-25-200000001900|01814-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "5260 MT PLYMOUTH RD APOPKA, FL 32712 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=19-19-25-200000001900"
+},
+"lake|19-22-26-060000000200|03381-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "UNKNOWN UNKNOWN, UU 99999 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=19-22-26-060000000200"
 },
 "lake|19-22-26-080000000100|03382-2024": {
 "assessed_value": "Taxable Value",
@@ -22286,6 +22374,15 @@
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=22-19-24-020000A00900"
 },
+"lake|22-19-24-080000H02000|00699-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "360 BARDON ST WOOSTER, OH 44691-3604 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=22-19-24-080000H02000"
+},
 "lake|22-19-24-080000I00101|00701-2024": {
 "assessed_value": "Taxable Value",
 "fetched_at": "2026-11-26T13:09:17+00:00",
@@ -22304,6 +22401,15 @@
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=22-23-25-000300004000"
 },
+"lake|22-24-24-000100000900|01540-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "SALYERS RD GROVELAND, FL 34736 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=22-24-24-000100000900"
+},
 "lake|23-19-24-060000001400|00737-2024": {
 "assessed_value": "Taxable Value",
 "fetched_at": "2026-12-11T20:11:31+00:00",
@@ -22321,6 +22427,15 @@
 "ok": true,
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=23-19-27-016000006000"
+},
+"lake|23-24-24-000400000601|01811-2023": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "1421 PARK ST N SAINT PETERSBURG, FL 33710 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=23-24-24-000400000601"
 },
 "lake|23-24-25-000300002200|02348-2024": {
 "assessed_value": "Taxable Value",
@@ -22430,6 +22545,15 @@
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=25-24-26-191000012500"
 },
+"lake|26-18-26-030001124100|02491-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "65 CAMELLIA ST UMATILLA, FL 32784-8615 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=26-18-26-030001124100"
+},
 "lake|26-19-26-010000001200|02870-2024": {
 "assessed_value": "Taxable Value",
 "fetched_at": "2026-11-23T13:13:32+00:00",
@@ -22475,6 +22599,16 @@
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=27-19-27-010000400300"
 },
+"lake|27-24-24-000400013600|01558-2024": {
+"acreage": "0",
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "6221 W ATLANTIC BLVD MARGATE, FL 33063 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=27-24-24-000400013600"
+},
 "lake|28-18-24-010000000001|00291-2024": {
 "assessed_value": "Taxable Value",
 "fetched_at": "2026-12-11T20:11:31+00:00",
@@ -22502,6 +22636,15 @@
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=28-18-24-050000E00100"
 },
+"lake|28-19-24-050000D00600|00952-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "2611 CARPENTER PL LEESBURG, FL 34748 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=28-19-24-050000D00600"
+},
 "lake|28-19-28-010000600100|04802-2024": {
 "assessed_value": "Taxable Value",
 "fetched_at": "2026-12-11T20:11:31+00:00",
@@ -22519,6 +22662,15 @@
 "ok": true,
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=29-17-29-000400011800"
+},
+"lake|29-17-29-010000003000|05031-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "43501 BEAR LAKE BLVD DELAND, FL 32720 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=29-17-29-010000003000"
 },
 "lake|29-19-26-080000000400|02948-2024": {
 "assessed_value": "Taxable Value",
@@ -22610,6 +22762,15 @@
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=32-17-27-000200001901"
 },
+"lake|32-17-29-000100000200|05715-2023": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "3950 S POINT DR APT 414 ORLANDO, FL 32822 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=32-17-29-000100000200"
+},
 "lake|32-19-27-180000A01500|04270-2024": {
 "assessed_value": "Taxable Value",
 "fetched_at": "2026-11-26T13:09:17+00:00",
@@ -22646,6 +22807,15 @@
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=33-17-29-010000H01300"
 },
+"lake|33-18-24-010000001200|00350-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "36429 EAST DR FRUITLAND PARK, FL 34731 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=33-18-24-010000001200"
+},
 "lake|33-18-24-040000004600|00355-2024": {
 "assessed_value": "Taxable Value",
 "fetched_at": "2026-10-03T09:51:46+00:00",
@@ -22681,6 +22851,15 @@
 "ok": true,
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=34-19-24-000100001000"
+},
+"lake|34-19-24-000100001100|00980-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "PO BOX 3587 ORLANDO, FL 32802-3587 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=34-19-24-000100001100"
 },
 "lake|34-21-26-000200002601|03154-2024": {
 "assessed_value": "Taxable Value",
@@ -22735,6 +22914,15 @@
 "ok": true,
 "property_use": "Frontage",
 "url": "https://lakecopropappr.com/property-details.aspx?ParcelID=36-17-28-010014600900"
+},
+"lake|36-20-24-020000005000|01149-2024": {
+"assessed_value": "Taxable Value",
+"fetched_at": "2026-12-17T10:26:55+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "24651 PLUMOSA DR LEESBURG, FL 34748 Update Mailing Address",
+"ok": true,
+"property_use": "Frontage",
+"url": "https://lakecopropappr.com/property-details.aspx?ParcelID=36-20-24-020000005000"
 },
 "lee|01-43-25-00-00003.0060|2026001071": {
 "fetched_at": "2026-12-07T14:01:46+00:00",
@@ -41015,7 +41203,7 @@
 },
 "nassau|29-2N-28-0000-0001-0040|452026XX000022TDAXYX": {
 "error": "HTTPSConnectionPool(host='maps.nassauflpa.com', port=443): Max retries exceeded with url: /NassauDetails/ParcelSearchResults.html?PIN=29-2N-28-0000-0001-0040 (Caused by SSLError(SSLCertVerificationErr",
-"fetched_at": "2026-12-09T17:19:27+00:00",
+"fetched_at": "2026-12-17T10:26:55+00:00",
 "ok": false,
 "url": "https://maps.nassauflpa.com/NassauDetails/ParcelSearchResults.html?PIN=29-2N-28-0000-0001-0040"
 },
@@ -66385,13 +66573,13 @@
 },
 "walton|15-3N-20-28070-026-0060|2026-0137TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=15-3N-20-28070-026-0060",
-"fetched_at": "2026-12-09T17:19:27+00:00",
+"fetched_at": "2026-12-17T10:26:55+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=15-3N-20-28070-026-0060"
 },
 "walton|18-3N-20-28130-002-0130|2026-0138TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=18-3N-20-28130-002-0130",
-"fetched_at": "2026-12-09T17:19:27+00:00",
+"fetched_at": "2026-12-17T10:26:55+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=835&LayerID=15172&PageTypeID=4&PageID=6829&KeyValue=18-3N-20-28130-002-0130"
 },
