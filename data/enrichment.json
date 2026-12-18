@@ -940,7 +940,7 @@
 },
 "brevard|23-35-13-01-105.B-32|260540": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/23351301105.B32",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/23351301105.B32"
 },
@@ -1222,13 +1222,13 @@
 },
 "brevard|25-37-03-CL-*-8.08|260597": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/253703CL*8.08",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/253703CL*8.08"
 },
 "brevard|25-37-10-82-115.A-14.01|260546": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/25371082115.A14.01",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/25371082115.A14.01"
 },
@@ -7124,7 +7124,7 @@
 "duval|002588-0050|2026-0910TD": {
 "acreage": "$18,480.00",
 "assessed_value": 3104.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 18480.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -7840,7 +7840,7 @@
 },
 "duval|022299-0000|2026-0979TD": {
 "assessed_value": 5006.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 5006.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -7848,7 +7848,7 @@
 },
 "duval|022331-0000|2026-0986TD": {
 "assessed_value": 2506.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 5006.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8321,7 +8321,7 @@
 },
 "duval|031320-0000|2026-0981TD": {
 "assessed_value": 5542.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 10086.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8747,7 +8747,7 @@
 "duval|040165-0000|2026-0985TD": {
 "acreage": "$770.00",
 "assessed_value": 3976.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 13811.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8763,7 +8763,7 @@
 },
 "duval|040310-0000|2026-0982TD": {
 "assessed_value": 1972.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 9396.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8771,7 +8771,7 @@
 },
 "duval|040325-0000|2026-0983TD": {
 "assessed_value": 1925.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 9177.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8787,7 +8787,7 @@
 },
 "duval|040366-0000|2026-0984TD": {
 "assessed_value": 2063.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 9832.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8811,7 +8811,7 @@
 },
 "duval|040536-0075|2026-0952TD": {
 "assessed_value": 7241.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 7245.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8851,7 +8851,7 @@
 },
 "duval|041472-0000|2026-0909TD": {
 "assessed_value": 1604.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 45244.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8907,7 +8907,7 @@
 },
 "duval|045306-0000|2026-0958TD": {
 "assessed_value": 11327.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 11327.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8923,7 +8923,7 @@
 },
 "duval|045709-0000|2026-0951TD": {
 "assessed_value": 5731.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 13128.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8939,7 +8939,7 @@
 },
 "duval|045769-0000|2026-0953TD": {
 "assessed_value": 7165.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 11792.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8955,7 +8955,7 @@
 },
 "duval|045794-0000|2026-0962TD": {
 "assessed_value": 7165.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 11792.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8971,7 +8971,7 @@
 },
 "duval|045852-0000|2026-0944TD": {
 "assessed_value": 5893.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 8473.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -8979,10 +8979,10 @@
 },
 "duval|045892-0000|2026-1012TD": {
 "assessed_value": 9660.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 9660.0,
 "ok": true,
-"property_use": "0000 Vacant Res < 20 Acres",
+"property_use": "0200 Mobile Home",
 "url": "https://paopropertysearch.coj.net/Basic/Detail.aspx?RE=0458920000"
 },
 "duval|045921-0000|2026-0776TD": {
@@ -8995,7 +8995,7 @@
 },
 "duval|046010-0000|2026-0963TD": {
 "assessed_value": 5373.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 11792.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9019,7 +9019,7 @@
 },
 "duval|046207-0000|2026-0924TD": {
 "assessed_value": 5120.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 11792.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9059,7 +9059,7 @@
 },
 "duval|046713-0000|2026-0957TD": {
 "assessed_value": 4857.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 11127.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9171,7 +9171,7 @@
 },
 "duval|048195-0000|2026-0946TD": {
 "assessed_value": 5809.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 8526.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9315,7 +9315,7 @@
 },
 "duval|050519-0000|2026-0956TD": {
 "assessed_value": 7482.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 20079.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9355,7 +9355,7 @@
 },
 "duval|050997-0000|2026-1011TD": {
 "assessed_value": 10529.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 10529.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9379,7 +9379,7 @@
 },
 "duval|051542-0000|2026-0939TD": {
 "assessed_value": 6245.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 8928.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9427,7 +9427,7 @@
 },
 "duval|051760-0000|2026-0911TD": {
 "assessed_value": 3334.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 9968.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9443,7 +9443,7 @@
 },
 "duval|052146-0000|2026-0928TD": {
 "assessed_value": 11498.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 11498.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9467,7 +9467,7 @@
 },
 "duval|052254-0000|2026-0914TD": {
 "assessed_value": 11826.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 11826.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9475,7 +9475,7 @@
 },
 "duval|052364-0000|2026-0932TD": {
 "assessed_value": 12457.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 16614.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9499,7 +9499,7 @@
 },
 "duval|052703-0000|2026-0929TD": {
 "assessed_value": 4895.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 13419.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9595,7 +9595,7 @@
 },
 "duval|053753-0000|2026-0908TD": {
 "assessed_value": 341.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 8673.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9603,7 +9603,7 @@
 },
 "duval|053804-0000|2026-0965TD": {
 "assessed_value": 4944.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 8673.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9611,7 +9611,7 @@
 },
 "duval|053816-0100|2026-0925TD": {
 "assessed_value": 4944.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 8673.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9627,7 +9627,7 @@
 },
 "duval|053910-0000|2026-0915TD": {
 "assessed_value": 273.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 5894.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9635,7 +9635,7 @@
 },
 "duval|053945-0000|2026-0913TD": {
 "assessed_value": 341.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 8673.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9643,7 +9643,7 @@
 },
 "duval|053991-0000|2026-0940TD": {
 "assessed_value": 3792.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 9499.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9651,7 +9651,7 @@
 },
 "duval|054022-0000|2026-0959TD": {
 "assessed_value": 2414.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 6053.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9659,7 +9659,7 @@
 },
 "duval|054098-0000|2026-0950TD": {
 "assessed_value": 3792.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 9499.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9691,7 +9691,7 @@
 },
 "duval|054589-0000|2026-1010TD": {
 "assessed_value": 4253.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 8410.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9787,7 +9787,7 @@
 },
 "duval|055899-0030|2026-0947TD": {
 "assessed_value": 10769.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 10769.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9795,7 +9795,7 @@
 },
 "duval|055899-0100|2026-0948TD": {
 "assessed_value": 12238.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 12238.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10212,7 +10212,7 @@
 },
 "duval|076363-0000|2026-0943TD": {
 "assessed_value": 4765.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 17355.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10236,7 +10236,7 @@
 },
 "duval|076650-0000|2026-0935TD": {
 "assessed_value": 4702.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 19845.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10244,7 +10244,7 @@
 },
 "duval|076895-0000|2026-0941TD": {
 "assessed_value": 4315.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 11592.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10268,7 +10268,7 @@
 },
 "duval|077348-0000|2026-0961TD": {
 "assessed_value": 4870.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 15130.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10308,7 +10308,7 @@
 },
 "duval|083889-0000|2026-0954TD": {
 "assessed_value": 14792.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 14792.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10340,7 +10340,7 @@
 },
 "duval|084826-0010|2026-0912TD": {
 "assessed_value": 6758.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 10413.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10500,7 +10500,7 @@
 },
 "duval|086613-0000|2026-0968TD": {
 "assessed_value": 4907.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 8904.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10556,7 +10556,7 @@
 },
 "duval|087074-0000|2026-0966TD": {
 "assessed_value": 4292.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 7791.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10580,7 +10580,7 @@
 },
 "duval|087255-0000|2026-0964TD": {
 "assessed_value": 5241.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 10680.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10612,7 +10612,7 @@
 },
 "duval|087564-0000|2026-0942TD": {
 "assessed_value": 6447.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 14018.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -11102,7 +11102,7 @@
 },
 "duval|114183-0000|2026-0945TD": {
 "assessed_value": 5767.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 14485.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -11110,7 +11110,7 @@
 },
 "duval|114377-0030|2026-0969TD": {
 "assessed_value": 4126.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 9472.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -11118,7 +11118,7 @@
 },
 "duval|114427-0000|2026-0927TD": {
 "assessed_value": 11276.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 11276.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -11215,7 +11215,7 @@
 },
 "duval|116094-0000|2026-0955TD": {
 "assessed_value": 4554.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 9594.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -11964,7 +11964,7 @@
 "duval|156489-0000|2026-0977TD": {
 "acreage": "$1,190.00",
 "assessed_value": 1190.0,
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": 1190.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -20038,7 +20038,7 @@
 },
 "hillsborough|1572550200|2027-81": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-11-17T12:28:54+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -42219,6 +42219,12 @@
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/012328328700020"
 },
+"orange|012328328700030|2024-5080": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/012328328700030"
+},
 "orange|012328328700040|2024-5081": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-12-11T14:21:43+00:00",
@@ -42257,7 +42263,7 @@
 },
 "orange|012328328741023|2024-5137": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/012328328741023"
 },
@@ -42361,6 +42367,12 @@
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/032329018063030"
 },
+"orange|032329018073080|2024-10546": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/032329018073080"
+},
 "orange|032329018320100|2024-10589": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-11-27T12:55:12+00:00",
@@ -42378,6 +42390,12 @@
 "fetched_at": "2026-12-11T14:21:43+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/042329000000071"
+},
+"orange|042329386410120|2024-10902": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/042329386410120"
 },
 "orange|042330803454443|2024-15582": {
 "error": "no recognizable fields on page",
@@ -42441,7 +42459,7 @@
 },
 "orange|062128000000045|2024-2263": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/062128000000045"
 },
@@ -42489,7 +42507,7 @@
 },
 "orange|072229517403200|2024-7698": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/072229517403200"
 },
@@ -42510,6 +42528,12 @@
 "fetched_at": "2026-12-11T14:21:43+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/072329705829020"
+},
+"orange|072329706202040|2024-11212": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/072329706202040"
 },
 "orange|072329735932360|2024-11247": {
 "error": "no recognizable fields on page",
@@ -42582,6 +42606,12 @@
 "fetched_at": "2026-12-11T14:21:43+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/092128019670332"
+},
+"orange|092128019680160|2024-2370": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/092128019680160"
 },
 "orange|092128019680830|2024-2380": {
 "error": "no recognizable fields on page",
@@ -42660,6 +42690,12 @@
 "fetched_at": "2026-12-11T14:21:43+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/102329372614306"
+},
+"orange|102329529838030|2024-11484": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/102329529838030"
 },
 "orange|102330034406010|2024-15911": {
 "error": "no recognizable fields on page",
@@ -42929,6 +42965,12 @@
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/162329253502140"
 },
+"orange|162329253504200|2024-11776": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/162329253504200"
+},
 "orange|162329253508150|2024-11780": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-10-23T09:18:31+00:00",
@@ -43003,7 +43045,7 @@
 },
 "orange|182229253402090|2024-8236": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/182229253402090"
 },
@@ -43058,6 +43100,12 @@
 "fetched_at": "2026-10-31T10:14:27+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/182430759001050"
+},
+"orange|192229178807030|2024-8375": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/192229178807030"
 },
 "orange|192229696001030|2024-8433": {
 "error": "no recognizable fields on page",
@@ -43147,7 +43195,7 @@
 },
 "orange|222227666000480|2024-658": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/222227666000480"
 },
@@ -43193,6 +43241,12 @@
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/232229160202112"
 },
+"orange|232229330002110|2024-8647": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/232229330002110"
+},
 "orange|232229597400311|2024-8661": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-11-14T11:02:55+00:00",
@@ -43225,7 +43279,7 @@
 },
 "orange|232428584401013|2024-6437": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/232428584401013"
 },
@@ -43234,6 +43288,12 @@
 "fetched_at": "2026-10-23T09:18:31+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/232429824500740"
+},
+"orange|242128848100710|2024-3132": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/242128848100710"
 },
 "orange|242228757316070|2024-4507": {
 "error": "no recognizable fields on page",
@@ -43285,11 +43345,23 @@
 "source": "reportall"
 }
 },
+"orange|242232621403250|2024-18918": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/242232621403250"
+},
 "orange|242232621403960|2024-18929": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-12-12T14:23:23+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/242232621403960"
+},
+"orange|242232621404060|2024-18930": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/242232621404060"
 },
 "orange|242330897700970|2024-16617": {
 "error": "no recognizable fields on page",
@@ -43308,6 +43380,12 @@
 "fetched_at": "2026-10-24T08:44:52+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252228035215210"
+},
+"orange|252228181003210|2024-4548": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252228181003210"
 },
 "orange|252229393200509|2024-8785": {
 "error": "no recognizable fields on page",
@@ -43353,6 +43431,12 @@
 "source": "reportall"
 }
 },
+"orange|252232621502240|2024-18972": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252232621502240"
+},
 "orange|252328498003000|2024-5805": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-12-05T12:35:23+00:00",
@@ -43367,13 +43451,25 @@
 },
 "orange|252328498603405|2024-5834": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252328498603405"
 },
+"orange|252328498603501|2024-5837": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252328498603501"
+},
+"orange|252328498603504|2024-5839": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252328498603504"
+},
 "orange|252328498633002|2024-5845": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252328498633002"
 },
@@ -43382,6 +43478,12 @@
 "fetched_at": "2026-10-23T09:18:31+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252329000000027"
+},
+"orange|252329000000084|2024-12247": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252329000000084"
 },
 "orange|252329444401770|2024-12263": {
 "error": "no recognizable fields on page",
@@ -43449,13 +43551,13 @@
 },
 "orange|262329713002715|2024-12291": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/262329713002715"
 },
 "orange|262329713009784|2024-12296": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/262329713009784"
 },
@@ -43516,6 +43618,18 @@
 "fetched_at": "2026-10-29T10:33:55+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/272230041803161"
+},
+"orange|272329801201014|2024-12357": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/272329801201014"
+},
+"orange|272329801201026|2024-12361": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/272329801201026"
 },
 "orange|272428064700709|2024-6476": {
 "error": "no recognizable fields on page",
@@ -43596,6 +43710,12 @@
 "fetched_at": "2026-12-01T14:23:32+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/292130783006040"
+},
+"orange|292229916002101|2024-9363": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/292229916002101"
 },
 "orange|292232788200420|2024-19036": {
 "error": "no recognizable fields on page",
@@ -43755,7 +43875,7 @@
 },
 "orange|312427300031330|2024-1659": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427300031330"
 },
@@ -43773,7 +43893,7 @@
 },
 "orange|312427700700102|2024-1689": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700102"
 },
@@ -43803,7 +43923,7 @@
 },
 "orange|312427700700118|2024-1695": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700118"
 },
@@ -43857,7 +43977,7 @@
 },
 "orange|312427700700226|2024-1716": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700226"
 },
@@ -43937,6 +44057,12 @@
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/322229548600640"
 },
+"orange|322229900410030|2024-9724": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/322229900410030"
+},
 "orange|322229900607070|2024-9771": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-12-11T14:21:43+00:00",
@@ -43948,6 +44074,12 @@
 "fetched_at": "2026-10-07T10:58:25+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/322230900015940"
+},
+"orange|332228310009300|2024-4818": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/332228310009300"
 },
 "orange|332229000000095|2024-9779": {
 "error": "no recognizable fields on page",
@@ -44023,7 +44155,7 @@
 },
 "orange|342428929200013|2024-6526": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/342428929200013"
 },
@@ -44038,6 +44170,12 @@
 "fetched_at": "2026-10-07T10:58:25+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/342429112700415"
+},
+"orange|352027664500060|2024-333": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/352027664500060"
 },
 "orange|352129691200170|2024-7199": {
 "error": "no recognizable fields on page",
@@ -44071,7 +44209,7 @@
 },
 "orange|352428435602608|2024-6570": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/352428435602608"
 },
@@ -44123,6 +44261,12 @@
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/362228120990104"
 },
+"orange|362228285707360|2024-4969": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/362228285707360"
+},
 "orange|362228641602150|2024-5000": {
 "error": "no recognizable fields on page",
 "fetched_at": "2026-12-11T14:21:43+00:00",
@@ -44158,6 +44302,12 @@
 "fetched_at": "2026-11-20T12:14:10+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/362327916203390"
+},
+"orange|362428535900393|2024-6651": {
+"error": "no recognizable fields on page",
+"fetched_at": "2026-12-18T10:11:54+00:00",
+"ok": false,
+"url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/362428535900393"
 },
 "orange|362430497501370|2024-17013": {
 "error": "no recognizable fields on page",
@@ -44239,49 +44389,49 @@
 },
 "osceola|052527254800011070|8002024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800011070",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800011070"
 },
 "osceola|052527254800011310|8102024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800011310",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800011310"
 },
 "osceola|052527254800012110|8132024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800012110",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800012110"
 },
 "osceola|052527254800013190|8262024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013190",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013190"
 },
 "osceola|052527254800013210|8282024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013210",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013210"
 },
 "osceola|052527254800013270|8292024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013270",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013270"
 },
 "osceola|052527254800013290|8302024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013290",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013290"
 },
 "osceola|052527254800013370|8312024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013370",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013370"
 },
@@ -44354,7 +44504,7 @@
 },
 "osceola|092732000024130020|20052024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=092732000024130020",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=092732000024130020"
 },
@@ -44415,7 +44565,7 @@
 },
 "osceola|1126300170000100G0|21412022": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=1126300170000100G0",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=1126300170000100G0"
 },
@@ -44451,7 +44601,7 @@
 },
 "osceola|132528115400010920|26072024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=132528115400010920",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=132528115400010920"
 },
@@ -44481,13 +44631,13 @@
 },
 "osceola|1332342780000A0410|27102024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=1332342780000A0410",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=1332342780000A0410"
 },
 "osceola|1332342780000C0640|27202024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=1332342780000C0640",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=1332342780000C0640"
 },
@@ -44566,13 +44716,13 @@
 },
 "osceola|192732000013110020|38212024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=192732000013110020",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=192732000013110020"
 },
 "osceola|19273200003134001F|38312024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=19273200003134001F",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=19273200003134001F"
 },
@@ -44609,13 +44759,13 @@
 },
 "osceola|212529176000010070|40072024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=212529176000010070",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=212529176000010070"
 },
 "osceola|212529176000010080|40082024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=212529176000010080",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=212529176000010080"
 },
@@ -44652,13 +44802,13 @@
 },
 "osceola|23273160004221002A|42272024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=23273160004221002A",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=23273160004221002A"
 },
 "osceola|23273160004422002A|42362024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=23273160004422002A",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=23273160004422002A"
 },
@@ -44695,7 +44845,7 @@
 },
 "osceola|242732273500011830|44322024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=242732273500011830",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=242732273500011830"
 },
@@ -44726,7 +44876,7 @@
 },
 "osceola|252531432000014450|41862022": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=252531432000014450",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=252531432000014450"
 },
@@ -44851,19 +45001,19 @@
 },
 "osceola|2526286170000F0110|48372024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=2526286170000F0110",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=2526286170000F0110"
 },
 "osceola|25273100002322002D|48582024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=25273100002322002D",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=25273100002322002D"
 },
 "osceola|25273199950232002E|49082024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=25273199950232002E",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=25273199950232002E"
 },
@@ -44887,7 +45037,7 @@
 },
 "osceola|262630061300012210|67382020": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=262630061300012210",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=262630061300012210"
 },
@@ -45046,19 +45196,19 @@
 },
 "osceola|362733000028400000|61862024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=362733000028400000",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=362733000028400000"
 },
 "osceola|362733000033700000|58492022": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=362733000033700000",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=362733000033700000"
 },
 "osceola|362733000051300000|61982024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=362733000051300000",
-"fetched_at": "2026-12-10T14:22:21+00:00",
+"fetched_at": "2026-12-18T10:11:54+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=362733000051300000"
 },
