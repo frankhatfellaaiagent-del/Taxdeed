@@ -1,0 +1,61 @@
+{
+  "started_at": "2026-12-19T09:48:57+00:00",
+  "counties": {
+    "columbia": {
+      "status": "ok",
+      "records": 0,
+      "url": "https://columbiaclerk.com/clerk-services/tax-deeds/upcoming-tax-deed-sales/",
+      "robots": "robots.txt permits required paths",
+      "sale_dates": [],
+      "finished_at": "2026-12-19T09:49:00+00:00"
+    },
+    "hardee": {
+      "status": "ok",
+      "records": 0,
+      "url": "https://www.hardeeclerk.com/departments/tax-deeds/tax-deed-sales/",
+      "robots": "robots.txt permits required paths",
+      "sale_dates": [],
+      "finished_at": "2026-12-19T09:49:05+00:00"
+    },
+    "levy": {
+      "status": "ok",
+      "records": 25,
+      "url": "https://online.levyclerk.com/TaxSmartWeb",
+      "robots": "robots.txt permits required paths",
+      "sale_dates": [
+        "01/11/2027",
+        "02/08/2027"
+      ],
+      "finished_at": "2026-12-19T09:49:13+00:00"
+    },
+    "okaloosa": {
+      "status": "ok",
+      "records": 0,
+      "url": "https://www.bid4assets.com/OkaloosaFLTax/listings",
+      "robots": "robots.txt HTTP 404; treating as no restrictions",
+      "sale_dates": [],
+      "finished_at": "2026-12-19T09:49:17+00:00"
+    },
+    "stjohns": {
+      "status": "ok",
+      "records": 1,
+      "url": "https://apps.stjohnsclerk.com/TaxSmart",
+      "robots": "robots.txt permits required paths",
+      "sale_dates": [
+        "02/17/2027"
+      ],
+      "finished_at": "2026-12-19T09:49:27+00:00"
+    },
+    "sumter": {
+      "status": "ok",
+      "records": 10,
+      "url": "https://www.sumterclerk.com/tax-deed-sales",
+      "robots": "robots.txt permits required paths",
+      "sale_dates": [
+        "01/07/2027"
+      ],
+      "finished_at": "2026-12-19T09:49:35+00:00"
+    }
+  },
+  "finished_at": "2026-12-19T09:49:35+00:00"
+}
