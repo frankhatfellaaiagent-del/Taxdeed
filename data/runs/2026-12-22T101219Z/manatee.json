@@ -1,0 +1,32 @@
+[
+  {
+    "county": "manatee",
+    "sale_date": "02/22/2027",
+    "sale_time": "10:00 AM ET",
+    "auction_type": "TAXDEED",
+    "case_number": "2026TD000279",
+    "certificate_number": "2024-3538",
+    "parcel_id": "4229910007",
+    "owner_name": "",
+    "property_address": "2101 19TH AVE W, BRADENTON, FL- 34205",
+    "property_use": "",
+    "acreage": "",
+    "opening_bid": 17084.79,
+    "assessed_value": null,
+    "auction_status": "02/22/2027 10:00 AM ET",
+    "auction_url": "https://www.manatee.realforeclose.com/index.cfm?zaction=auction&zmethod=details&AID=1535008&bypassPage=1",
+    "appraiser_url": "https://www.manateepao.com/parcel/?parid=4229910007",
+    "clerk_case_url": "",
+    "source_host": "www.manatee.realforeclose.com",
+    "scraped_at": "2026-12-22T10:33:30+00:00",
+    "raw_fields": {
+      "auction type": "TAXDEED",
+      "case": "2026TD000279",
+      "certificate": "2024-3538",
+      "opening bid": "$17,084.79",
+      "parcel id": "4229910007",
+      "property address": "2101 19TH AVE W",
+      "(cont:property_address)": "BRADENTON, FL- 34205"
+    }
+  }
+]
