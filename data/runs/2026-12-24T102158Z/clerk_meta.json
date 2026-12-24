@@ -1,0 +1,62 @@
+{
+  "started_at": "2026-12-24T11:00:11+00:00",
+  "counties": {
+    "columbia": {
+      "status": "ok",
+      "records": 25,
+      "url": "https://columbiaclerk.com/clerk-services/tax-deeds/upcoming-tax-deed-sales/",
+      "robots": "robots.txt permits required paths",
+      "sale_dates": [
+        "02/01/2027"
+      ],
+      "finished_at": "2026-12-24T11:00:15+00:00"
+    },
+    "hardee": {
+      "status": "ok",
+      "records": 0,
+      "url": "https://www.hardeeclerk.com/departments/tax-deeds/tax-deed-sales/",
+      "robots": "robots.txt permits required paths",
+      "sale_dates": [],
+      "finished_at": "2026-12-24T11:00:19+00:00"
+    },
+    "levy": {
+      "status": "ok",
+      "records": 26,
+      "url": "https://online.levyclerk.com/TaxSmartWeb",
+      "robots": "robots.txt permits required paths",
+      "sale_dates": [
+        "01/11/2027",
+        "02/08/2027"
+      ],
+      "finished_at": "2026-12-24T11:00:27+00:00"
+    },
+    "okaloosa": {
+      "status": "ok",
+      "records": 0,
+      "url": "https://www.bid4assets.com/OkaloosaFLTax/listings",
+      "robots": "robots.txt HTTP 404; treating as no restrictions",
+      "sale_dates": [],
+      "finished_at": "2026-12-24T11:00:31+00:00"
+    },
+    "stjohns": {
+      "status": "error",
+      "records": 0,
+      "url": "https://apps.stjohnsclerk.com/TaxSmart",
+      "robots": "robots.txt unreachable (ReadTimeout); proceeding politely",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='apps.stjohnsclerk.com', port=443): Read timed out. (read timeout=30)",
+      "traceback": "Traceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 540, in _make_request\n    response = conn.getresponse()\n               ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py\", line 664, in getresponse\n    httplib_response = super().getresponse()\n                       ^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 1478, in getresponse\n    response.begin()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py\", line 343, in begin\n    version, status, reason = self._read_status()\n                              ^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n           ^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py\", line 837, in urlopen\n    retries = retries.increment(\n              ^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py\", line 519, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='apps.stjohnsclerk.com', port=443): Read timed out. (read timeout=30)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/Taxdeed/Taxdeed/scraper/clerk_scrape.py\", line 616, in scrape_clerk_counties\n    recs = collector(entry, session, rate)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/Taxdeed/Taxdeed/scraper/clerk_scrape.py\", line 304, in collect_taxsmart\n    r = session.get(url, timeout=30)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='apps.stjohnsclerk.com', port=443): Read timed out. (read timeout=30)\n",
+      "finished_at": "2026-12-24T11:01:16+00:00"
+    },
+    "sumter": {
+      "status": "ok",
+      "records": 10,
+      "url": "https://www.sumterclerk.com/tax-deed-sales",
+      "robots": "robots.txt permits required paths",
+      "sale_dates": [
+        "01/07/2027"
+      ],
+      "finished_at": "2026-12-24T11:01:20+00:00"
+    }
+  },
+  "finished_at": "2026-12-24T11:01:20+00:00"
+}
