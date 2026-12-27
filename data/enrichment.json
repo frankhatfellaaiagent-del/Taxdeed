@@ -284,7 +284,7 @@
 },
 "alachua|11908-000-000|TD 2026-040": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=11908-000-000",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=11908-000-000"
 },
@@ -14292,7 +14292,7 @@
 },
 "flagler|2110282775000400340|26-077 TDC": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=598&LayerID=9801&PageTypeID=4&PageID=4330&Q=1542956115&KeyValue=21-10-28-2775-00040-0340",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=598&LayerID=9801&PageTypeID=4&PageID=4330&Q=1542956115&KeyValue=21-10-28-2775-00040-0340"
 },
@@ -22289,7 +22289,7 @@
 },
 "lake|01-22-24-250003700000|01248-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "11263 SW 9TH CT PEMBROKE PINES, FL 33025 Update Mailing Address",
 "ok": true,
@@ -22316,7 +22316,7 @@
 },
 "lake|02-22-24-000200000500|01299-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "17630 COUNTY ROAD 33 GROVELAND, FL 34736 Update Mailing Address",
 "ok": true,
@@ -22406,7 +22406,7 @@
 },
 "lake|05-24-25-010000000300|02323-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "122 E LAKE AVE LONGWOOD, FL 32750 Update Mailing Address",
 "ok": true,
@@ -22505,7 +22505,7 @@
 },
 "lake|08-18-27-010006801100|03933-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "122 E LAKE AVE LONGWOOD, FL 32750 Update Mailing Address",
 "ok": true,
@@ -22568,7 +22568,7 @@
 },
 "lake|09-18-29-000300003600|05418-2021": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "40130 SWIFT RD EUSTIS, FL 32736-9560 Update Mailing Address",
 "ok": true,
@@ -22631,7 +22631,7 @@
 },
 "lake|11-24-24-000100008700|01653-2020": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "3497 MCWILLIAMS RD MURRYSVILLE, PA 15668-1716 Update Mailing Address",
 "ok": true,
@@ -22640,7 +22640,7 @@
 },
 "lake|12-18-26-060000500500|02383-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "753 WINOGENE AVE UMATILLA, FL 32784 Update Mailing Address",
 "ok": true,
@@ -22658,7 +22658,7 @@
 },
 "lake|12-19-26-125000005700|02728-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "933 MARIETTA LN EUSTIS, FL 32726 Update Mailing Address",
 "ok": true,
@@ -22712,7 +22712,7 @@
 },
 "lake|13-18-26-080000000600|02396-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "20 DAVIS AVE UMATILLA, FL 32784 Update Mailing Address",
 "ok": true,
@@ -22757,7 +22757,7 @@
 },
 "lake|13-23-25-190500006700|02280-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "PO BOX 311104 TAMPA, FL 33608-1104 Update Mailing Address",
 "ok": true,
@@ -22820,7 +22820,7 @@
 },
 "lake|16-19-27-000400000800|04066-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "420 LEXINGTON AVE STE 2035 NEW YORK, NY 10170 Update Mailing Address",
 "ok": true,
@@ -22973,7 +22973,7 @@
 },
 "lake|22-19-24-020000A00900|00681-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "2338 OLIVET AVE LEESBURG, FL 34748 Update Mailing Address",
 "ok": true,
@@ -22991,7 +22991,7 @@
 },
 "lake|22-19-24-080000I00101|00701-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "1004 NEBRASKA ST LEESBURG, FL 34748 Update Mailing Address",
 "ok": true,
@@ -23144,7 +23144,7 @@
 },
 "lake|25-24-26-191000012500|03618-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "95 MORTIMER STREET SUITE 333 LONDON LONDON W1W 7GB Update Mailing Address",
 "ok": true,
@@ -23171,7 +23171,7 @@
 },
 "lake|26-19-26-060000A00100|02878-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "6137 ROUND LAKE RD APOPKA, FL 32712 Update Mailing Address",
 "ok": true,
@@ -23180,7 +23180,7 @@
 },
 "lake|26-19-26-060000A00101|02879-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "6137 ROUND LAKE RD APOPKA, FL 32712 Update Mailing Address",
 "ok": true,
@@ -23307,7 +23307,7 @@
 },
 "lake|29-19-27-240000B00100|04241-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "1465 N HIGHLAND ST MOUNT DORA, FL 32757 Update Mailing Address",
 "ok": true,
@@ -23352,7 +23352,7 @@
 },
 "lake|31-19-26-022500004600|02981-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "30015 TAVARES RIDGE BLVD TAVARES, FL 32778 Update Mailing Address",
 "ok": true,
@@ -23379,7 +23379,7 @@
 },
 "lake|32-19-27-180000A01500|04270-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "280 S SIMPSON ST MOUNT DORA, FL 32757 Update Mailing Address",
 "ok": true,
@@ -23505,7 +23505,7 @@
 },
 "lake|36-17-28-010014200100|04691-2024": {
 "assessed_value": "Taxable Value",
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "3729 CONNOR AVE SAINT LOUIS, MO 63121 Update Mailing Address",
 "ok": true,
@@ -24665,7 +24665,7 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=09-44-25-03-00001.0040"
 },
 "lee|09-45-21-01-00000.0470|2026001532": {
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": true,
 "owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=09-45-21-01-00000.0470"
@@ -24689,7 +24689,7 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=09-45-25-P3-00200.5010"
 },
 "lee|09-45-25-P3-00200.8503|2026001416": {
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": true,
 "owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=09-45-25-P3-00200.8503"
@@ -25296,13 +25296,13 @@
 },
 "lee|14-44-27-02-00005.024A|2026001276": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=14-44-27-02-00005.024A"
 },
 "lee|14-44-27-02-00006.0070|2026001163": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=14-44-27-02-00006.0070"
 },
@@ -25404,7 +25404,7 @@
 },
 "lee|15-44-27-02-00006.0230|2026001170": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=15-44-27-02-00006.0230"
 },
@@ -25848,7 +25848,7 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=18-46-25-01-00000.1390"
 },
 "lee|19-43-24-C2-05587.0310|2026001307": {
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": true,
 "owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=19-43-24-C2-05587.0310"
@@ -26138,7 +26138,7 @@
 },
 "lee|21-44-27-05-00020.0040|2026001180": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=21-44-27-05-00020.0040"
 },
@@ -26375,7 +26375,7 @@
 },
 "lee|23-44-27-02-00005.0100|2026001200": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=23-44-27-02-00005.0100"
 },
@@ -26393,7 +26393,7 @@
 },
 "lee|23-44-27-03-00011.0100|2026000977": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=23-44-27-03-00011.0100"
 },
@@ -26411,7 +26411,7 @@
 },
 "lee|23-44-27-08-00030.013A|2026000913": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=23-44-27-08-00030.013A"
 },
@@ -26522,7 +26522,7 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=24-44-22-00-00018.0000"
 },
 "lee|24-44-23-C3-00973.0180|2026001337": {
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": true,
 "owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=24-44-23-C3-00973.0180"
@@ -26850,7 +26850,7 @@
 },
 "lee|25-44-27-05-00020.0170|2026000975": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=25-44-27-05-00020.0170"
 },
@@ -26862,7 +26862,7 @@
 },
 "lee|25-44-27-09-00033.013A|2026000976": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=25-44-27-09-00033.013A"
 },
@@ -26961,7 +26961,7 @@
 },
 "lee|26-44-27-09-00035.0230|2026000984": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=26-44-27-09-00035.0230"
 },
@@ -27070,7 +27070,7 @@
 },
 "lee|27-44-27-01-00001.0160|2026000981": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=27-44-27-01-00001.0160"
 },
@@ -27198,14 +27198,14 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=28-44-22-10-0000B.0150"
 },
 "lee|28-44-23-C3-04849.0630|2026001530": {
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": true,
 "owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=28-44-23-C3-04849.0630"
 },
 "lee|28-44-27-02-00008.0130|2026000985": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=28-44-27-02-00008.0130"
 },
@@ -27259,7 +27259,7 @@
 },
 "lee|28-45-27-07-00032.0290|2026001007": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=28-45-27-07-00032.0290"
 },
@@ -27387,7 +27387,7 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=29-45-24-00-00003.0240"
 },
 "lee|29-45-25-03-00003.3120|2026001437": {
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": true,
 "owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=29-45-25-03-00003.3120"
@@ -27429,7 +27429,7 @@
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=30-43-26-01-00001.0680"
 },
 "lee|30-43-26-01-00005.0050|2026001439": {
-"fetched_at": "2026-11-26T13:09:17+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": true,
 "owner_name": "Owner Of Record [Change Mailing Address] Address History Information Site Address Site Address maintained by E911 Program Addressing NOTE: This Property Description is a condensed version of the origi",
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=30-43-26-01-00005.0050"
@@ -27587,7 +27587,7 @@
 },
 "lee|31-44-27-09-00006.0220|2026000944": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=31-44-27-09-00006.0220"
 },
@@ -27689,7 +27689,7 @@
 },
 "lee|32-44-27-20-00006.0150|2026000952": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=32-44-27-20-00006.0150"
 },
@@ -27954,7 +27954,7 @@
 },
 "lee|35-44-27-03-00010.0060|2026000987": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=35-44-27-03-00010.0060"
 },
@@ -27978,7 +27978,7 @@
 },
 "lee|35-44-27-11-00042.001B|2026001011": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=35-44-27-11-00042.001B"
 },
@@ -28302,13 +28302,13 @@
 },
 "lee|36-44-27-09-00035.0080|2026000990": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=36-44-27-09-00035.0080"
 },
 "lee|36-44-27-11-00044.012B|2026001193": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://www.leepa.org/Scripts/PropertyQuery/PropertyQuery.aspx?STRAP=36-44-27-11-00044.012B"
 },
@@ -44441,7 +44441,7 @@
 },
 "orange|032229419700070|2024-7472": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/032229419700070"
 },
@@ -44477,7 +44477,7 @@
 },
 "orange|032329140206140|2024-10611": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/032329140206140"
 },
@@ -44543,7 +44543,7 @@
 },
 "orange|052329962310160|2024-11149": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/052329962310160"
 },
@@ -44645,7 +44645,7 @@
 },
 "orange|072329735948360|2024-11256": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/072329735948360"
 },
@@ -44693,7 +44693,7 @@
 },
 "orange|092128019670260|2024-2361": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/092128019670260"
 },
@@ -44741,7 +44741,7 @@
 },
 "orange|092330733103201|2024-15876": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/092330733103201"
 },
@@ -44921,13 +44921,13 @@
 },
 "orange|132232621300340|2024-18363": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/132232621300340"
 },
 "orange|132232621301740|2024-18374": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/132232621301740"
 },
@@ -45005,7 +45005,7 @@
 },
 "orange|162128471500410|2024-2893": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/162128471500410"
 },
@@ -45023,7 +45023,7 @@
 },
 "orange|162229805601040|2024-8186": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/162229805601040"
 },
@@ -45181,13 +45181,13 @@
 },
 "orange|182233000000029|2024-19584": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/182233000000029"
 },
 "orange|182233000000047|2024-19587": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/182233000000047"
 },
@@ -45393,7 +45393,7 @@
 },
 "orange|242228757316070|2024-4507": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/242228757316070"
 },
@@ -45449,7 +45449,7 @@
 },
 "orange|242232621403960|2024-18929": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/242232621403960"
 },
@@ -45953,7 +45953,7 @@
 },
 "orange|312427300007250|2024-1615": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427300007250"
 },
@@ -45983,7 +45983,7 @@
 },
 "orange|312427700700101|2024-1688": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700101"
 },
@@ -46001,13 +46001,13 @@
 },
 "orange|312427700700108|2024-1691": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700108"
 },
 "orange|312427700700111|2024-1693": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700111"
 },
@@ -46031,7 +46031,7 @@
 },
 "orange|312427700700133|2024-1704": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700133"
 },
@@ -46049,7 +46049,7 @@
 },
 "orange|312427700700214|2024-1708": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700214"
 },
@@ -46067,7 +46067,7 @@
 },
 "orange|312427700700220|2024-1712": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427700700220"
 },
@@ -66153,7 +66153,7 @@
 },
 "seminole|18-21-30-509-0000-024B|20260096/2024-002957": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://www.scpafl.org/search/parcels/details?PID=18-21-30-509-0000-024B"
 },
@@ -66235,7 +66235,7 @@
 },
 "seminole|25-19-30-5AG-0715-0010|20260080/2024-004167": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://www.scpafl.org/search/parcels/details?PID=25-19-30-5AG-0715-0010"
 },
@@ -66333,7 +66333,7 @@
 },
 "seminole|35-19-30-505-0000-0260|20260118/2024-006065": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://www.scpafl.org/search/parcels/details?PID=35-19-30-505-0000-0260"
 },
@@ -66373,7 +66373,7 @@
 },
 "seminole|36-19-30-514-0000-0080|20260123/2024-006421": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://www.scpafl.org/search/parcels/details?PID=36-19-30-514-0000-0080"
 },
@@ -66859,7 +66859,7 @@
 },
 "stlucie|3420-510-1042-000-8|26-279": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/342051010420008"
 },
@@ -66877,25 +66877,25 @@
 },
 "stlucie|3420-520-0095-000-8|26-280": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/342052000950008"
 },
 "stlucie|3420-560-0016-000-5|26-283": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/342056000160005"
 },
 "stlucie|3420-560-1923-000-3|26-286": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/342056019230003"
 },
 "stlucie|3420-605-0453-000-6|26-290": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/342060504530006"
 },
@@ -67015,7 +67015,7 @@
 },
 "sumter|F31B134|5087": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
@@ -67040,13 +67040,13 @@
 },
 "sumter|F32U009|5086": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
 "sumter|F35A152|5085": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
@@ -67107,7 +67107,7 @@
 },
 "sumter|G26B12104|5081": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
@@ -67119,7 +67119,7 @@
 },
 "sumter|G29A334|5079": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://sumterpa.com"
 },
@@ -67149,25 +67149,25 @@
 },
 "sumter|J23-075|5078": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://sumterpa.com"
 },
 "sumter|M18A123|5083": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
 "sumter|N09-016|5080": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
 "sumter|N15-034|5084": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://SUMTERPA.COM"
 },
@@ -67914,7 +67914,7 @@
 },
 "volusia|424229000020|05048-24": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://publicaccess.vcgov.org/volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=424229000020"
 },
@@ -68812,7 +68812,7 @@
 },
 "volusia|700959000110|01283-24": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://publicaccess.vcgov.org/volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=700959000110"
 },
@@ -69190,7 +69190,7 @@
 },
 "volusia|803601000291|02337-24": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-20T09:59:27+00:00",
+"fetched_at": "2026-12-27T10:55:11+00:00",
 "ok": false,
 "url": "http://publicaccess.vcgov.org/volusia/search/CommonSearch.aspx?mode=REALPROP&UseSearch=no&altpin=803601000291"
 },
