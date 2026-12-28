@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:32:57+00:00",
+  "generated_at": "2026-12-28T11:28:56+00:00",
   "seed_url": "https://www.volusia.realtaxdeed.com/",
   "counties": [
     {
@@ -36,13 +36,6 @@
       "url": "https://www.broward.realtaxdeed.com/",
       "host": "www.broward.realtaxdeed.com",
       "label": "Broward Taxdeed"
-    },
-    {
-      "slug": "calhoun",
-      "name": "Calhoun",
-      "url": "https://www.calhoun.realtaxdeed.com/",
-      "host": "www.calhoun.realtaxdeed.com",
-      "label": "Calhoun Taxdeed"
     },
     {
       "slug": "charlotte",
@@ -614,5 +607,7 @@
       "kind": "taxdeed"
     }
   ],
-  "client_list_missing": []
+  "client_list_missing": [
+    "Calhoun"
+  ]
 }
