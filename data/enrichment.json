@@ -17776,7 +17776,7 @@
 },
 "highlands|C-22-37-30-110-1030-0390|25001082": {
 "error": "HTTPSConnectionPool(host='www.hcpao.org', port=443): Max retries exceeded with url: /Search/Parcel/30372211010300390C (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] ",
-"fetched_at": "2026-12-11T14:21:43+00:00",
+"fetched_at": "2026-12-29T11:34:42+00:00",
 "ok": false,
 "url": "https://www.hcpao.org/Search/Parcel/30372211010300390C"
 },
@@ -28394,7 +28394,7 @@
 },
 "leon|11152400D0300|26-0116": {
 "error": "403 Client Error: Forbidden for url: https://search.leonpa.gov/Property/Details/11152400D0300?mode=&UseSearch=no&pin=11152400D0300",
-"fetched_at": "2026-10-15T08:57:09+00:00",
+"fetched_at": "2026-12-29T11:34:42+00:00",
 "ok": false,
 "url": "http://www.leonpa.org/pt/Datalets/Datalet.aspx?mode=&UseSearch=no&pin=11152400D0300"
 },
@@ -29078,7 +29078,7 @@
 },
 "leon|321715C0080|26-0063": {
 "error": "403 Client Error: Forbidden for url: https://search.leonpa.gov/Property/Details/321715C0080?mode=&UseSearch=no&pin=321715C0080",
-"fetched_at": "2026-10-15T08:57:09+00:00",
+"fetched_at": "2026-12-29T11:34:42+00:00",
 "ok": false,
 "url": "http://www.leonpa.org/pt/Datalets/Datalet.aspx?mode=&UseSearch=no&pin=321715C0080"
 },
@@ -29172,7 +29172,7 @@
 },
 "leon|410125D0100|26-0065": {
 "error": "403 Client Error: Forbidden for url: https://search.leonpa.gov/Property/Details/410125D0100?mode=&UseSearch=no&pin=410125D0100",
-"fetched_at": "2026-10-21T09:12:36+00:00",
+"fetched_at": "2026-12-29T11:34:42+00:00",
 "ok": false,
 "url": "http://www.leonpa.org/pt/Datalets/Datalet.aspx?mode=&UseSearch=no&pin=410125D0100"
 },
@@ -29266,6 +29266,12 @@
 "ok": false,
 "url": "http://www.leonpa.org/pt/Datalets/Datalet.aspx?mode=&UseSearch=no&pin=4112202190000"
 },
+"leon|411315A0220|25-0067": {
+"error": "403 Client Error: Forbidden for url: https://search.leonpa.gov/Property/Details/411315A0220?mode=&UseSearch=no&pin=411315A0220",
+"fetched_at": "2026-12-29T11:34:42+00:00",
+"ok": false,
+"url": "http://www.leonpa.org/pt/Datalets/Datalet.aspx?mode=&UseSearch=no&pin=411315A0220"
+},
 "leon|411315J0060|26-0230": {
 "error": "403 Client Error: Forbidden for url: https://search.leonpa.gov/Property/Details/411315J0060?mode=&UseSearch=no&pin=411315J0060",
 "fetched_at": "2026-10-22T09:14:52+00:00",
@@ -29334,7 +29340,7 @@
 },
 "leon|4307030020010|26-0107": {
 "error": "403 Client Error: Forbidden for url: https://search.leonpa.gov/Property/Details/4307030020010?mode=&UseSearch=no&pin=4307030020010",
-"fetched_at": "2026-10-15T08:57:09+00:00",
+"fetched_at": "2026-12-29T11:34:42+00:00",
 "ok": false,
 "url": "http://www.leonpa.org/pt/Datalets/Datalet.aspx?mode=&UseSearch=no&pin=4307030020010"
 },
@@ -29346,7 +29352,7 @@
 },
 "leon|441230C0160|26-0219": {
 "error": "403 Client Error: Forbidden for url: https://search.leonpa.gov/Property/Details/441230C0160?mode=&UseSearch=no&pin=441230C0160",
-"fetched_at": "2026-10-29T10:33:55+00:00",
+"fetched_at": "2026-12-29T11:34:42+00:00",
 "ok": false,
 "url": "http://www.leonpa.org/pt/Datalets/Datalet.aspx?mode=&UseSearch=no&pin=441230C0160"
 },
@@ -29403,6 +29409,12 @@
 "fetched_at": "2026-10-29T10:33:55+00:00",
 "ok": false,
 "url": "http://www.leonpa.org/pt/Datalets/Datalet.aspx?mode=&UseSearch=no&pin=4612200630000"
+},
+"leon|4615140000370|26-0007": {
+"error": "403 Client Error: Forbidden for url: https://search.leonpa.gov/Property/Details/4615140000370?mode=&UseSearch=no&pin=4615140000370",
+"fetched_at": "2026-12-29T11:34:42+00:00",
+"ok": false,
+"url": "http://www.leonpa.org/pt/Datalets/Datalet.aspx?mode=&UseSearch=no&pin=4615140000370"
 },
 "leon|4701202370000|26-0240": {
 "error": "403 Client Error: Forbidden for url: https://search.leonpa.gov/Property/Details/4701202370000?mode=&UseSearch=no&pin=4701202370000",
@@ -29592,7 +29604,7 @@
 },
 "manatee|4229910007|2026TD000279": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-22T10:50:37+00:00",
+"fetched_at": "2026-12-29T11:34:42+00:00",
 "ok": false,
 "url": "https://www.manateepao.com/parcel/?parid=4229910007"
 },
@@ -66931,7 +66943,7 @@
 },
 "stlucie|4414-601-0022-000-8|26-189": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-22T10:50:37+00:00",
+"fetched_at": "2026-12-29T11:34:42+00:00",
 "ok": false,
 "url": "https://apps.paslc.gov/rerecordcard/441460100220008"
 },
