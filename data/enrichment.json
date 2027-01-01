@@ -15,6 +15,30 @@
 },
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=00310-012-000"
 },
+"alachua|01056-000-000|TD 2026-086": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01056-000-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01056-000-000"
+},
+"alachua|01058-000-000|TD 2026-083": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01058-000-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01058-000-000"
+},
+"alachua|01059-000-000|TD 2026-084": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01059-000-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01059-000-000"
+},
+"alachua|01346-003-001|TD 2026-088": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01346-003-001",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01346-003-001"
+},
 "alachua|01386-100-062|TD 2026-020": {
 "appraiser_error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01386-100-062",
 "fetched_at": "2026-08-28T01:25:07+00:00",
@@ -32,6 +56,12 @@
 "source": "reportall"
 },
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01386-100-062"
+},
+"alachua|01488-010-006|TD 2026-089": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01488-010-006",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01488-010-006"
 },
 "alachua|01488-315-000|TD 2026-049": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01488-315-000",
@@ -57,6 +87,12 @@
 },
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=01550-001-000"
 },
+"alachua|02081-000-000|TD 2026-085": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=02081-000-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=02081-000-000"
+},
 "alachua|02684-000-000|TD 2026-024": {
 "appraiser_error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=02684-000-000",
 "fetched_at": "2026-08-28T01:25:07+00:00",
@@ -73,17 +109,41 @@
 },
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=02684-000-000"
 },
+"alachua|03093-000-000|TD 2026-096": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=03093-000-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=03093-000-000"
+},
+"alachua|04092-002-000|TD 2026-097": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=04092-002-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=04092-002-000"
+},
 "alachua|04165-005-000|TD 2026-046": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=04165-005-000",
 "fetched_at": "2026-12-30T11:21:15+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=04165-005-000"
 },
+"alachua|04592-005-000|TD 2026-090": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=04592-005-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=04592-005-000"
+},
 "alachua|04603-005-000|TD 2026-033": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=04603-005-000",
 "fetched_at": "2026-10-06T11:00:40+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=04603-005-000"
+},
+"alachua|04855-000-000|TD 2026-094": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=04855-000-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=04855-000-000"
 },
 "alachua|05045-018-000|TD 2026-074": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=05045-018-000",
@@ -102,6 +162,12 @@
 "fetched_at": "2026-10-08T11:16:31+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=05855-002-000"
+},
+"alachua|05887-000-000|TD 2026-087": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=05887-000-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=05887-000-000"
 },
 "alachua|05996-010-000|TD 2026-072": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=05996-010-000",
@@ -168,6 +234,12 @@
 "fetched_at": "2026-10-06T11:00:40+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=06890-036-000"
+},
+"alachua|06890-042-000|TD 2026-092": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=06890-042-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=06890-042-000"
 },
 "alachua|07214-031-000|TD 2026-028": {
 "appraiser_error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=07214-031-000",
@@ -246,6 +318,12 @@
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=10733-043-000"
 },
+"alachua|10835-000-000|TD 2026-091": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=10835-000-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=10835-000-000"
+},
 "alachua|10884-021-000|TD 2026-073": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=10884-021-000",
 "fetched_at": "2026-12-30T11:21:15+00:00",
@@ -318,17 +396,41 @@
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=14785-000-000"
 },
+"alachua|15941-001-000|TD 2026-082": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=15941-001-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=15941-001-000"
+},
+"alachua|15995-008-000|TD 2026-080": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=15995-008-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=15995-008-000"
+},
 "alachua|16186-001-000|TD 2026-075": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=16186-001-000",
 "fetched_at": "2026-12-30T11:21:15+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=16186-001-000"
 },
+"alachua|16189-002-030|TD 2026-081": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=16189-002-030",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=16189-002-030"
+},
 "alachua|16900-006-000|TD 2026-065": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=16900-006-000",
 "fetched_at": "2026-12-30T11:21:15+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=16900-006-000"
+},
+"alachua|17071-014-000|TD 2026-093": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=17071-014-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=17071-014-000"
 },
 "alachua|17215-003-001|TD 2026-060": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=17215-003-001",
@@ -354,11 +456,23 @@
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=17805-003-001"
 },
+"alachua|18002-001-000|TD 2026-079": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=18002-001-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=18002-001-000"
+},
 "alachua|18354-059-001|TD 2026-055": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=18354-059-001",
 "fetched_at": "2026-12-30T11:21:15+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=18354-059-001"
+},
+"alachua|18354-059-002|TD 2026-095": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=18354-059-002",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=18354-059-002"
 },
 "alachua|18593-011-000|TD 2026-059": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=1081&LayerID=26490&PageTypeID=4&PageID=10770&Q=320373606&KeyValue=18593-011-000",
@@ -712,6 +826,12 @@
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/application.aspx?AppID=834&LayerID=15170&PageTypeID=4&PageID=6825&Q=192963963&KeyValue=23438-000-000"
 },
+"bay|24333-000-000|2026-4238TD": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/application.aspx?AppID=834&LayerID=15170&PageTypeID=4&PageID=6825&Q=192963963&KeyValue=24333-000-000",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/application.aspx?AppID=834&LayerID=15170&PageTypeID=4&PageID=6825&Q=192963963&KeyValue=24333-000-000"
+},
 "bay|24522-000-000|2026-3910TD": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/application.aspx?AppID=834&LayerID=15170&PageTypeID=4&PageID=6825&Q=192963963&KeyValue=24522-000-000",
 "fetched_at": "2026-10-15T08:57:09+00:00",
@@ -940,7 +1060,7 @@
 },
 "brevard|23-35-13-01-105.B-32|260540": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/23351301105.B32",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/23351301105.B32"
 },
@@ -1222,7 +1342,7 @@
 },
 "brevard|25-37-03-CL-*-8.08|260597": {
 "error": "403 Client Error: Forbidden for url: https://www.bcpao.us/PropertySearch/#/parcel/253703CL*8.08",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://www.bcpao.us/PropertySearch/#/parcel/253703CL*8.08"
 },
@@ -2110,7 +2230,7 @@
 "url": "http://www.bcpa.net/RecInfo.asp?URL_Folio=494122AC0390"
 },
 "broward|494122-BD-0130|54501": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 90320.0,
 "mailing_address": "2875 NE 191 ST STE 601 AVENTURA FL 33180",
 "ok": true,
@@ -2563,7 +2683,7 @@
 "url": "http://www.bcpa.net/RecInfo.asp?URL_Folio=504136040030"
 },
 "broward|504201-AS-0900|54463": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 303070.0,
 "mailing_address": "MUHLSTRABE 12 *ULM DE 89077",
 "ok": true,
@@ -2789,7 +2909,7 @@
 "url": "http://www.bcpa.net/RecInfo.asp?URL_Folio=514210070070"
 },
 "broward|514210-NS-0530|54480": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 134730.0,
 "mailing_address": "3025 NW 212 STREET MIAMI GARDENS FL 33056",
 "ok": true,
@@ -2831,7 +2951,7 @@
 "url": "http://www.bcpa.net/RecInfo.asp?URL_Folio=514219BD0010"
 },
 "broward|514219-DK-0020|54493": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 139460.0,
 "mailing_address": "15476 NW 77 CT #144 MIAMI FL 33016",
 "ok": true,
@@ -7382,7 +7502,7 @@
 },
 "duval|000204-0000|2026-0727TD": {
 "assessed_value": 14879.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 17136.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -7440,7 +7560,7 @@
 "duval|001824-0010|2026-0754TD": {
 "acreage": "$34,020.00",
 "assessed_value": 65409.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 65409.0,
 "ok": true,
 "property_use": "0200 Mobile Home",
@@ -7533,7 +7653,7 @@
 },
 "duval|003493-0000|2026-0691TD": {
 "assessed_value": 52562.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 61827.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -7686,7 +7806,7 @@
 },
 "duval|005758-0000|2026-0707TD": {
 "assessed_value": 55391.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 92768.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -7734,7 +7854,7 @@
 },
 "duval|006139-0000|2026-0752TD": {
 "assessed_value": 45599.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 67484.0,
 "ok": true,
 "property_use": "0200 Mobile Home",
@@ -7818,7 +7938,7 @@
 },
 "duval|012199-0000|2026-0705TD": {
 "assessed_value": 59472.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 59472.0,
 "ok": true,
 "property_use": "7100 Church",
@@ -7915,7 +8035,7 @@
 },
 "duval|016084-0020|2026-0700TD": {
 "assessed_value": 21257.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 39360.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9154,7 +9274,7 @@
 },
 "duval|040491-0000|2026-0667TD": {
 "assessed_value": 38196.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 50022.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -9178,7 +9298,7 @@
 },
 "duval|040545-0000|2026-0672TD": {
 "assessed_value": 18111.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 26512.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9322,7 +9442,7 @@
 },
 "duval|045811-0000|2026-0679TD": {
 "assessed_value": 11792.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 11792.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9346,7 +9466,7 @@
 },
 "duval|045921-0000|2026-0776TD": {
 "assessed_value": 9672.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 12460.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9362,7 +9482,7 @@
 },
 "duval|046102-0000|2026-0764TD": {
 "assessed_value": 9672.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 12460.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9370,7 +9490,7 @@
 },
 "duval|046107-0000|2026-0671TD": {
 "assessed_value": 8814.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 8971.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9394,7 +9514,7 @@
 },
 "duval|046437-0000|2026-0782TD": {
 "assessed_value": 62220.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 62220.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -9402,7 +9522,7 @@
 },
 "duval|046511-0300|2026-0666TD": {
 "assessed_value": 12460.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 12460.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9474,7 +9594,7 @@
 },
 "duval|047218-0000|2026-0664TD": {
 "assessed_value": 6501.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 12015.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9482,7 +9602,7 @@
 },
 "duval|047240-0000|2026-0840TD": {
 "assessed_value": 164059.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 164059.0,
 "ok": true,
 "property_use": "1910 Professional Day Care",
@@ -9498,7 +9618,7 @@
 },
 "duval|047254-0050|2026-0688TD": {
 "assessed_value": 7915.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 13905.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9538,7 +9658,7 @@
 },
 "duval|048252-0000|2026-0695TD": {
 "assessed_value": 8240.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 14124.0,
 "ok": true,
 "property_use": "1700 Office 1-2 Story",
@@ -9554,7 +9674,7 @@
 },
 "duval|048435-0000|2026-0680TD": {
 "assessed_value": 6749.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 27090.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9578,7 +9698,7 @@
 },
 "duval|049161-0000|2026-0714TD": {
 "assessed_value": 129563.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 136173.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -9682,7 +9802,7 @@
 },
 "duval|050577-0000|2026-0747TD": {
 "assessed_value": 18709.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 50198.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9690,7 +9810,7 @@
 },
 "duval|050672-0000|2026-0678TD": {
 "assessed_value": 39694.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 48130.0,
 "ok": true,
 "property_use": "7100 Church",
@@ -9706,7 +9826,7 @@
 },
 "duval|050897-0000|2026-0755TD": {
 "assessed_value": 33133.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 40184.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -9722,7 +9842,7 @@
 },
 "duval|051526-0000|2026-0790TD": {
 "assessed_value": 41101.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 63464.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -9794,7 +9914,7 @@
 },
 "duval|051800-0000|2026-0785TD": {
 "assessed_value": 87180.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 87180.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -9882,7 +10002,7 @@
 },
 "duval|052715-0000|2026-0681TD": {
 "assessed_value": 8551.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 27616.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -9914,7 +10034,7 @@
 },
 "duval|053440-0000|2026-0792TD": {
 "assessed_value": 96432.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 96432.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -9946,7 +10066,7 @@
 },
 "duval|053716-0000|2026-0745TD": {
 "assessed_value": 10089.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 10089.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10074,7 +10194,7 @@
 },
 "duval|054592-0010|2026-0684TD": {
 "assessed_value": 43010.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 49651.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -10130,7 +10250,7 @@
 },
 "duval|055403-0000|2026-0674TD": {
 "assessed_value": 14595.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 33132.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10178,7 +10298,7 @@
 },
 "duval|056258-0000|2026-0770TD": {
 "assessed_value": 76894.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 76894.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -10338,7 +10458,7 @@
 },
 "duval|063450-0000|2026-0837TD": {
 "assessed_value": 179564.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 237200.0,
 "ok": true,
 "property_use": "4893 Warehouse/ Storage",
@@ -10387,7 +10507,7 @@
 },
 "duval|068088-0000|2026-0793TD": {
 "assessed_value": 48938.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 48938.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10435,7 +10555,7 @@
 },
 "duval|071156-0000|2026-0766TD": {
 "assessed_value": 156849.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 156849.0,
 "ok": true,
 "property_use": "0800 Multi-Family Units 2-9",
@@ -10547,7 +10667,7 @@
 },
 "duval|075887-0000|2026-0780TD": {
 "assessed_value": 70324.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 70324.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -10603,7 +10723,7 @@
 },
 "duval|076629-0000|2023-0629TD": {
 "assessed_value": 7245.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 10890.0,
 "ok": true,
 "property_use": "4000 Vacant Industrial",
@@ -10635,7 +10755,7 @@
 },
 "duval|077325-0010|2026-0757TD": {
 "assessed_value": 69928.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 84983.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -10675,7 +10795,7 @@
 },
 "duval|083666-0000|2026-0769TD": {
 "assessed_value": 18568.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 40717.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10691,7 +10811,7 @@
 },
 "duval|084286-0000|2026-0723TD": {
 "assessed_value": 41532.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 66606.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -10795,7 +10915,7 @@
 },
 "duval|085256-0000|2026-0706TD": {
 "assessed_value": 24947.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 24947.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -10803,7 +10923,7 @@
 },
 "duval|085468-0000|2026-0787TD": {
 "assessed_value": 57294.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 57294.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -10811,7 +10931,7 @@
 },
 "duval|085510-0000|2026-0743TD": {
 "assessed_value": 11792.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 11792.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -10835,7 +10955,7 @@
 },
 "duval|085984-0500|2026-0696TD": {
 "assessed_value": 74223.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 74223.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -10851,7 +10971,7 @@
 },
 "duval|086374-0000|2026-0762TD": {
 "assessed_value": 66857.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 66857.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -10923,7 +11043,7 @@
 },
 "duval|087073-0000|2026-0725TD": {
 "assessed_value": 65248.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 65248.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -11003,7 +11123,7 @@
 },
 "duval|087673-0000|2026-0838TD": {
 "assessed_value": 19650.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 20020.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -11051,7 +11171,7 @@
 },
 "duval|087970-0000|2026-0719TD": {
 "assessed_value": 75710.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 75710.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -11059,7 +11179,7 @@
 },
 "duval|088001-0000|2026-0703TD": {
 "assessed_value": 65797.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 68879.0,
 "ok": true,
 "property_use": "0800 Multi-Family Units 2-9",
@@ -11075,7 +11195,7 @@
 },
 "duval|088223-0000|2026-0718TD": {
 "assessed_value": 95919.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 95919.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -11847,7 +11967,7 @@
 },
 "duval|126758-0000|2026-0682TD": {
 "assessed_value": 6272.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 18900.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -11855,7 +11975,7 @@
 },
 "duval|126759-0000|2026-0683TD": {
 "assessed_value": 6272.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 18900.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -11863,7 +11983,7 @@
 },
 "duval|126761-0000|2026-0746TD": {
 "assessed_value": 6272.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 18900.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -11871,7 +11991,7 @@
 },
 "duval|126765-0000|2026-0693TD": {
 "assessed_value": 6272.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 18900.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -11879,7 +11999,7 @@
 },
 "duval|126767-0000|2026-0694TD": {
 "assessed_value": 6272.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 18900.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -11903,7 +12023,7 @@
 },
 "duval|130311-0000|2026-0791TD": {
 "assessed_value": 114376.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 139698.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -11927,7 +12047,7 @@
 },
 "duval|132141-0000|2026-0744TD": {
 "assessed_value": 52462.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 59242.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -11951,7 +12071,7 @@
 },
 "duval|133092-0000|2026-0748TD": {
 "assessed_value": 19921.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 20264.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -12348,7 +12468,7 @@
 "duval|156513-0000|2026-0875TD": {
 "acreage": "$595.00",
 "assessed_value": 595.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 595.0,
 "ok": true,
 "property_use": "0000 Vacant Res < 20 Acres",
@@ -12356,7 +12476,7 @@
 },
 "duval|157154-0000|2026-0708TD": {
 "assessed_value": 110134.0,
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 111255.0,
 "ok": true,
 "property_use": "0100 Single Family",
@@ -12729,8 +12849,15 @@
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=012S312000005007"
 },
+"escambia|012S312000005010|2024 TD 004326": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "CSS LLC",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=012S312000005010"
+},
 "escambia|012S312000011002|2023 TD 004156": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "RICHARDSON LOWELL E JR",
 "property_use": "VACANT RESIDENTIAL",
@@ -12758,7 +12885,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=042S303001000002"
 },
 "escambia|042S304000000045|2024 TD 002005": {
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "COPE JOANNA L",
 "property_use": "SINGLE FAMILY RESID",
@@ -12821,6 +12948,13 @@
 "owner_name": "TORREY JULIA LEE EST OF",
 "property_use": "VACANT RESIDENTIAL",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=055N303133000001"
+},
+"escambia|065N301202000000|2024 TD 005775": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "FUGITT TANYA M",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=065N301202000000"
 },
 "escambia|071S292000050004|2024 TD 000063": {
 "fetched_at": "2026-12-01T14:23:32+00:00",
@@ -12886,7 +13020,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=091S302101022008"
 },
 "escambia|092S300600008010|2024 TD 002166": {
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "BETTIS LEROY EST OF",
 "property_use": "SINGLE FAMILY RESID",
@@ -12909,7 +13043,7 @@
 }
 },
 "escambia|092S301001001139|2024 TD 002237": {
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "SMITH WILLIAM J",
 "property_use": "SINGLE FAMILY RESID",
@@ -12930,6 +13064,13 @@
 "parcel_address": "3231 N Q St",
 "source": "reportall"
 }
+},
+"escambia|093S322000006002|2024 TD 005312": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "MARTIN EQUITY SERVICES LLC",
+"property_use": "SINGLE FAMILY - TOWNHOME",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=093S322000006002"
 },
 "escambia|093S322000011002|2024 TD 005313": {
 "fetched_at": "2026-09-30T10:20:59+00:00",
@@ -13017,8 +13158,22 @@
 "property_use": "STORE/OFFICE/SFR",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=111S321000000005"
 },
+"escambia|112S312000070001|2024 TD 004431": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "CDC CAPITAL INVESTMENTS LLC TRUSTEE FOR 7100 LINDSKOG ST PENSACOLA LAND TRUST",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=112S312000070001"
+},
+"escambia|112S313000000056|2024 TD 004461": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "VANDER CATHERINE J EST OF",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=112S313000000056"
+},
 "escambia|121S305201000001|2022 TD 000598": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "MOORER WILLIE J EST OF",
 "property_use": "SINGLE FAMILY RESID",
@@ -13038,6 +13193,27 @@
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=121S321103000007"
 },
+"escambia|121S321103000012|2024 TD 005232": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "BEULAH PROPERTY INVESTMENTS LLC",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=121S321103000012"
+},
+"escambia|122S313102001001|2024 TD 004514": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "SHEPPARD JAY",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=122S313102001001"
+},
+"escambia|123S322000012011|2024 TD 005330": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "BROWN LINDA J LIFE EST BROWN JAMIE L & BROWN LUKE",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=123S322000012011"
+},
 "escambia|123S322000024023|2024 TD 005359": {
 "fetched_at": "2026-10-30T10:36:45+00:00",
 "ok": true,
@@ -13045,8 +13221,22 @@
 "property_use": "MOBILE HOME",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=123S322000024023"
 },
+"escambia|123S322000028003|2024 TD 005318": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "BREWTON MARY K",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=123S322000028003"
+},
+"escambia|131N303000001005|2024 TD 005553": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "BAISDEN HELEN BRADLEY & BAISDEN ESTHER",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=131N303000001005"
+},
 "escambia|132S304400017009|2024 TD 002465": {
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "ORTEGA RAFAEL JR EST OF",
 "property_use": "SINGLE FAMILY RESID",
@@ -13090,7 +13280,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=142S306000000065"
 },
 "escambia|142S308001090002|2024 TD 002491": {
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "SENTERFITT SUZANNE EST OF",
 "property_use": "VACANT RESIDENTIAL",
@@ -13150,14 +13340,14 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=152S301000040012"
 },
 "escambia|152S301000130012|2024 TD 002527": {
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "GOLDSBY HAROLD O EST OF",
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=152S301000130012"
 },
 "escambia|152S306100011001|2024 TD 002579": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "WARD ROBERTA S",
 "property_use": "SINGLE FAMILY RESID",
@@ -13208,7 +13398,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=161S302350022003"
 },
 "escambia|162S302300001038|2024 TD 002668": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "CITY OF DAVID CHURCH INC",
 "property_use": "WAREHOUSE, DISTRIBUT",
@@ -13231,14 +13421,14 @@
 }
 },
 "escambia|162S304000040003|2024 TD 002706": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "CDC CAPITAL INVESTMENTS LLC",
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=162S304000040003"
 },
 "escambia|162S304101019001|2024 TD 002713": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "ETHRIDGE JOSEPH ETHRIDGE RONALD SMITH MARY ETHRIDGE DIANNA...",
 "property_use": "SINGLE FAMILY RESID",
@@ -13287,7 +13477,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=172S301300015036"
 },
 "escambia|172S301300020008|2024 TD 002756": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "CSS LLC",
 "property_use": "SINGLE FAMILY RESID",
@@ -13390,7 +13580,7 @@
 }
 },
 "escambia|172S301500190024|2024 TD 002857": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "CSS LLC",
 "property_use": "SINGLE FAMILY RESID",
@@ -13458,6 +13648,13 @@
 "property_use": "MOBILE HOME",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=181N313205000000"
 },
+"escambia|181S313401008001|2024 TD 004149": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "ENGSTROM CHERISH ANN",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=181S313401008001"
+},
 "escambia|182S306000081022|2024 TD 002938": {
 "fetched_at": "2026-08-28T01:58:02+00:00",
 "geom_backfilled_at": "2026-08-28T01:58:02+00:00",
@@ -13474,12 +13671,33 @@
 "source": "reportall"
 }
 },
+"escambia|191N304100020002|2024 TD 005617": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "CSS LLC",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=191N304100020002"
+},
 "escambia|201S301200640001|2024 TD 000802": {
 "fetched_at": "2026-11-01T11:05:14+00:00",
 "ok": true,
 "owner_name": "RAMIREZ SUSAN LIFE EST YATES JOSHUA",
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=201S301200640001"
+},
+"escambia|202S312100007012|2024 TD 004612": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "O CONNOR TERRY ANN",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=202S312100007012"
+},
+"escambia|202S314201000001|2024 TD 004625": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "FERDON KENNETH W",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=202S314201000001"
 },
 "escambia|211S301127000009|2024 TD 000877": {
 "fetched_at": "2026-12-01T14:23:32+00:00",
@@ -13561,7 +13779,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=231S302500025003"
 },
 "escambia|231S303400000002|2024 TD 001062": {
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "MCCALL JANET M EST OF",
 "property_use": "SINGLE FAMILY RESID",
@@ -13574,12 +13792,26 @@
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=232N314102000000"
 },
+"escambia|241S311300140006|2024 TD 004193": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "SMITH LUKER TRUSTEE FOR SMITH LUKER REVOCABLE LIVING TRUST 10-22-2026",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=241S311300140006"
+},
 "escambia|242N321101002003|2024 TD 006804": {
 "fetched_at": "2026-09-30T10:20:59+00:00",
 "ok": true,
 "owner_name": "HARRIS JESSICA M P",
 "property_use": "VACANT RESIDENTIAL - IMPROVED",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=242N321101002003"
+},
+"escambia|251S311305007011|2024 TD 004199": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "HAYES FLORENCE M",
+"property_use": "VACANT RESIDENTIAL",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=251S311305007011"
 },
 "escambia|252S313100007005|2024 TD 004731": {
 "fetched_at": "2026-11-01T11:05:14+00:00",
@@ -13638,14 +13870,14 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=301S307600011001"
 },
 "escambia|301S307902083013|2024 TD 001318": {
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "BEACON HOMES INVESTMENT GROUP LLC",
 "property_use": "SINGLE FAMILY - TOWNHOME",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=301S307902083013"
 },
 "escambia|312S302000007003|2024 TD 003008": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "WARE BARBARA RENEE",
 "property_use": "SINGLE FAMILY RESID",
@@ -13673,7 +13905,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=331S300401004015"
 },
 "escambia|331S302000811018|2024 TD 001427": {
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "MORTON ROBERT THOMAS",
 "property_use": "CONDO-RES UNIT",
@@ -13710,7 +13942,7 @@
 }
 },
 "escambia|332S301300021008|2024 TD 003077": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "GLEASON JESSICA RENEE 4/6 INT OLIVER SAMANTHA 1/6 INT GLEASON JONATHAN 1/6 INT",
 "property_use": "SINGLE FAMILY RESID",
@@ -13733,7 +13965,7 @@
 }
 },
 "escambia|332S301600011002|2024 TD 003104": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "CSS LLC",
 "property_use": "SINGLE FAMILY RESID",
@@ -13769,6 +14001,13 @@
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=332S311010003004"
 },
+"escambia|332S312000120001|2024 TD 004798": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "FILS GROUP LLC",
+"property_use": "AUTO SALES",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=332S312000120001"
+},
 "escambia|332S312400022003|2024 TD 004832": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
 "ok": true,
@@ -13782,6 +14021,13 @@
 "owner_name": "SOUTHERN LION LLC TRUSTEE FOR WAYCROSS 207 LAND TRUST",
 "property_use": "MOBILE HOME PARKS",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=332S312500011002"
+},
+"escambia|332S313000120007|2024 TD 004856": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "JONES NIKKI",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=332S313000120007"
 },
 "escambia|342S300011000008|2024 TD 003159": {
 "fetched_at": "2026-08-28T01:58:02+00:00",
@@ -13851,35 +14097,35 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=342S300930012002"
 },
 "escambia|342S300960040001|2024 TD 003338": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "EDGEWATER HOMES INC TRUSTEE FOR 51A FLORIDA LAND TRUST 02/28/18",
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=342S300960040001"
 },
 "escambia|342S301150025002|2024 TD 003373": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "CSS LLC",
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=342S301150025002"
 },
 "escambia|342S301152002017|2024 TD 003416": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "VARGAS LUIS S",
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=342S301152002017"
 },
 "escambia|342S301152015013|2024 TD 003415": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "CSS LLC",
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=342S301152015013"
 },
 "escambia|342S301172060003|2024 TD 003423": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "FIELDING HELEN 1/4 INT PATE ANNIE MAE 1/4 INT KING MARIE 1/4 INT PHETTEPLACE IRENE 1/4 INT",
 "property_use": "SINGLE FAMILY RESID",
@@ -13907,14 +14153,14 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=342S301310001131"
 },
 "escambia|342S301332119001|2024 TD 003463": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "GRAND FRAY LLC",
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=342S301332119001"
 },
 "escambia|342S301332140001|2024 TD 003465": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "GRAND FRAY LLC",
 "property_use": "SINGLE FAMILY RESID",
@@ -13935,14 +14181,14 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=352S304201001001"
 },
 "escambia|352S306000013004|2024 TD 003500": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "CSS LLC",
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=352S306000013004"
 },
 "escambia|352S308000006003|2024 TD 003516": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "CSS LLC",
 "property_use": "SINGLE FAMILY RESID",
@@ -13954,6 +14200,27 @@
 "owner_name": "REVIVAL CENTER INTERNATIONAL INC",
 "property_use": "CHURCH",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=352S311000001039"
+},
+"escambia|352S311000001147|2024 TD 005015": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "CHIEFS ENDEAVORS LLC",
+"property_use": "MULTI-FAMILY <=9",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=352S311000001147"
+},
+"escambia|352S311000001161|2024 TD 005031": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "CHIEFS ENDEAVORS LLC",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=352S311000001161"
+},
+"escambia|352S311000008090|2024 TD 004957": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "CSS LLC",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=352S311000008090"
 },
 "escambia|352S311000011112|2024 TD 004978": {
 "fetched_at": "2026-09-28T18:34:04+00:00",
@@ -13983,6 +14250,13 @@
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=352S311000014155"
 },
+"escambia|352S311000016014|2024 TD 004869": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "TORRES ABRAHAN",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=352S311000016014"
+},
 "escambia|352S311000016145|2024 TD 005012": {
 "fetched_at": "2026-10-01T10:50:35+00:00",
 "ok": true,
@@ -13990,22 +14264,29 @@
 "property_use": "MULTI-FAMILY <=9",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=352S311000016145"
 },
+"escambia|352S311000018111|2024 TD 004977": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "CHIEFS ENDEAVORS LLC",
+"property_use": "MULTI-FAMILY <=9",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=352S311000018111"
+},
 "escambia|352S311000020054|2023 TD 004812": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "MEISEL DAVID L",
 "property_use": "VACANT RESIDENTIAL",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=352S311000020054"
 },
 "escambia|362S301500031001|2024 TD 003523": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "MACFARLAND LINDA A",
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=362S301500031001"
 },
 "escambia|362S301500039001|2024 TD 003525": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "BEASLEY JAMES A",
 "property_use": "SINGLE FAMILY RESID",
@@ -14033,7 +14314,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=362S311008000005"
 },
 "escambia|372S301000026002|2024 TD 003567": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "CSS LLC",
 "property_use": "SINGLE FAMILY RESID",
@@ -14045,6 +14326,62 @@
 "owner_name": "THONGPAEN SUNGVARN THONGPAEN PANATPA",
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=372S301001022006"
+},
+"escambia|372S311303000023|2024 TD 005064": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "BASTANZI SVEN M",
+"property_use": "MULTI-FAMILY <=9",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=372S311303000023"
+},
+"escambia|372S311308001005|2024 TD 005076": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "CSS LLC",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=372S311308001005"
+},
+"escambia|372S311308040007|2024 TD 005077": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "ALBRECHT ERIN ALEXANDRA",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=372S311308040007"
+},
+"escambia|372S311309004003|2024 TD 005080": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "KELLY CLYDE D JR EST OF",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=372S311309004003"
+},
+"escambia|372S313300001003|2024 TD 005090": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "CSS LLC",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=372S313300001003"
+},
+"escambia|372S314100040004|2024 TD 005096": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "FILIP SERGHEI FILIP CATALINA",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=372S314100040004"
+},
+"escambia|381S311202013003|2024 TD 004251": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "MCQUEEN TAISHA MONIQUE",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=381S311202013003"
+},
+"escambia|391S313340022002|2024 TD 004295": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "PENNINGTON CHERYL MARIANN EST OF",
+"property_use": "SINGLE FAMILY RESID",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=391S313340022002"
 },
 "escambia|392N312010000004|2024 TD 006560": {
 "fetched_at": "2026-09-30T10:20:59+00:00",
@@ -14061,7 +14398,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=401S311000001011"
 },
 "escambia|421S302201003019|2024 TD 001655": {
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "TAULBEE TONYA M 1/4 INT BARNHILL KIMBERLY D 1/4 INT CARR ROBERT ANTHONY JR 1/4 INT KILPATRICK RICHARD EST OF 1/4 INT",
 "property_use": "SINGLE FAMILY RESID",
@@ -14117,7 +14454,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=461S302001005028"
 },
 "escambia|461S302001030015|2024 TD 001817": {
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "STEWART VIRGINIA ANNETTE EST OF",
 "property_use": "MULTI-FAMILY <=9",
@@ -14145,7 +14482,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=502S305010024019"
 },
 "escambia|502S305012009034|2024 TD 003687": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "RUE MAX LLC",
 "property_use": "SINGLE FAMILY RESID",
@@ -14159,7 +14496,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=502S305020005007"
 },
 "escambia|502S305020011004|2024 TD 003702": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "MILLS FLORENCE L EST OF",
 "property_use": "SINGLE FAMILY RESID",
@@ -14187,7 +14524,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=502S305050100005"
 },
 "escambia|502S305060044001|2024 TD 003734": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "15 PARK DR PENSACOLA LAND TRUST",
 "property_use": "SINGLE FAMILY RESID",
@@ -14201,14 +14538,14 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=502S305090003002"
 },
 "escambia|502S305090080003|2024 TD 003761": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "TOOKES JOHN DEREK TOOKES ANNIE MAE EST OF RAIMEY CAROLYN P EST OF",
 "property_use": "SINGLE FAMILY RESID",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=502S305090080003"
 },
 "escambia|502S306070007001|2024 TD 003806": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "MINDORO LLC",
 "property_use": "SINGLE FAMILY RESID",
@@ -14222,7 +14559,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=502S306090052003"
 },
 "escambia|502S306090134009|2024 TD 003824": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "GRAHAM JEANNE A",
 "property_use": "SINGLE FAMILY RESID",
@@ -14257,7 +14594,7 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=512S307062007031"
 },
 "escambia|512S307062008034|2024 TD 003885": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "LAMPLEY BURTON A EST OF & LAMPLEY GLENNA HAVENS EST OF LUTRICK PATRICIA ANN & LAMPLEY DAVID B",
 "property_use": "SINGLE FAMILY RESID",
@@ -14271,11 +14608,18 @@
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=592S301000002004"
 },
 "escambia|592S301000016005|2024 TD 003929": {
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "GREEN ANGELA 1/3 INT GREEN TRISTICA C 1/3 INT MARTIN KRISTY C 1/3 INT",
 "property_use": "MULTI-FAMILY <=9",
 "url": "http://www.escpa.org/cama/Detail_a.aspx?s=592S301000016005"
+},
+"escambia|592S302300021002|2024 TD 003973": {
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"owner_name": "BETCHY MASSEY AMY LYNN",
+"property_use": "SINGLE FAMILY - TOWNHOME",
+"url": "http://www.escpa.org/cama/Detail_a.aspx?s=592S302300021002"
 },
 "escambia|592S302700001005|2024 TD 003982": {
 "fetched_at": "2026-10-01T10:50:35+00:00",
@@ -19327,6 +19671,15 @@
 "property_use": "Description",
 "url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0134510025"
 },
+"hillsborough|0136690000|2027-95": {
+"assessed_value": "Exemptions",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"ok": true,
+"owner_name": "Search Clear",
+"property_use": "Description",
+"url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0136690000"
+},
 "hillsborough|0163293668|2026-818": {
 "assessed_value": "Exemptions",
 "fetched_at": "2026-09-30T10:20:59+00:00",
@@ -19347,7 +19700,7 @@
 },
 "hillsborough|0163558550|2027-49": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -19362,6 +19715,15 @@
 "owner_name": "Search Clear",
 "property_use": "Description",
 "url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0194300000"
+},
+"hillsborough|0201233006|2027-83": {
+"assessed_value": "Exemptions",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"ok": true,
+"owner_name": "Search Clear",
+"property_use": "Description",
+"url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0201233006"
 },
 "hillsborough|0213820384|2026-788": {
 "assessed_value": "Exemptions",
@@ -19489,7 +19851,7 @@
 },
 "hillsborough|0351729498|2027-46": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -19516,7 +19878,7 @@
 },
 "hillsborough|0374600000|2027-41": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -19595,6 +19957,15 @@
 "property_use": "Description",
 "url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0420655100"
 },
+"hillsborough|0422370000|2027-99": {
+"assessed_value": "Exemptions",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"ok": true,
+"owner_name": "Search Clear",
+"property_use": "Description",
+"url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0422370000"
+},
 "hillsborough|0426030100|2026-873": {
 "assessed_value": "Exemptions",
 "fetched_at": "2026-11-01T11:05:14+00:00",
@@ -19604,9 +19975,18 @@
 "property_use": "Description",
 "url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0426030100"
 },
+"hillsborough|0428440000|2027-97": {
+"assessed_value": "Exemptions",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"ok": true,
+"owner_name": "Search Clear",
+"property_use": "Description",
+"url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0428440000"
+},
 "hillsborough|0428460100|2027-57": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -19651,7 +20031,7 @@
 },
 "hillsborough|0467100000|2027-45": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -19667,23 +20047,50 @@
 "property_use": "Description",
 "url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0471216000"
 },
+"hillsborough|0471270000|2027-87": {
+"assessed_value": "Exemptions",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"ok": true,
+"owner_name": "Search Clear",
+"property_use": "Description",
+"url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0471270000"
+},
 "hillsborough|0482050000|2027-52": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
 "property_use": "Description",
 "url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0482050000"
 },
+"hillsborough|0482100000|2027-101": {
+"assessed_value": "Exemptions",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"ok": true,
+"owner_name": "Search Clear",
+"property_use": "Description",
+"url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0482100000"
+},
 "hillsborough|0488201064|2027-42": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
 "property_use": "Description",
 "url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0488201064"
+},
+"hillsborough|0488201408|2027-88": {
+"assessed_value": "Exemptions",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"ok": true,
+"owner_name": "Search Clear",
+"property_use": "Description",
+"url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0488201408"
 },
 "hillsborough|0498280000|2026-859": {
 "assessed_value": "Exemptions",
@@ -19693,6 +20100,15 @@
 "owner_name": "Search Clear",
 "property_use": "Description",
 "url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0498280000"
+},
+"hillsborough|0504210000|2027-89": {
+"assessed_value": "Exemptions",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"ok": true,
+"owner_name": "Search Clear",
+"property_use": "Description",
+"url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0504210000"
 },
 "hillsborough|0513580206|2026-877": {
 "assessed_value": "Exemptions",
@@ -19711,6 +20127,15 @@
 "owner_name": "Search Clear",
 "property_use": "Description",
 "url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0550990000"
+},
+"hillsborough|0567765162|2027-90": {
+"assessed_value": "Exemptions",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"ok": true,
+"owner_name": "Search Clear",
+"property_use": "Description",
+"url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0567765162"
 },
 "hillsborough|0578132030|2026-890": {
 "assessed_value": "Exemptions",
@@ -19736,6 +20161,15 @@
 "source": "reportall"
 }
 },
+"hillsborough|0592510588|2027-92": {
+"assessed_value": "Exemptions",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"ok": true,
+"owner_name": "Search Clear",
+"property_use": "Description",
+"url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0592510588"
+},
 "hillsborough|0594031992|2026-903": {
 "assessed_value": "Exemptions",
 "fetched_at": "2026-10-09T11:14:30+00:00",
@@ -19747,7 +20181,7 @@
 },
 "hillsborough|0612620000|2027-50": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -19780,6 +20214,15 @@
 "owner_name": "Search Clear",
 "property_use": "Description",
 "url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0615540525"
+},
+"hillsborough|0619760015|2027-94": {
+"assessed_value": "Exemptions",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"ok": true,
+"owner_name": "Search Clear",
+"property_use": "Description",
+"url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=0619760015"
 },
 "hillsborough|0620930000|2026-907": {
 "assessed_value": "Exemptions",
@@ -19936,7 +20379,7 @@
 },
 "hillsborough|0790500000|2027-53": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -20440,7 +20883,7 @@
 },
 "hillsborough|1488210452|2027-48": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -20536,7 +20979,7 @@
 },
 "hillsborough|1567180000|2027-54": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -20653,7 +21096,7 @@
 },
 "hillsborough|1726780000|2027-55": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -20680,7 +21123,7 @@
 },
 "hillsborough|1777950000|2027-56": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -20786,6 +21229,15 @@
 "property_use": "Description",
 "url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=1922250000"
 },
+"hillsborough|1988400220|2027-82": {
+"assessed_value": "Exemptions",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"ok": true,
+"owner_name": "Search Clear",
+"property_use": "Description",
+"url": "http://gis.hcpafl.org/propertysearch/#/search/basic/folio=1988400220"
+},
 "hillsborough|2030292TQ000005000070U|2026-881": {
 "assessed_value": "Exemptions",
 "fetched_at": "2026-12-19T09:49:37+00:00",
@@ -20806,7 +21258,7 @@
 },
 "hillsborough|2048250000|2027-60": {
 "assessed_value": "Exemptions",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "ok": true,
 "owner_name": "Search Clear",
@@ -44349,7 +44801,7 @@
 },
 "orange|012328328700030|2024-5080": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/012328328700030"
 },
@@ -44391,7 +44843,7 @@
 },
 "orange|012328328741023|2024-5137": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/012328328741023"
 },
@@ -44497,7 +44949,7 @@
 },
 "orange|032329018073080|2024-10546": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/032329018073080"
 },
@@ -44521,7 +44973,7 @@
 },
 "orange|042329386410120|2024-10902": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/042329386410120"
 },
@@ -44587,7 +45039,7 @@
 },
 "orange|062128000000045|2024-2263": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/062128000000045"
 },
@@ -44635,7 +45087,7 @@
 },
 "orange|072229517403200|2024-7698": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/072229517403200"
 },
@@ -44737,7 +45189,7 @@
 },
 "orange|092128019680160|2024-2370": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/092128019680160"
 },
@@ -45173,7 +45625,7 @@
 },
 "orange|182229253402090|2024-8236": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/182229253402090"
 },
@@ -45231,7 +45683,7 @@
 },
 "orange|192229178807030|2024-8375": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/192229178807030"
 },
@@ -45323,7 +45775,7 @@
 },
 "orange|222227666000480|2024-658": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/222227666000480"
 },
@@ -45407,7 +45859,7 @@
 },
 "orange|232428584401013|2024-6437": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/232428584401013"
 },
@@ -45419,7 +45871,7 @@
 },
 "orange|242128848100710|2024-3132": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/242128848100710"
 },
@@ -45475,7 +45927,7 @@
 },
 "orange|242232621403250|2024-18918": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/242232621403250"
 },
@@ -45487,7 +45939,7 @@
 },
 "orange|242232621404060|2024-18930": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/242232621404060"
 },
@@ -45511,7 +45963,7 @@
 },
 "orange|252228181003210|2024-4548": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252228181003210"
 },
@@ -45561,7 +46013,7 @@
 },
 "orange|252232621502240|2024-18972": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252232621502240"
 },
@@ -45579,25 +46031,25 @@
 },
 "orange|252328498603405|2024-5834": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252328498603405"
 },
 "orange|252328498603501|2024-5837": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252328498603501"
 },
 "orange|252328498603504|2024-5839": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252328498603504"
 },
 "orange|252328498633002|2024-5845": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252328498633002"
 },
@@ -45609,7 +46061,7 @@
 },
 "orange|252329000000084|2024-12247": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/252329000000084"
 },
@@ -45679,13 +46131,13 @@
 },
 "orange|262329713002715|2024-12291": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/262329713002715"
 },
 "orange|262329713009784|2024-12296": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/262329713009784"
 },
@@ -45749,13 +46201,13 @@
 },
 "orange|272329801201014|2024-12357": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/272329801201014"
 },
 "orange|272329801201026|2024-12361": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/272329801201026"
 },
@@ -45841,7 +46293,7 @@
 },
 "orange|292229916002101|2024-9363": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/292229916002101"
 },
@@ -46003,7 +46455,7 @@
 },
 "orange|312427300031330|2024-1659": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312427300031330"
 },
@@ -46187,7 +46639,7 @@
 },
 "orange|322229900410030|2024-9724": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/322229900410030"
 },
@@ -46205,7 +46657,7 @@
 },
 "orange|332228310009300|2024-4818": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/332228310009300"
 },
@@ -46301,7 +46753,7 @@
 },
 "orange|352027664500060|2024-333": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/352027664500060"
 },
@@ -46391,7 +46843,7 @@
 },
 "orange|362228285707360|2024-4969": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/362228285707360"
 },
@@ -46433,7 +46885,7 @@
 },
 "orange|362428535900393|2024-6651": {
 "error": "no recognizable fields on page",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/362428535900393"
 },
@@ -46517,49 +46969,49 @@
 },
 "osceola|052527254800011070|8002024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800011070",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800011070"
 },
 "osceola|052527254800011310|8102024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800011310",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800011310"
 },
 "osceola|052527254800012110|8132024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800012110",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800012110"
 },
 "osceola|052527254800013190|8262024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013190",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013190"
 },
 "osceola|052527254800013210|8282024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013210",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013210"
 },
 "osceola|052527254800013270|8292024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013270",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013270"
 },
 "osceola|052527254800013290|8302024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013290",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013290"
 },
 "osceola|052527254800013370|8312024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013370",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=052527254800013370"
 },
@@ -46632,7 +47084,7 @@
 },
 "osceola|092732000024130020|20052024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=092732000024130020",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=092732000024130020"
 },
@@ -46693,7 +47145,7 @@
 },
 "osceola|1126300170000100G0|21412022": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=1126300170000100G0",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=1126300170000100G0"
 },
@@ -46729,7 +47181,7 @@
 },
 "osceola|132528115400010920|26072024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=132528115400010920",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=132528115400010920"
 },
@@ -46759,13 +47211,13 @@
 },
 "osceola|1332342780000A0410|27102024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=1332342780000A0410",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=1332342780000A0410"
 },
 "osceola|1332342780000C0640|27202024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=1332342780000C0640",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=1332342780000C0640"
 },
@@ -46844,13 +47296,13 @@
 },
 "osceola|192732000013110020|38212024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=192732000013110020",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=192732000013110020"
 },
 "osceola|19273200003134001F|38312024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=19273200003134001F",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=19273200003134001F"
 },
@@ -46887,13 +47339,13 @@
 },
 "osceola|212529176000010070|40072024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=212529176000010070",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=212529176000010070"
 },
 "osceola|212529176000010080|40082024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=212529176000010080",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=212529176000010080"
 },
@@ -46930,13 +47382,13 @@
 },
 "osceola|23273160004221002A|42272024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=23273160004221002A",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=23273160004221002A"
 },
 "osceola|23273160004422002A|42362024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=23273160004422002A",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=23273160004422002A"
 },
@@ -46973,7 +47425,7 @@
 },
 "osceola|242732273500011830|44322024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=242732273500011830",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=242732273500011830"
 },
@@ -47004,7 +47456,7 @@
 },
 "osceola|252531432000014450|41862022": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=252531432000014450",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=252531432000014450"
 },
@@ -47129,19 +47581,19 @@
 },
 "osceola|2526286170000F0110|48372024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=2526286170000F0110",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=2526286170000F0110"
 },
 "osceola|25273100002322002D|48582024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=25273100002322002D",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=25273100002322002D"
 },
 "osceola|25273199950232002E|49082024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=25273199950232002E",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=25273199950232002E"
 },
@@ -47165,7 +47617,7 @@
 },
 "osceola|262630061300012210|67382020": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=262630061300012210",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=262630061300012210"
 },
@@ -47324,19 +47776,19 @@
 },
 "osceola|362733000028400000|61862024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=362733000028400000",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=362733000028400000"
 },
 "osceola|362733000033700000|58492022": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=362733000033700000",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=362733000033700000"
 },
 "osceola|362733000051300000|61982024": {
 "error": "404 Client Error: Not Found for url: http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=362733000051300000",
-"fetched_at": "2026-12-25T11:10:04+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": false,
 "url": "http://ira.property-appraiser.org/PropertySearch/Default.aspx?PIN=362733000051300000"
 },
@@ -47349,7 +47801,7 @@
 "palmbeach|00-37-41-33-03-047-0101|2026-2928TD": {
 "acreage": ".11",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -47360,7 +47812,7 @@
 "palmbeach|00-37-42-20-01-009-0090|2026-3213TD": {
 "acreage": ".42",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -47379,10 +47831,21 @@
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-40-42-14-00-000-8170"
 },
+"palmbeach|00-40-42-15-00-000-7560|2026-3256TD": {
+"acreage": "1.34",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions BARRIOS JOSEF & BARRIOS REBECCA 18718 91ST PL N LOXAHATCHEE FL 33470 5121 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-40-42-15-00-000-7560"
+},
 "palmbeach|00-40-42-36-00-000-3380|2026-3215TD": {
 "acreage": "1.14",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -47404,13 +47867,24 @@
 "palmbeach|00-41-40-34-00-000-5400|2026-3210TD": {
 "acreage": "2.40",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
 "owner_name": "Owner(s) Mailing Address Actions CLARKE BRIDGET M 12343 182ND RD N JUPITER FL 33478 2004 Change of Mailing Address",
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-41-40-34-00-000-5400"
+},
+"palmbeach|00-41-41-13-00-000-1480|2026-3259TD": {
+"acreage": "1.45",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions BASSOLINO VINCENT TRUST BASSOLINO LISA M TR 2324 NATIONAL DR BROOKLYN NY 11234 6831 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-41-41-13-00-000-1480"
 },
 "palmbeach|00-41-42-17-00-000-7890|2026-2959TD": {
 "acreage": "1.39",
@@ -47448,7 +47922,7 @@
 "palmbeach|00-41-42-33-00-000-3290|2026-3214TD": {
 "acreage": "2.26",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -47514,7 +47988,7 @@
 "palmbeach|00-42-41-01-05-012-0040|2026-3211TD": {
 "acreage": ".16",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -47532,6 +48006,17 @@
 "owner_name": "Owner(s) Mailing Address Actions MAJERCZAK JOSEPH EST 8438 SQUARE LAKE DR PALM BEACH GARDENS FL 33418 6140 Change of Mailing Address",
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-42-24-01-000-0632"
+},
+"palmbeach|00-42-43-01-05-017-0241|2026-3291TD": {
+"acreage": ".09",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions DANNIS HEATHCLIFF 4101 HADEN AVE WEST PALM BEACH FL 33407 3509 Change of Mailing Address",
+"property_use": "0110\u2014TOWNHOUSE",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-43-01-05-017-0241"
 },
 "palmbeach|00-42-43-01-05-018-0220|2026-2909TD": {
 "acreage": ".15",
@@ -47554,6 +48039,16 @@
 "owner_name": "Owner(s) Mailing Address Actions COTE KATHY A 5107 MARCIA PL WEST PALM BEACH FL 33407 1668 Change of Mailing Address",
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-43-02-02-007-0220"
+},
+"palmbeach|00-42-43-14-01-007-1010|2026-3292TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions PABON MARCIAL T & TORRES MARIA D 101 HASTINGS G WEST PALM BEACH FL 33417 1215 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-43-14-01-007-1010"
 },
 "palmbeach|00-42-43-22-02-005-1070|2026-3048TD": {
 "assessed_value": "Cap Differential",
@@ -47614,6 +48109,16 @@
 "owner_name": "Owner(s) Mailing Address Actions ANAYA LUIS JR & ANAYA STACEY G 313 NORWICH N WEST PALM BEACH FL 33417 7928 Change of Mailing Address",
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-43-23-14-014-3350"
+},
+"palmbeach|00-42-43-23-22-003-1040|2026-3290TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions LANDAU LEAH LANDAU SAMUEL & 1154 51 ST BROOKLYN NY 11219 3430 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-43-23-22-003-1040"
 },
 "palmbeach|00-42-43-23-25-014-3440|2026-3061TD": {
 "assessed_value": "Cap Differential",
@@ -47771,9 +48276,19 @@
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-43-28-24-005-2010"
 },
+"palmbeach|00-42-43-28-25-001-1290|2026-3299TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions KOREN AMEETA 11 WILD WOOD LN STE B CANAAN NH 03741 7164 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-43-28-25-001-1290"
+},
 "palmbeach|00-42-43-29-21-001-3040|2026-2873TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -47784,13 +48299,24 @@
 "palmbeach|00-42-43-35-16-000-0440|2026-2925TD": {
 "acreage": ".02",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
 "owner_name": "Owner(s) Mailing Address Actions HARRISON MARIE D 5663 DEWBERRY WAY WEST PALM BEACH FL 33415 4571 Change of Mailing Address",
 "property_use": "0000\u2014VACANT",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-43-35-16-000-0440"
+},
+"palmbeach|00-42-44-01-05-000-0610|2026-3269TD": {
+"acreage": ".24",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions TONY TIRES ROAD SERVICE INC 1815 10TH AVE N LAKE WORTH BEACH FL 33461 3367 Change of Mailing Address",
+"property_use": "2700\u2014AUTO SALES",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-44-01-05-000-0610"
 },
 "palmbeach|00-42-44-01-05-000-0620|2026-3057TD": {
 "acreage": ".24",
@@ -47817,7 +48343,7 @@
 "palmbeach|00-42-44-01-06-002-0080|2026-3235TD": {
 "acreage": ".21",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -47828,7 +48354,7 @@
 "palmbeach|00-42-44-01-08-002-0200|2026-2916TD": {
 "acreage": ".23",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-10-30T10:36:45+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -47908,6 +48434,47 @@
 "owner_name": "Owner(s) Mailing Address Actions EMORY TRUST 8081 S LAKE DR WEST PALM BEACH FL 33406 7825 Change of Mailing Address",
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-44-14-45-003-0050"
+},
+"palmbeach|00-42-44-14-56-000-0540|2026-3295TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions ADAMES MARIA 5800 FERNLEY DR W APT W54 WEST PALM BEACH FL 33415 8313 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-44-14-56-000-0540"
+},
+"palmbeach|00-42-44-19-09-000-0700|2026-3261TD": {
+"acreage": ".25",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions VAZQUEZ PATRICIA E 3486 LAGO DE TALAVERA LAKE WORTH FL 33467 1070 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-44-19-09-000-0700"
+},
+"palmbeach|00-42-44-21-05-019-5000|2026-3297TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions ORTIZ GLORIA 500 HOLYOKE LN LAKE WORTH FL 33467 2744 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-44-21-05-019-5000"
+},
+"palmbeach|00-42-44-21-21-000-4020|2026-3298TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions NEVILLE CHRISTOPHER S 243 SHADY BROOK LN SPRINGFIELD MA 01118 2434 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-44-21-21-000-4020"
 },
 "palmbeach|00-42-44-21-22-000-5210|2026-2880TD": {
 "assessed_value": "Cap Differential",
@@ -47997,13 +48564,23 @@
 },
 "palmbeach|00-42-45-23-20-000-5516|2026-3109TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
 "owner_name": "Owner(s) Mailing Address Actions VEGA MARIA C 5139 FLORIA DR BOYNTON BEACH FL 33437 5218 Change of Mailing Address",
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-45-23-20-000-5516"
+},
+"palmbeach|00-42-45-24-19-011-3262|2026-3255TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions ALLMAIER ESTERLILLY PO BOX 394 OAKDALE NY 11769 0394 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-45-24-19-011-3262"
 },
 "palmbeach|00-42-45-26-21-056-2010|2026-2876TD": {
 "assessed_value": "Cap Differential",
@@ -48029,7 +48606,7 @@
 "palmbeach|00-42-46-02-02-011-0010|2026-3237TD": {
 "acreage": ".03",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48050,7 +48627,7 @@
 "palmbeach|00-42-46-03-06-000-0150|2026-3245TD": {
 "acreage": ".13",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48061,7 +48638,7 @@
 "palmbeach|00-42-46-10-02-002-0120|2026-3244TD": {
 "acreage": ".14",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48072,7 +48649,7 @@
 "palmbeach|00-42-46-10-03-010-0410|2026-3115TD": {
 "acreage": ".14",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48083,7 +48660,7 @@
 "palmbeach|00-42-46-15-17-008-0170|2026-3110TD": {
 "acreage": ".22",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48101,6 +48678,16 @@
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-46-15-21-004-4070"
 },
+"palmbeach|00-42-46-15-21-006-1030|2026-3257TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions FISHMAN DOROTHY TRUST 21054 VIA EDEN BOCA RATON FL 33433 2205 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-46-15-21-006-1030"
+},
 "palmbeach|00-42-46-15-21-009-3030|2026-2947TD": {
 "assessed_value": "Cap Differential",
 "fetched_at": "2026-10-30T10:36:45+00:00",
@@ -48111,6 +48698,16 @@
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-46-15-21-009-3030"
 },
+"palmbeach|00-42-46-16-13-016-1030|2026-3246TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions STANZIONE PATRICIA 14887 BAL MORAL LN APT 103 DELRAY BEACH FL 33446 1390 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-46-16-13-016-1030"
+},
 "palmbeach|00-42-46-16-20-003-6050|2026-2948TD": {
 "assessed_value": "Cap Differential",
 "fetched_at": "2026-10-30T10:36:45+00:00",
@@ -48120,6 +48717,16 @@
 "owner_name": "Owner(s) Mailing Address Actions GOLDSTEIN DOROTHY L TRUST 7360 S ORIOLE BLVD UNIT 605 DELRAY BEACH FL 33446 3523 Change of Mailing Address",
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-46-16-20-003-6050"
+},
+"palmbeach|00-42-46-21-33-017-2030|2026-3302TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions DAP DEVELOPERS LLC 15055 MICHELANGELO BLVD APT 202 DELRAY BEACH FL 33446 6003 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-46-21-33-017-2030"
 },
 "palmbeach|00-42-46-22-07-005-1960|2026-3027TD": {
 "assessed_value": "Cap Differential",
@@ -48181,6 +48788,16 @@
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-46-22-17-005-1960"
 },
+"palmbeach|00-42-46-23-57-000-2920|2026-3284TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions WOODS LORRAINE D 15144 ASHLAND ST APT 292 DELRAY BEACH FL 33484 4178 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-46-23-57-000-2920"
+},
 "palmbeach|00-42-46-23-62-001-0060|2026-3119TD": {
 "assessed_value": "Cap Differential",
 "fetched_at": "2026-12-01T14:23:32+00:00",
@@ -48200,6 +48817,16 @@
 "owner_name": "Owner(s) Mailing Address Actions MORALES ANNA 283 FANSHAW G BOCA RATON FL 33434 6128 Change of Mailing Address",
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-47-08-05-007-2830"
+},
+"palmbeach|00-42-47-08-08-004-1330|2026-3303TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions WESTON VALERIE 133 DORSET D BOCA RATON FL 33434 3076 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-47-08-08-004-1330"
 },
 "palmbeach|00-42-47-08-08-008-3020|2026-2949TD": {
 "assessed_value": "Cap Differential",
@@ -48230,6 +48857,16 @@
 "owner_name": "Owner(s) Mailing Address Actions CULASSO ANIBAL J 3401 SW 160TH AVE STE 330 HOLLYWOOD FL 33027 6306 Change of Mailing Address",
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-47-08-16-002-0790"
+},
+"palmbeach|00-42-47-08-18-002-3038|2026-3305TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions BURIAN ANDREW & BURIAN RUTH Y 156 W PENN ST LONG BEACH NY 11561 4041",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-47-08-18-002-3038"
 },
 "palmbeach|00-42-47-08-18-003-4046|2026-3083TD": {
 "assessed_value": "Cap Differential",
@@ -48292,6 +48929,16 @@
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-47-17-05-014-2020"
 },
+"palmbeach|00-42-47-20-02-000-2504|2026-3306TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions TUNCER SEVDA 21476 JUEGO CIR APT 8B BOCA RATON FL 33433 2035 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-47-20-02-000-2504"
+},
 "palmbeach|00-42-47-20-03-000-4506|2026-2952TD": {
 "assessed_value": "Cap Differential",
 "fetched_at": "2026-10-30T10:36:45+00:00",
@@ -48305,7 +48952,7 @@
 "palmbeach|00-42-47-21-02-004-0090|2026-2885TD": {
 "acreage": ".22",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48333,6 +48980,17 @@
 "owner_name": "Owner(s) Mailing Address Actions YOUNG BARBARA L 7770 LAGO DEL MAR DR UNIT 804 BOCA RATON FL 33433 4904 Change of Mailing Address",
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-42-47-28-32-008-8040"
+},
+"palmbeach|00-42-47-29-11-000-0683|2026-3251TD": {
+"acreage": ".03",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions GDA64 PROPERTIES LLC 5035 KELLOGG RD TOLEDO OH 43615 4734 Change of Mailing Address",
+"property_use": "0110\u2014TOWNHOUSE",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-42-47-29-11-000-0683"
 },
 "palmbeach|00-42-47-31-15-000-0403|2026-2954TD": {
 "assessed_value": "Cap Differential",
@@ -48375,9 +49033,19 @@
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-43-41-06-15-000-0120"
 },
+"palmbeach|00-43-41-33-24-000-0010|2026-3247TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions PEREZ AMAILA M PROTECTION TRUST & PEREZ DYLAN C SPECIAL NEEDS TRUST & FAMILY NETWORK ON DISABILITIES OF FL INC 26750 US HIGHWAY 19 N CLEARWATER FL 33761 3400 Change of",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-43-41-33-24-000-0010"
+},
 "palmbeach|00-43-42-04-23-000-0210|2026-3085TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48406,6 +49074,17 @@
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-43-43-29-02-005-0030"
 },
+"palmbeach|00-43-43-30-15-011-0290|2026-3280TD": {
+"acreage": ".22",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions PHILLIPS MICHAEL D 721 BEECH RD WEST PALM BEACH FL 33409 6111 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-43-43-30-15-011-0290"
+},
 "palmbeach|00-43-44-17-29-000-2010|2026-3120TD": {
 "assessed_value": "Cap Differential",
 "fetched_at": "2026-12-01T14:23:32+00:00",
@@ -48428,11 +49107,11 @@
 },
 "palmbeach|00-43-44-17-38-000-2090|2026-3137TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
-"owner_name": "Owner(s) Mailing Address Actions HENRY BEATRICE J HENRY FERNANDO & 16104 TAWNEY RIDGE LN VICTORVILLE CA 92394 1521 Change of Mailing Address",
+"owner_name": "Owner(s) Mailing Address Actions LAKE CLARKE GARDENS CONDOMINIUM INC ROSENBAUM PLLC C/O 1700 PALM BEACH LAKES BLVD STE 600 WEST PALM BEACH FL 33401 2017 Change of Mailing Address",
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-43-44-17-38-000-2090"
 },
@@ -48470,13 +49149,57 @@
 "palmbeach|00-43-45-06-02-024-0121|2026-3217TD": {
 "acreage": ".07",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
 "owner_name": "Owner(s) Mailing Address Actions BOLIVARD TIFRANCE 3373 PLAZA PL LAKE WORTH FL 33462 3639 Change of Mailing Address",
 "property_use": "0000\u2014VACANT",
 "url": "https://pbcpao.gov/Property/Details?parcelId=00-43-45-06-02-024-0121"
+},
+"palmbeach|00-43-45-10-07-000-1240|2026-3265TD": {
+"acreage": ".11",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions RUSSELL CHARLES 211 BERKSHIRE J WEST PALM BEACH FL 33417 2164 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=00-43-45-10-07-000-1240"
+},
+"palmbeach|04-37-43-31-01-030-0080|2026-3263TD": {
+"acreage": ".10",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions GERVIS BENJAMIN EST SNEED IRMA PR 1432 NW AVENUE E BELLE GLADE FL 33430 2416 Change of Mailing Address",
+"property_use": "0800\u2014MULTIFAMILY < 5 UNITS",
+"url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-31-01-030-0080"
+},
+"palmbeach|04-37-43-31-01-030-0530|2026-3275TD": {
+"acreage": ".16",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions HOUSTON REALTY & INVESTMENT INC 685 S MAIN ST BELLE GLADE FL 33430 3915 Change of Mailing Address",
+"property_use": "0810\u2014MFR 5 TO 9 UNITS",
+"url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-31-01-030-0530"
+},
+"palmbeach|04-37-43-31-01-030-0550|2026-3260TD": {
+"acreage": ".08",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions HOUSTON REALTY INV INC 685 S MAIN ST BELLE GLADE FL 33430 3915 Change of Mailing Address",
+"property_use": "0800\u2014MULTIFAMILY < 5 UNITS",
+"url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-31-01-030-0550"
 },
 "palmbeach|04-37-43-31-01-030-0700|2026-2857TD": {
 "acreage": ".23",
@@ -48489,6 +49212,28 @@
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-31-01-030-0700"
 },
+"palmbeach|04-37-43-31-06-004-0170|2026-3283TD": {
+"acreage": ".06",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions HOUSTON REALTY & INVEST INC 685 S MAIN ST BELLE GLADE FL 33430 3915 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-31-06-004-0170"
+},
+"palmbeach|04-37-43-31-06-006-0180|2026-3264TD": {
+"acreage": ".07",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions SAUNDERS SHEILA R & MARTIN FRED L SR & BEDDEN DOLORES S & SELLERS DIANE SELLERS RONALD M & 418 W FRANCES AVE TAMPA FL 33602 1929 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-31-06-006-0180"
+},
 "palmbeach|04-37-43-31-07-002-0130|2026-3012TD": {
 "acreage": ".15",
 "assessed_value": "Cap Differential",
@@ -48500,6 +49245,28 @@
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-31-07-002-0130"
 },
+"palmbeach|04-37-43-31-08-000-1140|2026-3282TD": {
+"acreage": ".31",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions BROWN JOHNNY L 133 SW AVENUE D BELLE GLADE FL 33430 3417 Change of Mailing Address",
+"property_use": "0101\u2014SINGLE FAMILY-COMM ZONING",
+"url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-31-08-000-1140"
+},
+"palmbeach|04-37-43-31-14-000-0370|2026-3285TD": {
+"acreage": ".19",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions PENSCO TRUST FBO 14939 SW 37TH ST FORT LAUDERDALE FL 33331 2739 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-31-14-000-0370"
+},
 "palmbeach|04-37-43-31-17-000-0060|2026-3009TD": {
 "acreage": ".23",
 "assessed_value": "Cap Differential",
@@ -48510,6 +49277,17 @@
 "owner_name": "Owner(s) Mailing Address Actions SMITH ETHEL M EST 265 NW 10TH ST BELLE GLADE FL 33430 2927 Change of Mailing Address",
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-31-17-000-0060"
+},
+"palmbeach|04-37-43-31-26-005-0600|2026-3286TD": {
+"acreage": ".10",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions HOUSTON VENTURES INC 685 S MAIN ST BELLE GLADE FL 33430 3915 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-31-26-005-0600"
 },
 "palmbeach|04-37-43-41-07-002-0251|2026-2854TD": {
 "acreage": ".27",
@@ -48547,13 +49325,46 @@
 "palmbeach|04-37-43-42-05-003-0160|2026-3236TD": {
 "acreage": ".06",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
 "owner_name": "Owner(s) Mailing Address Actions COFFIE & COFFIE LLC 256 SW AVENUE B BELLE GLADE FL 33430 3475 Change of Mailing Address",
 "property_use": "0800\u2014MULTIFAMILY < 5 UNITS",
 "url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-42-05-003-0160"
+},
+"palmbeach|04-37-43-42-05-004-0280|2026-3288TD": {
+"acreage": ".06",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions HOUSTON REALTY & INV INC 685 S MAIN ST BELLE GLADE FL 33430 3915 Change of Mailing Address",
+"property_use": "0800\u2014MULTIFAMILY < 5 UNITS",
+"url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-42-05-004-0280"
+},
+"palmbeach|04-37-43-42-06-006-0190|2026-3289TD": {
+"acreage": ".12",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions COFFIE & COFFIE LLC 34 NE AVENUE H BELLE GLADE FL 33430 2083 Change of Mailing Address",
+"property_use": "0800\u2014MULTIFAMILY < 5 UNITS",
+"url": "https://pbcpao.gov/Property/Details?parcelId=04-37-43-42-06-006-0190"
+},
+"palmbeach|04-37-44-06-01-000-0450|2026-3310TD": {
+"acreage": ".20",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions STEWARD SANDRA D 1225 VAUGHN CIR BELLE GLADE FL 33430 4215 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=04-37-44-06-01-000-0450"
 },
 "palmbeach|06-42-47-24-02-003-0111|2026-3135TD": {
 "acreage": ".32",
@@ -48565,6 +49376,48 @@
 "owner_name": "Owner(s) Mailing Address Actions COHEN ISRAEL 6748 NW 65TH TER PARKLAND FL 33067 1444 Change of Mailing Address",
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=06-42-47-24-02-003-0111"
+},
+"palmbeach|06-42-47-24-08-001-0030|2026-3277TD": {
+"acreage": ".20",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions SHARABI TAL 921 NW 7TH ST BOCA RATON FL 33486 3421 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=06-42-47-24-08-001-0030"
+},
+"palmbeach|06-42-47-24-31-000-3010|2026-3304TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions AALC REAL ESTATE INC 1590 NW 10TH AVE STE 301 BOCA RATON FL 33486 1323 Change of Mailing Address",
+"property_use": "1904\u2014MEDIC OFFIC- BLDG UP TO 4 STORIES CONDO",
+"url": "https://pbcpao.gov/Property/Details?parcelId=06-42-47-24-31-000-3010"
+},
+"palmbeach|06-42-47-25-01-006-0220|2026-3296TD": {
+"acreage": ".19",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions MAURICE REVOCABLE TRUST 18792 W DIXIE HWY MIAMI FL 33180 2618 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=06-42-47-25-01-006-0220"
+},
+"palmbeach|06-43-47-05-25-002-5210|2026-3300TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions SANTIAGO AUGUSTO F 5340 NW 2ND AVE PH 21 BOCA RATON FL 33487 3894 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=06-43-47-05-25-002-5210"
 },
 "palmbeach|06-43-47-08-21-000-1030|2026-3070TD": {
 "assessed_value": "Cap Differential",
@@ -48616,6 +49469,26 @@
 "owner_name": "Owner(s) Mailing Address Actions BARCELLONA CHARLES J & BARCELLONA JUDITH 817 NW 7TH ST BOCA RATON FL 33486 3570 Change of Mailing Address",
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=06-43-47-19-06-008-0090"
+},
+"palmbeach|06-43-47-20-45-008-0140|2026-3270TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions IPG PLACE LLC 499 E ALMETTO PARK RD STE 203 BOCA RATON FL 33432 5081 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=06-43-47-20-45-008-0140"
+},
+"palmbeach|06-43-47-29-49-001-2040|2026-3271TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions HARRIET H YELIN INTER TRUST YELIN HARRIET H TR 500 SE MIZNER BLVD APT A204 BOCA RATON FL 33432 5564 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=06-43-47-29-49-001-2040"
 },
 "palmbeach|06-43-47-30-37-007-5120|2026-3136TD": {
 "assessed_value": "Cap Differential",
@@ -48713,7 +49586,7 @@
 },
 "palmbeach|08-43-45-17-04-014-2020|2026-3250TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48723,7 +49596,7 @@
 },
 "palmbeach|08-43-45-17-18-000-2324|2026-3076TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48744,7 +49617,7 @@
 },
 "palmbeach|08-43-45-19-16-000-0630|2026-3102TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48784,7 +49657,7 @@
 },
 "palmbeach|08-43-45-20-30-001-3120|2026-3164TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48816,7 +49689,7 @@
 "palmbeach|08-43-45-29-11-078-0030|2026-3090TD": {
 "acreage": ".10",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48885,6 +49758,28 @@
 "property_use": "4804\u2014WAREH/DIST TERM CONDO",
 "url": "https://pbcpao.gov/Property/Details?parcelId=12-43-46-07-43-004-4230"
 },
+"palmbeach|12-43-46-16-01-059-0011|2026-3272TD": {
+"acreage": ".23",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions 2 WOLVES PROPERTIES LLC 425 NW 12TH ST DELRAY BEACH FL 33444 2975 Change of Mailing Address",
+"property_use": "1700\u2014OFFICE BLDG-NON MEDICAL 1 TO 3 STORIES",
+"url": "https://pbcpao.gov/Property/Details?parcelId=12-43-46-16-01-059-0011"
+},
+"palmbeach|12-43-46-17-03-000-0120|2026-3273TD": {
+"acreage": ".15",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions COLEMAN CYNTHIA 346 NW 6TH AVE DELRAY BEACH FL 33444 2745 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=12-43-46-17-03-000-0120"
+},
 "palmbeach|12-43-46-17-22-001-0010|2026-3016TD": {
 "acreage": ".16",
 "assessed_value": "Cap Differential",
@@ -48895,6 +49790,16 @@
 "owner_name": "Owner(s) Mailing Address Actions DEY MONINDRA C RAHMAN MOHAMMED M & 1235 SUSSEX ST BOYNTON BEACH FL 33436 8606 Change of Mailing Address",
 "property_use": "1200\u2014STORE/OFFICE/RESIDENTIAL",
 "url": "https://pbcpao.gov/Property/Details?parcelId=12-43-46-17-22-001-0010"
+},
+"palmbeach|12-43-46-18-07-215-0020|2026-3274TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions SMITH SCOTT M EST 288 HARRINGTON DR N TOMS RIVER NJ 08757 3819 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=12-43-46-18-07-215-0020"
 },
 "palmbeach|12-43-46-18-64-003-1030|2026-2914TD": {
 "assessed_value": "Cap Differential",
@@ -48951,7 +49856,7 @@
 },
 "palmbeach|12-43-46-19-16-103-0040|2026-3108TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -48981,6 +49886,17 @@
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=12-43-46-20-06-000-0161"
 },
+"palmbeach|12-43-46-20-12-000-0410|2026-3249TD": {
+"acreage": ".12",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions TRUST FINANCIAL LLC 8222 ALATOONA PASS WAY BOYNTON BEACH FL 33473 5027 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=12-43-46-20-12-000-0410"
+},
 "palmbeach|12-43-46-20-13-013-0130|2026-2658TD": {
 "acreage": ".06",
 "assessed_value": "Cap Differential",
@@ -49005,7 +49921,7 @@
 },
 "palmbeach|12-43-46-29-16-002-2201|2026-3254TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49025,18 +49941,18 @@
 },
 "palmbeach|12-43-46-30-14-021-0016|2026-3252TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
-"owner_name": "Owner(s) Mailing Address Actions LEAR LORRIE & PATRICK LYNN 413 OLD ORCHARD LN MIFFLINBURG PA 17844 9122 Change of Mailing Address",
+"owner_name": "Owner(s) Mailing Address Actions LEAR LORRIE & PATRICK LYNN 413 OLD ORCHARD LN MIFFLINBURG PA 17844 9122",
 "property_use": "0400\u2014CONDOMINIUM",
 "url": "https://pbcpao.gov/Property/Details?parcelId=12-43-46-30-14-021-0016"
 },
 "palmbeach|18-42-44-10-08-000-0141|2026-3125TD": {
 "acreage": ".03",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49068,7 +49984,7 @@
 "palmbeach|18-42-44-23-01-010-0270|2026-3150TD": {
 "acreage": ".15",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49139,7 +50055,7 @@
 },
 "palmbeach|28-43-41-28-33-000-1010|2026-3138TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49150,7 +50066,7 @@
 "palmbeach|30-42-41-10-13-000-5810|2026-3145TD": {
 "acreage": ".36",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49192,7 +50108,7 @@
 },
 "palmbeach|38-43-44-16-37-000-0160|2026-3128TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49225,7 +50141,7 @@
 "palmbeach|38-43-44-21-15-103-0081|2026-3140TD": {
 "acreage": ".08",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49309,7 +50225,7 @@
 },
 "palmbeach|38-43-44-29-17-023-2070|2026-3127TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49319,7 +50235,7 @@
 },
 "palmbeach|40-43-44-34-16-001-1060|2026-3166TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49340,7 +50256,7 @@
 "palmbeach|40-43-45-04-07-021-0041|2026-3173TD": {
 "acreage": ".24",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49394,7 +50310,7 @@
 },
 "palmbeach|50-43-43-23-25-002-0440|2026-3206TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49404,7 +50320,7 @@
 },
 "palmbeach|50-43-43-23-25-003-0140|2026-3183TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49445,7 +50361,7 @@
 "palmbeach|52-42-42-11-34-000-0100|2026-3238TD": {
 "acreage": ".04",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49583,7 +50499,7 @@
 "palmbeach|56-43-42-29-41-000-0070|2026-3146TD": {
 "acreage": ".17",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49594,13 +50510,24 @@
 "palmbeach|56-43-42-29-41-000-0080|2026-3207TD": {
 "acreage": ".16",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
 "owner_name": "Owner(s) Mailing Address Actions DAVIS DENZEL M 1075 BIG TORCH ST RIVIERA BEACH FL 33407 1140 Change of Mailing Address",
 "property_use": "0800\u2014MULTIFAMILY < 5 UNITS",
 "url": "https://pbcpao.gov/Property/Details?parcelId=56-43-42-29-41-000-0080"
+},
+"palmbeach|56-43-42-30-33-005-0020|2026-3278TD": {
+"acreage": ".02",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions VILLA ROSA HO ASSN INC CPM C/O 3307 NORTHLAKE BLVD STE 107 LAKE PARK FL 33403 1703 Change of Mailing Address",
+"property_use": "0110\u2014TOWNHOUSE",
+"url": "https://pbcpao.gov/Property/Details?parcelId=56-43-42-30-33-005-0020"
 },
 "palmbeach|56-43-42-31-30-046-0060|2026-3001TD": {
 "acreage": ".02",
@@ -49616,7 +50543,7 @@
 "palmbeach|56-43-42-32-01-017-0010|2026-3200TD": {
 "acreage": ".29",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49627,7 +50554,7 @@
 "palmbeach|56-43-42-32-01-025-0140|2026-3195TD": {
 "acreage": ".13",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49638,7 +50565,7 @@
 "palmbeach|56-43-42-32-01-040-0060|2026-3208TD": {
 "acreage": ".17",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49649,7 +50576,7 @@
 "palmbeach|56-43-42-32-01-041-0260|2026-3209TD": {
 "acreage": ".17",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49657,10 +50584,21 @@
 "property_use": "0800\u2014MULTIFAMILY < 5 UNITS",
 "url": "https://pbcpao.gov/Property/Details?parcelId=56-43-42-32-01-041-0260"
 },
+"palmbeach|56-43-42-32-11-000-7641|2026-3276TD": {
+"acreage": ".14",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions BURNS WILLIAM L & ROBERTS MILDRED B 1280 W 2ND ST RIVIERA BEACH FL 33404 7206 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=56-43-42-32-11-000-7641"
+},
 "palmbeach|56-43-42-32-15-004-0250|2026-3185TD": {
 "acreage": ".14",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49671,7 +50609,7 @@
 "palmbeach|56-43-42-33-09-000-0590|2026-3187TD": {
 "acreage": ".11",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49682,7 +50620,7 @@
 "palmbeach|56-43-42-33-10-000-1970|2026-3193TD": {
 "acreage": ".12",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49693,7 +50631,7 @@
 "palmbeach|56-43-42-33-10-000-4650|2026-3184TD": {
 "acreage": ".11",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49701,9 +50639,20 @@
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=56-43-42-33-10-000-4650"
 },
+"palmbeach|60-43-40-30-07-000-0920|2026-3267TD": {
+"acreage": ".17",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions KELLOGG CHELSEA NOELLE 596 N CYPRESS DR JUPITER FL 33469 2692 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=60-43-40-30-07-000-0920"
+},
 "palmbeach|62-43-45-02-02-006-0070|2026-3019TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49815,13 +50764,23 @@
 "palmbeach|70-43-44-18-05-008-0050|2026-3157TD": {
 "acreage": ".25",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
 "owner_name": "Owner(s) Mailing Address Actions DESINAT WILKENS 3190 DOLAN RD WEST PALM BEACH FL 33406 7922 Change of Mailing Address",
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=70-43-44-18-05-008-0050"
+},
+"palmbeach|70-43-44-18-22-003-4070|2026-3279TD": {
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions OUTSTANDING CONSTRUCTION INC 4630 NW 12TH DR POMPANO BEACH FL 33064 1110 Change of Mailing Address",
+"property_use": "0400\u2014CONDOMINIUM",
+"url": "https://pbcpao.gov/Property/Details?parcelId=70-43-44-18-22-003-4070"
 },
 "palmbeach|72-41-43-14-01-012-0070|2026-3149TD": {
 "acreage": ".24",
@@ -49833,6 +50792,17 @@
 "owner_name": "Owner(s) Mailing Address Actions K H L TRUST KACHOUROFF CHRIS TR 215 LAS PALMAS ROYAL PALM BEACH FL 33411 1324 Change of Mailing Address",
 "property_use": "0100\u2014SINGLE FAMILY",
 "url": "https://pbcpao.gov/Property/Details?parcelId=72-41-43-14-01-012-0070"
+},
+"palmbeach|72-41-43-14-01-012-0160|2026-3287TD": {
+"acreage": ".24",
+"assessed_value": "Cap Differential",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"just_value": "Assessed Value",
+"mailing_address": "Actions",
+"ok": true,
+"owner_name": "Owner(s) Mailing Address Actions 232 BILBAO STREET LLC 232 BILBAO ST ROYAL PALM BEACH FL 33411 1344 Change of Mailing Address",
+"property_use": "0100\u2014SINGLE FAMILY",
+"url": "https://pbcpao.gov/Property/Details?parcelId=72-41-43-14-01-012-0160"
 },
 "palmbeach|72-41-43-26-07-004-0010|2026-3044TD": {
 "acreage": ".35",
@@ -49858,7 +50828,7 @@
 "palmbeach|73-41-44-04-08-001-0290|2026-3180TD": {
 "acreage": ".79",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49868,7 +50838,7 @@
 },
 "palmbeach|73-41-44-10-28-000-0084|2026-3188TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49878,7 +50848,7 @@
 },
 "palmbeach|73-41-44-14-46-008-1020|2026-3196TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49900,7 +50870,7 @@
 "palmbeach|73-41-44-32-00-000-5010|2026-2975TD": {
 "acreage": "5.14",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-10-30T10:36:45+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49944,7 +50914,7 @@
 "palmbeach|74-41-42-24-14-000-0050|2026-3177TD": {
 "acreage": ".13",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -49976,7 +50946,7 @@
 "palmbeach|74-42-43-13-14-000-0111|2026-3240TD": {
 "acreage": ".03",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50019,7 +50989,7 @@
 "palmbeach|74-43-43-05-19-006-0250|2026-3178TD": {
 "acreage": ".92",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50029,7 +50999,7 @@
 },
 "palmbeach|74-43-43-07-06-010-2030|2026-3179TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50051,7 +51021,7 @@
 "palmbeach|74-43-43-09-05-038-0240|2026-3181TD": {
 "acreage": ".14",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50073,7 +51043,7 @@
 "palmbeach|74-43-43-09-05-056-0430|2026-3220TD": {
 "acreage": ".11",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50084,7 +51054,7 @@
 "palmbeach|74-43-43-09-05-079-0091|2026-3199TD": {
 "acreage": ".14",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50095,7 +51065,7 @@
 "palmbeach|74-43-43-09-05-090-0360|2026-3203TD": {
 "acreage": ".12",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50125,7 +51095,7 @@
 },
 "palmbeach|74-43-43-15-39-001-3110|2026-3197TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50136,7 +51106,7 @@
 "palmbeach|74-43-43-16-01-021-0030|2026-3190TD": {
 "acreage": ".16",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50147,7 +51117,7 @@
 "palmbeach|74-43-43-16-05-047-0160|2026-3189TD": {
 "acreage": ".14",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50209,7 +51179,7 @@
 },
 "palmbeach|74-43-43-18-06-009-1050|2026-3224TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50280,7 +51250,7 @@
 },
 "palmbeach|74-43-43-19-21-006-1030|2026-3226TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50300,7 +51270,7 @@
 },
 "palmbeach|74-43-43-21-20-000-1030|2026-3212TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50322,7 +51292,7 @@
 "palmbeach|74-43-43-33-27-003-0401|2026-3222TD": {
 "acreage": ".15",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50332,7 +51302,7 @@
 },
 "palmbeach|74-43-43-33-41-002-0170|2026-3007TD": {
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -50343,7 +51313,7 @@
 "palmbeach|77-41-43-06-02-000-0480|2026-3242TD": {
 "acreage": ".16",
 "assessed_value": "Cap Differential",
-"fetched_at": "2026-12-01T21:42:42+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": "Assessed Value",
 "mailing_address": "Actions",
 "ok": true,
@@ -52422,7 +53392,7 @@
 "polk|23-27-18-0009-9700-1440|00333-2026": {
 "acreage": "2.34",
 "assessed_value": 136946.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=232718000997001440"
 },
@@ -52480,7 +53450,7 @@
 "polk|23-28-11-0295-0000-2271|00345-2026": {
 "acreage": "0.21",
 "assessed_value": 19951.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=232811029500002271"
 },
@@ -52635,35 +53605,35 @@
 "polk|23-28-26-0000-0003-2330|00337-2026": {
 "acreage": "0.18",
 "assessed_value": 80520.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=232826000000032330"
 },
 "polk|23-28-26-0000-0003-4110|00359-2026": {
 "acreage": "0.15",
 "assessed_value": 12754.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=232826000000034110"
 },
 "polk|23-29-01-1394-1000-0570|00360-2026": {
 "acreage": "0.10",
 "assessed_value": 197836.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=232901139410000570"
 },
 "polk|23-29-14-0000-0001-1310|00361-2026": {
 "acreage": "0.12",
 "assessed_value": 76895.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=232914000000011310"
 },
 "polk|23-29-14-1415-1000-2070|00347-2026": {
 "acreage": "0.14",
 "assessed_value": 7418.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=232914141510002070"
 },
@@ -52684,7 +53654,7 @@
 "polk|23-29-24-1418-3000-1320|00375-2026": {
 "acreage": "0.39",
 "assessed_value": 276798.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=232924141830001320"
 },
@@ -52733,14 +53703,14 @@
 "polk|23-30-02-1446-0001-0020|00342-2026": {
 "acreage": "0.22",
 "assessed_value": 3212.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=233002144600010020"
 },
 "polk|23-30-04-1552-0200-0080|00343-2026": {
 "acreage": "0.31",
 "assessed_value": 71126.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=233004155202000080"
 },
@@ -52761,7 +53731,7 @@
 "polk|23-30-36-1568-0000-0890|00344-2026": {
 "acreage": "0.51",
 "assessed_value": 26857.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=233036156800000890"
 },
@@ -53023,7 +53993,7 @@
 "polk|24-25-14-0000-0002-1040|01091-2025": {
 "acreage": "0.00",
 "assessed_value": 1006.0,
-"fetched_at": "2026-08-20T06:55:20+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=242514000000021040"
 },
@@ -53170,14 +54140,14 @@
 "polk|24-28-09-1755-0003-1506|00350-2026": {
 "acreage": "0.40",
 "assessed_value": 82943.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=242809175500031506"
 },
 "polk|24-28-09-1755-0003-1701|00351-2026": {
 "acreage": "0.41",
 "assessed_value": 23116.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=242809175500031701"
 },
@@ -53226,7 +54196,7 @@
 "polk|24-28-27-0000-0001-4040|00352-2026": {
 "acreage": "0.18",
 "assessed_value": 53478.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=242827000000014040"
 },
@@ -53312,7 +54282,7 @@
 "polk|242514000000021040|01091-2025": {
 "acreage": "0.00",
 "assessed_value": 1006.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=242514000000021040"
 },
@@ -53904,14 +54874,14 @@
 "polk|25-28-13-3435-0000-2222|00338-2026": {
 "acreage": "0.10",
 "assessed_value": 11072.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=252813343500002222"
 },
 "polk|25-28-24-0000-0003-2180|00339-2026": {
 "acreage": "0.29",
 "assessed_value": 18871.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=252824000000032180"
 },
@@ -53955,7 +54925,7 @@
 "polk|25-29-13-3593-0001-1100|00362-2026": {
 "acreage": "1.48",
 "assessed_value": 29900.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=252913359300011100"
 },
@@ -53998,7 +54968,7 @@
 "polk|25-30-08-4145-0006-4012|00374-2026": {
 "acreage": "0.08",
 "assessed_value": 4789.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=253008414500064012"
 },
@@ -54571,7 +55541,7 @@
 "polk|27-26-02-7010-1700-0370|00370-2026": {
 "acreage": "0.05",
 "assessed_value": 301700.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "Owner Name2",
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=272602701017000370"
@@ -54579,7 +55549,7 @@
 "polk|27-26-03-7010-6500-0670|00371-2026": {
 "acreage": "0.04",
 "assessed_value": 237000.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=272603701065000670"
 },
@@ -54594,7 +55564,7 @@
 "polk|27-26-05-7011-6000-0120|00372-2026": {
 "acreage": "0.04",
 "assessed_value": 268700.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "owner_name": "Owner Name2",
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=272605701160000120"
@@ -54687,7 +55657,7 @@
 "polk|27-27-26-7580-0000-1190|00311-2026": {
 "acreage": "0.35",
 "assessed_value": 75259.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=272726758000001190"
 },
@@ -54722,7 +55692,7 @@
 "polk|27-29-02-8534-0100-0030|00373-2026": {
 "acreage": "0.45",
 "assessed_value": 28000.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=272902853401000030"
 },
@@ -54772,7 +55742,7 @@
 "polk|27-30-12-9255-0000-2130|00322-2026": {
 "acreage": "0.30",
 "assessed_value": 73319.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=273012925500002130"
 },
@@ -55153,14 +56123,14 @@
 "polk|28-27-33-9344-6045-1100|00327-2026": {
 "acreage": "0.16",
 "assessed_value": 24890.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=282733934460451100"
 },
 "polk|28-27-33-9344-6045-2040|00328-2026": {
 "acreage": "0.21",
 "assessed_value": 24890.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=282733934460452040"
 },
@@ -55569,14 +56539,14 @@
 "polk|30-31-05-9940-0000-6609|00331-2026": {
 "acreage": "0.50",
 "assessed_value": 2819.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=303105994000006609"
 },
 "polk|30-31-05-9940-0000-7102|00357-2026": {
 "acreage": "0.50",
 "assessed_value": 2819.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=303105994000007102"
 },
@@ -55590,21 +56560,21 @@
 "polk|30-31-05-9940-0000-7602|00332-2026": {
 "acreage": "0.50",
 "assessed_value": 2819.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=303105994000007602"
 },
 "polk|30-31-05-9940-0000-7607|00356-2026": {
 "acreage": "0.50",
 "assessed_value": 2819.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=303105994000007607"
 },
 "polk|30-31-05-9940-0000-7719|00358-2026": {
 "acreage": "0.50",
 "assessed_value": 2819.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=303105994000007719"
 },
@@ -55615,10 +56585,24 @@
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=303116000000011030"
 },
+"polk|30-31-18-9941-4003-8802|01040-2025": {
+"acreage": "0.50",
+"assessed_value": 4027.0,
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=303118994140038802"
+},
+"polk|30-31-18-9941-4003-8803|01041-2025": {
+"acreage": "0.50",
+"assessed_value": 12000.0,
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": true,
+"url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=303118994140038803"
+},
 "polk|30-31-18-9941-4003-8811|00330-2026": {
 "acreage": "0.50",
 "assessed_value": 4027.0,
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "ok": true,
 "url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=303118994140038811"
 },
@@ -55743,7 +56727,7 @@
 "acreage": "0.23",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240000392",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 5300.0,
 "mailing_address": "1776 NE 26TH STREET, RM 235 FORT LAUDERDALE FL 33305",
 "ok": true,
@@ -56087,7 +57071,7 @@
 "acreage": "0.06",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200001773",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 2000.0,
 "mailing_address": "PO BOX 99 BUNNELL FL 32110-0099",
 "ok": true,
@@ -56200,7 +57184,7 @@
 "acreage": "0.07",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20210001704",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 2060.0,
 "mailing_address": "815 E 12TH ST HOLDENVILLE OK 74848",
 "ok": true,
@@ -56282,7 +57266,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20210002143",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 380.0,
 "mailing_address": "PO BOX 667 INTERLACHEN FL 32148",
 "ok": true,
@@ -57713,7 +58697,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20210003219",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1540.0,
 "mailing_address": "7201 NW 16TH ST APT E184 PLANTATION FL 33313-5230",
 "ok": true,
@@ -57725,7 +58709,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20210003221",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1540.0,
 "mailing_address": "905 LILIAC ARBOR RD DACULA GA 30019",
 "ok": true,
@@ -57865,7 +58849,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20210003497",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1920.0,
 "mailing_address": "11601 BISCAYNE BLVD SUITE 201 MIAMI FL 33181",
 "ok": true,
@@ -57887,7 +58871,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200004470",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1880.0,
 "mailing_address": "760 EAYERSTOWN RD A18/7 LUMBERTON NJ 08048",
 "ok": true,
@@ -57911,7 +58895,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20220003672",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1550.0,
 "mailing_address": "12858 CITRUS GROVE BLVD WEST PALM BEACH FL 33412",
 "ok": true,
@@ -57985,7 +58969,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200004439",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1940.0,
 "mailing_address": "13258 69TH ST NORTH ROYAL PALM BEACH FL 33412",
 "ok": true,
@@ -57997,7 +58981,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200004440",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1940.0,
 "mailing_address": "13258 69TH ST NORTH ROYAL PALM BEACH FL 33412",
 "ok": true,
@@ -58021,7 +59005,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200004420",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1940.0,
 "mailing_address": "13685 NE 10TH AVE #207 N MIAMI FL 33161",
 "ok": true,
@@ -58043,7 +59027,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200004091",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1540.0,
 "mailing_address": "12261 NW 30 MANOR SUNRISE FL 33323",
 "ok": true,
@@ -58095,7 +59079,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200004024",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 940.0,
 "mailing_address": "2053 BONDS PIKES STAMPING GROUND KY 40379",
 "ok": true,
@@ -58299,7 +59283,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200004138",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1920.0,
 "mailing_address": "PO BOX 29498 KAMPALA UGANDA",
 "ok": true,
@@ -58311,7 +59295,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200004139",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1920.0,
 "mailing_address": "PO BOX 29498 KAMPALA UGANDA",
 "ok": true,
@@ -58335,7 +59319,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200004304",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1920.0,
 "mailing_address": "25 SOPHIA DR SCARBOROUGH ONTARIO M1H 163 CANADA",
 "ok": true,
@@ -58435,7 +59419,7 @@
 "applicant": ",",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240003809",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1920.0,
 "mailing_address": "20 CLARIDGE COURT NORTH PALM COAST FL 32137",
 "ok": true,
@@ -58448,7 +59432,7 @@
 "applicant": ",",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240003812",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1920.0,
 "mailing_address": "20 CLARIDGE COURT NORTH PALM COAST FL 32137",
 "ok": true,
@@ -58605,7 +59589,7 @@
 "acreage": "0.22",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20210004667",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 4780.0,
 "mailing_address": "3833 WEST COUNTY RD 16 SAMSON AL 36477-9365",
 "ok": true,
@@ -59113,7 +60097,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200006276",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 2500.0,
 "mailing_address": "PO BOX 667 INTERLACHEN FL 32148",
 "ok": true,
@@ -59125,7 +60109,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200006290",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 2500.0,
 "mailing_address": "PO BOX 667 INTERLACHEN FL 32148",
 "ok": true,
@@ -59396,7 +60380,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200007215",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1690.0,
 "mailing_address": "615 AVON RD WEST PALM BEACH FL 33401-7803",
 "ok": true,
@@ -59408,7 +60392,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200007214",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1690.0,
 "mailing_address": "615 AVON RD WEST PALM BEACH FL 33401-7803",
 "ok": true,
@@ -59420,7 +60404,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200007223",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1690.0,
 "mailing_address": "472 NW RIVERSIDE DR PORT ST LUCIE FL 34983",
 "ok": true,
@@ -59432,7 +60416,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200007221",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1690.0,
 "mailing_address": "472 NW RIVERSIDE DR PORT ST LUCIE FL 34983",
 "ok": true,
@@ -60097,7 +61081,7 @@
 "acreage": "0.81",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240006623",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 8250.0,
 "mailing_address": "4170 OAK HILL RD BOWLING GREEN KY 42101",
 "ok": true,
@@ -60181,7 +61165,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240006879",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1880.0,
 "mailing_address": "8 HOLLY TERRACE N6 6LX HIGHGATE LONDON UNITED KINGDOM",
 "ok": true,
@@ -60193,7 +61177,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240006880",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1880.0,
 "mailing_address": "8 HOLLY TERRACE N6 6LX HIGHGATE LONDON UNITED KINGDOM",
 "ok": true,
@@ -60205,7 +61189,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240006881",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1880.0,
 "mailing_address": "8 HOLLY TERRACE N6 6LX HIGHGATE LONDON UNITED KINGDOM",
 "ok": true,
@@ -60217,7 +61201,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240006882",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1880.0,
 "mailing_address": "8 HOLLY TERRACE N6 6LX HIGHGATE LONDON UNITED KINGDOM",
 "ok": true,
@@ -60229,7 +61213,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240006883",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1880.0,
 "mailing_address": "8 HOLLY TERRACE N6 6LX HIGHGATE LONDON UNITED KINGDOM",
 "ok": true,
@@ -60241,7 +61225,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200008773",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1880.0,
 "mailing_address": "PATEL SCOOTER CENTRE SILVASSA VAPI SILVASSA MAIN RD U T 396230 GUJARAT INDIA",
 "ok": true,
@@ -60253,7 +61237,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200008756",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1880.0,
 "mailing_address": "413 ALBANY AVE AMITYVILLE NY 11701",
 "ok": true,
@@ -60265,7 +61249,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200008721",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1880.0,
 "mailing_address": "13333 NW 8TH CT SUNRISE FL 33325",
 "ok": true,
@@ -60277,7 +61261,7 @@
 "acreage": "0.12",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200008965",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 2830.0,
 "mailing_address": "18305 BISCAYNE BLVD STE 400 AVENTURA FL 33160",
 "ok": true,
@@ -60361,7 +61345,7 @@
 "acreage": "0.11",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200009278",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 2690.0,
 "mailing_address": "1175 COMANCHE ST JACKSONVILLE FL 32205-6479",
 "ok": true,
@@ -60504,7 +61488,7 @@
 "acreage": "1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240007648",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 18000.0,
 "mailing_address": "13526 MINNIEVILLE RD WOODBRIDGE VA 22192",
 "ok": true,
@@ -60613,7 +61597,7 @@
 "acreage": "0.09",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200010696",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1840.0,
 "mailing_address": "18305 BISCAYNE BLVD STE 400 AVENTURA FL 33160",
 "ok": true,
@@ -60671,7 +61655,7 @@
 "acreage": "0.1",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200011184",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1880.0,
 "mailing_address": "PO BOX 64237 SHARJAH UAE",
 "ok": true,
@@ -60731,7 +61715,7 @@
 "acreage": "0.12",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200011288",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 2000.0,
 "mailing_address": "20807 NW 41ST COURT MIRAMAR FL 33055",
 "ok": true,
@@ -60743,7 +61727,7 @@
 "acreage": "0.12",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200011287",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1960.0,
 "mailing_address": "20807 NW 41ST COURT MIRAMAR FL 33055",
 "ok": true,
@@ -61267,7 +62251,7 @@
 "acreage": "0.17",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240009173",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 3040.0,
 "mailing_address": "716 GARDEN WAY ORMOND BEACH FL 32174",
 "ok": true,
@@ -61552,7 +62536,7 @@
 "acreage": "0.39",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240009695",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 6740.0,
 "mailing_address": "PARQUE ARMORETTI 435 LIMA PERU",
 "ok": true,
@@ -62886,7 +63870,7 @@
 "acreage": "0.23",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240012369",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 4550.0,
 "mailing_address": "CARRERA 44 #17C SUR-40 APT 19-01 URBANIZACION POBLACLO VERDE MEDELLIN COLOMBIA",
 "ok": true,
@@ -63128,7 +64112,7 @@
 "acreage": "0.43",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240012780",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 8090.0,
 "mailing_address": "9269 CLOISTER PL FRANKFORT IL 60423",
 "ok": true,
@@ -63140,7 +64124,7 @@
 "acreage": "0.44",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240012844",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 6470.0,
 "mailing_address": "320 KINGFISH DR POINCIANA FL 34759",
 "ok": true,
@@ -63678,7 +64662,7 @@
 "acreage": "0.08",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200020269",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1240.0,
 "mailing_address": "11201 MAINSAIL CT WELLINGTON FL 33467",
 "ok": true,
@@ -63690,7 +64674,7 @@
 "acreage": "0.08",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200020268",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1270.0,
 "mailing_address": "11201 MAINSAIL CT WELLINGTON FL 33467",
 "ok": true,
@@ -63702,7 +64686,7 @@
 "acreage": "0.09",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20200020263",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 1330.0,
 "mailing_address": "11201 MAINSAIL CT WELLINGTON FL 33467",
 "ok": true,
@@ -63913,7 +64897,7 @@
 "acreage": "0.43",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240015364",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 8090.0,
 "mailing_address": "15834 E 4500 S RD PEMBROKE TOWNSHIP IL 60958-4929",
 "ok": true,
@@ -64143,7 +65127,7 @@
 "acreage": "0.43",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240015936",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 8090.0,
 "mailing_address": "5545 S ABERDEEN ST CHICAGO IL 60621-1519",
 "ok": true,
@@ -64371,7 +65355,7 @@
 "acreage": "0.23",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240016287",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 8620.0,
 "mailing_address": "122 MICHAEL AVE INTERLACHEN FL 32148",
 "ok": true,
@@ -64783,7 +65767,7 @@
 "acreage": "0.52",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240016735",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 9360.0,
 "mailing_address": "134 FRONTIER DR SATSUMA FL 32189",
 "ok": true,
@@ -64807,7 +65791,7 @@
 "acreage": "0.51",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240016743",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 9180.0,
 "mailing_address": "116 CHASE DR SATSUMA FL 32189",
 "ok": true,
@@ -64891,7 +65875,7 @@
 "acreage": "0.26",
 "clerk_case_url": "https://apps.putnam-fl.com/coc/taxdeeds/public/public_certification.php?certnum=20240016953",
 "clerk_platform": "template",
-"fetched_at": "2026-12-01T14:23:32+00:00",
+"fetched_at": "2027-01-01T11:40:35+00:00",
 "just_value": 5670.0,
 "mailing_address": "114 MINGO ST SATSUMA FL 32189",
 "ok": true,
@@ -69674,6 +70658,12 @@
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-00-2071-0000"
 },
+"washington|00000000-00-3133-0005|2026-TD-331": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-00-3133-0005",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-00-3133-0005"
+},
 "washington|00000000-00-4096-0016|2026-TD-250": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-00-4096-0016",
 "fetched_at": "2026-12-30T11:21:15+00:00",
@@ -69709,6 +70699,12 @@
 "fetched_at": "2026-11-14T11:02:55+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-00-4985-0006"
+},
+"washington|00000000-00-5013-0004|2026-TD-332": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-00-5013-0004",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-00-5013-0004"
 },
 "washington|00000000-00-5049-0005|2026-TD-252": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-00-5049-0005",
@@ -69774,6 +70770,12 @@
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-01-0062-0009"
 },
+"washington|00000000-01-0062-0010|2026-TD-273": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-01-0062-0010",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-01-0062-0010"
+},
 "washington|00000000-01-0075-0003|2026-TD-196": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-01-0075-0003",
 "fetched_at": "2026-10-29T10:33:55+00:00",
@@ -69797,6 +70799,12 @@
 "fetched_at": "2026-10-29T10:33:55+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-02-0208-0006"
+},
+"washington|00000000-02-0217-0008|2026-TD-343": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-02-0217-0008",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-02-0217-0008"
 },
 "washington|00000000-02-0223-0026|2026-TD-236": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-02-0223-0026",
@@ -69844,11 +70852,53 @@
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-03-0286-0011"
 },
+"washington|00000000-03-0293-0021|2026-TD-301": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-03-0293-0021",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-03-0293-0021"
+},
+"washington|00000000-03-0293-0022|2026-TD-300": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-03-0293-0022",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-03-0293-0022"
+},
+"washington|00000000-03-0297-0010|2026-TD-299": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-03-0297-0010",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-03-0297-0010"
+},
 "washington|00000000-04-0156-0038|2026-TD-276": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0156-0038",
 "fetched_at": "2026-12-31T11:30:50+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0156-0038"
+},
+"washington|00000000-04-0156-0042|2026-TD-303": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0156-0042",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0156-0042"
+},
+"washington|00000000-04-0158-0006|2026-TD-304": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0158-0006",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0158-0006"
+},
+"washington|00000000-04-0166-0007|2026-TD-351": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0166-0007",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0166-0007"
+},
+"washington|00000000-04-0178-0008|2026-TD-302": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0178-0008",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0178-0008"
 },
 "washington|00000000-04-0199-0024|2026-TD-081": {
 "fetched_at": "2026-08-28T01:58:02+00:00",
@@ -69890,6 +70940,18 @@
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0205-0006"
 },
+"washington|00000000-04-0205-0007|2026-TD-307": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0205-0007",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0205-0007"
+},
+"washington|00000000-04-0206-0007|2026-TD-306": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0206-0007",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0206-0007"
+},
 "washington|00000000-04-0206-0008|2026-TD-308": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0206-0008",
 "fetched_at": "2026-12-31T11:30:50+00:00",
@@ -69901,6 +70963,12 @@
 "fetched_at": "2026-12-30T11:21:15+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0206-0011"
+},
+"washington|00000000-04-0207-0004|2026-TD-305": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0207-0004",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-0207-0004"
 },
 "washington|00000000-04-1642-0005|2026-TD-190": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-04-1642-0005",
@@ -69941,6 +71009,12 @@
 "fetched_at": "2026-12-30T11:21:15+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-05-0318-0002"
+},
+"washington|00000000-05-0321-0002|2026-TD-352": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-05-0321-0002",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-05-0321-0002"
 },
 "washington|00000000-05-0333-0006|2026-TD-191": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-05-0333-0006",
@@ -70242,6 +71316,12 @@
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-07-0433-0033"
 },
+"washington|00000000-07-0439-0030|2026-TD-345": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-07-0439-0030",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-07-0439-0030"
+},
 "washington|00000000-07-0450-0007|2026-TD-101": {
 "fetched_at": "2026-08-28T01:58:02+00:00",
 "geom_backfilled_at": "2026-08-28T01:58:02+00:00",
@@ -70274,6 +71354,18 @@
 "source": "reportall"
 }
 },
+"washington|00000000-07-0454-0008|2026-TD-344": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-07-0454-0008",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-07-0454-0008"
+},
+"washington|00000000-07-0462-0010|2026-TD-346": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-07-0462-0010",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-07-0462-0010"
+},
 "washington|00000000-07-0463-0001|2026-TD-209": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-07-0463-0001",
 "fetched_at": "2026-11-28T12:20:31+00:00",
@@ -70285,6 +71377,12 @@
 "fetched_at": "2026-09-28T18:34:04+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-07-0463-0002"
+},
+"washington|00000000-07-0464-0005|2026-TD-348": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-07-0464-0005",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-07-0464-0005"
 },
 "washington|00000000-07-0464-0007|2026-TD-272": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-07-0464-0007",
@@ -70636,6 +71734,12 @@
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-10-0568-0007"
 },
+"washington|00000000-10-0569-0028|2026-TD-349": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-10-0569-0028",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-10-0569-0028"
+},
 "washington|00000000-10-0571-0009|2026-TD-280": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-10-0571-0009",
 "fetched_at": "2026-12-31T11:30:50+00:00",
@@ -70832,6 +71936,18 @@
 "source": "reportall"
 }
 },
+"washington|00000000-12-0999-0025|2026-TD-295": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-0999-0025",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-0999-0025"
+},
+"washington|00000000-12-1001-0023|2026-TD-294": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-1001-0023",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-1001-0023"
+},
 "washington|00000000-12-1002-0002|2026-TD-289": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-1002-0002",
 "fetched_at": "2026-12-31T11:30:50+00:00",
@@ -70892,6 +72008,24 @@
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-1005-0016"
 },
+"washington|00000000-12-1006-0002|2026-TD-296": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-1006-0002",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-1006-0002"
+},
+"washington|00000000-12-1006-0008|2026-TD-297": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-1006-0008",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-1006-0008"
+},
+"washington|00000000-12-1006-0015|2026-TD-298": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-1006-0015",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-1006-0015"
+},
 "washington|00000000-12-1006-0016|2026-TD-279": {
 "error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-12-1006-0016",
 "fetched_at": "2026-12-30T11:21:15+00:00",
@@ -70921,6 +72055,12 @@
 "fetched_at": "2026-10-29T10:33:55+00:00",
 "ok": false,
 "url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-16-0596-0002"
+},
+"washington|00000000-16-0635-0024|2026-TD-275": {
+"error": "403 Client Error: Forbidden for url: https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-16-0635-0024",
+"fetched_at": "2027-01-01T11:40:35+00:00",
+"ok": false,
+"url": "https://qpublic.schneidercorp.com/Application.aspx?AppID=896&LayerID=16944&PageTypeID=4&PageID=7615&Q=2073331570&KeyValue=00000000-16-0635-0024"
 },
 "washington|00000000-19-0139-0018|2026-TD-128": {
 "fetched_at": "2026-08-28T02:16:31+00:00",

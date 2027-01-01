@@ -1,0 +1,786 @@
+{
+  "run_dir": "/home/runner/work/Taxdeed/Taxdeed/output/runs/2027-01-01T110258Z",
+  "started_at": "2027-01-01T11:02:58+00:00",
+  "finished_at": "2027-01-01T11:39:20+00:00",
+  "live": true,
+  "total_counties": 44,
+  "current_county": null,
+  "counties": {
+    "alachua": {
+      "url": "https://www.alachua.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 51,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/05/2027",
+        "01/12/2027",
+        "01/26/2027",
+        "02/02/2027",
+        "02/09/2027",
+        "02/16/2027",
+        "02/23/2027",
+        "03/02/2027",
+        "03/09/2027",
+        "03/16/2027",
+        "03/23/2027"
+      ],
+      "expected_counts": {
+        "01/05/2027": 4,
+        "01/12/2027": 4,
+        "01/26/2027": 4,
+        "02/02/2027": 5,
+        "02/09/2027": 5,
+        "02/16/2027": 5,
+        "02/23/2027": 5,
+        "03/02/2027": 4,
+        "03/09/2027": 5,
+        "03/16/2027": 5,
+        "03/23/2027": 5
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:04:01+00:00"
+    },
+    "baker": {
+      "url": "https://www.baker.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 0,
+      "warnings": [
+        "combined-site fallback https://www.baker.realforeclose.com/: 3 page(s) loaded, 0 tax-deed date(s), 0 upcoming",
+        "calendar: no tax deed sale dates found (may be none scheduled, or page structure changed)"
+      ],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [],
+      "expected_counts": {},
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:04:48+00:00"
+    },
+    "bay": {
+      "url": "https://www.bay.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 1,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "03/02/2027"
+      ],
+      "expected_counts": {
+        "03/02/2027": 1
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:05:13+00:00"
+    },
+    "brevard": {
+      "url": "https://www.brevard.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 80,
+      "warnings": [
+        "combined-site fallback https://www.brevard.realforeclose.com/: 3 page(s) loaded, 2 tax-deed date(s), 2 upcoming",
+        "calendar: no upcoming tax deed sales on https://www.brevard.realtaxdeed.com/; using combined foreclosure+tax-deed site https://www.brevard.realforeclose.com/"
+      ],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/14/2027",
+        "02/18/2027"
+      ],
+      "expected_counts": {
+        "01/14/2027": 53,
+        "02/18/2027": 27
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:06:33+00:00"
+    },
+    "broward": {
+      "url": "https://www.broward.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 52,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/25/2027"
+      ],
+      "expected_counts": {
+        "01/25/2027": 52
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:07:11+00:00"
+    },
+    "charlotte": {
+      "url": "https://www.charlotte.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 101,
+      "warnings": [
+        "combined-site fallback https://www.charlotte.realforeclose.com/: 3 page(s) loaded, 2 tax-deed date(s), 2 upcoming",
+        "calendar: no upcoming tax deed sales on https://www.charlotte.realtaxdeed.com/; using combined foreclosure+tax-deed site https://www.charlotte.realforeclose.com/"
+      ],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/12/2027",
+        "01/26/2027"
+      ],
+      "expected_counts": {
+        "01/12/2027": 49,
+        "01/26/2027": 52
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:08:41+00:00"
+    },
+    "citrus": {
+      "url": "https://www.citrus.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 83,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "01/13/2027"
+      ],
+      "expected_counts": {
+        "01/13/2027": 83
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:09:22+00:00"
+    },
+    "clay": {
+      "url": "https://www.clay.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 7,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/13/2027",
+        "02/17/2027"
+      ],
+      "expected_counts": {
+        "01/13/2027": 2,
+        "02/17/2027": 5
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:09:50+00:00"
+    },
+    "duval": {
+      "url": "https://www.duval.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 205,
+      "warnings": [
+        "auction 01/13/2027: parsed 211 items but the calendar advertises 279 (possible pagination truncation \u2014 verify on the site)"
+      ],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "01/13/2027",
+        "02/10/2027"
+      ],
+      "expected_counts": {
+        "01/13/2027": 279,
+        "02/10/2027": 8
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:10:54+00:00"
+    },
+    "escambia": {
+      "url": "https://www.escambia.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 240,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "01/06/2027",
+        "02/03/2027",
+        "03/03/2027"
+      ],
+      "expected_counts": {
+        "01/06/2027": 80,
+        "02/03/2027": 80,
+        "03/03/2027": 81
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:12:12+00:00"
+    },
+    "flagler": {
+      "url": "https://www.flagler.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 1,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "01/12/2027"
+      ],
+      "expected_counts": {
+        "01/12/2027": 1
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:12:29+00:00"
+    },
+    "gilchrist": {
+      "url": "https://www.gilchrist.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 0,
+      "warnings": [
+        "combined-site fallback https://www.gilchrist.realforeclose.com/: 3 page(s) loaded, 0 tax-deed date(s), 0 upcoming",
+        "calendar: no tax deed sale dates found (may be none scheduled, or page structure changed)"
+      ],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [],
+      "expected_counts": {},
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:13:05+00:00"
+    },
+    "gulf": {
+      "url": "https://www.gulf.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 0,
+      "warnings": [
+        "combined-site fallback https://www.gulf.realforeclose.com/: 3 page(s) loaded, 0 tax-deed date(s), 0 upcoming",
+        "calendar: no tax deed sale dates found (may be none scheduled, or page structure changed)"
+      ],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [],
+      "expected_counts": {},
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:13:51+00:00"
+    },
+    "hendry": {
+      "url": "https://www.hendry.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 14,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/21/2027"
+      ],
+      "expected_counts": {
+        "01/21/2027": 14
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:14:17+00:00"
+    },
+    "hernando": {
+      "url": "https://www.hernando.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 0,
+      "warnings": [
+        "combined-site fallback https://www.hernando.realforeclose.com/: 1 page(s) loaded, 0 tax-deed date(s), 0 upcoming",
+        "calendar: no tax deed sale dates found (may be none scheduled, or page structure changed)"
+      ],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [],
+      "expected_counts": {},
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:15:12+00:00"
+    },
+    "highlands": {
+      "url": "https://www.highlands.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 162,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/06/2027",
+        "01/13/2027",
+        "01/20/2027",
+        "01/27/2027",
+        "02/10/2027",
+        "02/17/2027"
+      ],
+      "expected_counts": {
+        "01/06/2027": 35,
+        "01/13/2027": 31,
+        "01/20/2027": 38,
+        "01/27/2027": 32,
+        "02/10/2027": 25,
+        "02/17/2027": 1
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:16:38+00:00"
+    },
+    "hillsborough": {
+      "url": "https://www.hillsborough.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 62,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "01/07/2027",
+        "01/28/2027",
+        "02/04/2027",
+        "03/04/2027"
+      ],
+      "expected_counts": {
+        "01/07/2027": 17,
+        "01/28/2027": 13,
+        "02/04/2027": 18,
+        "03/04/2027": 14
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:17:19+00:00"
+    },
+    "indianriver": {
+      "url": "https://www.indianriver.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 0,
+      "warnings": [
+        "combined-site fallback https://www.indianriver.realforeclose.com/: 3 page(s) loaded, 0 tax-deed date(s), 0 upcoming",
+        "calendar: no tax deed sale dates found (may be none scheduled, or page structure changed)"
+      ],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [],
+      "expected_counts": {},
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:17:50+00:00"
+    },
+    "jackson": {
+      "url": "https://www.jackson.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 30,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/12/2027",
+        "01/26/2027"
+      ],
+      "expected_counts": {
+        "01/12/2027": 16,
+        "01/26/2027": 14
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:18:29+00:00"
+    },
+    "lake": {
+      "url": "https://www.lake.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 67,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "01/12/2027",
+        "01/26/2027",
+        "02/02/2027"
+      ],
+      "expected_counts": {
+        "01/12/2027": 28,
+        "01/26/2027": 20,
+        "02/02/2027": 19
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:19:07+00:00"
+    },
+    "lee": {
+      "url": "https://www.lee.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 394,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "01/05/2027",
+        "01/12/2027",
+        "01/26/2027",
+        "02/02/2027",
+        "02/09/2027",
+        "02/23/2027"
+      ],
+      "expected_counts": {
+        "01/05/2027": 100,
+        "01/12/2027": 73,
+        "01/26/2027": 20,
+        "02/02/2027": 61,
+        "02/09/2027": 94,
+        "02/23/2027": 46
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:21:21+00:00"
+    },
+    "leon": {
+      "url": "https://www.leon.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 7,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "02/17/2027"
+      ],
+      "expected_counts": {
+        "02/17/2027": 7
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:21:39+00:00"
+    },
+    "manatee": {
+      "url": "https://www.manatee.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 0,
+      "warnings": [
+        "combined-site fallback https://www.manatee.realforeclose.com/: 3 page(s) loaded, 0 tax-deed date(s), 0 upcoming",
+        "calendar: no tax deed sale dates found (may be none scheduled, or page structure changed)"
+      ],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [],
+      "expected_counts": {},
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:22:37+00:00"
+    },
+    "marion": {
+      "url": "https://www.marion.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 151,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/13/2027",
+        "02/10/2027"
+      ],
+      "expected_counts": {
+        "01/13/2027": 64,
+        "02/10/2027": 87
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:23:58+00:00"
+    },
+    "martin": {
+      "url": "https://www.martin.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 0,
+      "warnings": [
+        "combined-site fallback https://www.martin.realforeclose.com/: 3 page(s) loaded, 0 tax-deed date(s), 0 upcoming",
+        "calendar: no tax deed sale dates found (may be none scheduled, or page structure changed)"
+      ],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [],
+      "expected_counts": {},
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:24:27+00:00"
+    },
+    "miamidade": {
+      "url": "https://www.miamidade.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 3,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/07/2027",
+        "02/18/2027"
+      ],
+      "expected_counts": {
+        "01/07/2027": 2,
+        "02/18/2027": 1
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:24:57+00:00"
+    },
+    "monroe": {
+      "url": "https://www.monroe.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 0,
+      "warnings": [
+        "combined-site fallback https://www.monroe.realforeclose.com/: 1 page(s) loaded, 0 tax-deed date(s), 0 upcoming",
+        "calendar: no tax deed sale dates found (may be none scheduled, or page structure changed)"
+      ],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [],
+      "expected_counts": {},
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:26:02+00:00"
+    },
+    "nassau": {
+      "url": "https://www.nassau.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 3,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/26/2027",
+        "02/02/2027"
+      ],
+      "expected_counts": {
+        "01/26/2027": 2,
+        "02/02/2027": 1
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:26:28+00:00"
+    },
+    "okeechobee": {
+      "url": "https://www.okeechobee.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 0,
+      "warnings": [
+        "combined-site fallback https://www.okeechobee.realforeclose.com/: 3 page(s) loaded, 0 tax-deed date(s), 0 upcoming",
+        "calendar: no tax deed sale dates found (may be none scheduled, or page structure changed)"
+      ],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [],
+      "expected_counts": {},
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:27:48+00:00"
+    },
+    "orange": {
+      "url": "https://www.orange.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 121,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/07/2027",
+        "01/21/2027",
+        "01/28/2027",
+        "02/04/2027"
+      ],
+      "expected_counts": {
+        "01/07/2027": 40,
+        "01/21/2027": 37,
+        "01/28/2027": 19,
+        "02/04/2027": 25
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:28:52+00:00"
+    },
+    "osceola": {
+      "url": "https://www.osceola.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 29,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "01/19/2027"
+      ],
+      "expected_counts": {
+        "01/19/2027": 29
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:29:21+00:00"
+    },
+    "palmbeach": {
+      "url": "https://www.palmbeach.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 242,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/13/2027",
+        "02/10/2027",
+        "03/17/2027"
+      ],
+      "expected_counts": {
+        "01/13/2027": 99,
+        "02/10/2027": 81,
+        "03/17/2027": 62
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:30:55+00:00"
+    },
+    "pasco": {
+      "url": "https://www.pasco.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 24,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "02/11/2027"
+      ],
+      "expected_counts": {
+        "02/11/2027": 24
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:31:22+00:00"
+    },
+    "pinellas": {
+      "url": "https://www.pinellas.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 36,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "01/20/2027"
+      ],
+      "expected_counts": {
+        "01/20/2027": 36
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:31:48+00:00"
+    },
+    "polk": {
+      "url": "https://www.polk.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 115,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "01/21/2027",
+        "02/18/2027",
+        "03/18/2027"
+      ],
+      "expected_counts": {
+        "01/21/2027": 43,
+        "02/18/2027": 69,
+        "03/18/2027": 3
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:32:43+00:00"
+    },
+    "putnam": {
+      "url": "https://www.putnam.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 58,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/13/2027",
+        "01/27/2027"
+      ],
+      "expected_counts": {
+        "01/13/2027": 31,
+        "01/27/2027": 27
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:33:33+00:00"
+    },
+    "santarosa": {
+      "url": "https://www.santarosa.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 17,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "01/11/2027",
+        "02/01/2027"
+      ],
+      "expected_counts": {
+        "01/11/2027": 10,
+        "02/01/2027": 7
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:33:55+00:00"
+    },
+    "sarasota": {
+      "url": "https://www.sarasota.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 0,
+      "warnings": [
+        "combined-site fallback https://www.sarasota.realforeclose.com/: 3 page(s) loaded, 0 tax-deed date(s), 0 upcoming",
+        "calendar: no tax deed sale dates found (may be none scheduled, or page structure changed)"
+      ],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [],
+      "expected_counts": {},
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:34:31+00:00"
+    },
+    "seminole": {
+      "url": "https://www.seminole.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 15,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/14/2027",
+        "02/11/2027"
+      ],
+      "expected_counts": {
+        "01/14/2027": 14,
+        "02/11/2027": 1
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:35:04+00:00"
+    },
+    "stlucie": {
+      "url": "https://www.stlucie.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 50,
+      "warnings": [
+        "combined-site fallback https://www.stlucie.realforeclose.com/: 3 page(s) loaded, 3 tax-deed date(s), 3 upcoming",
+        "calendar: no upcoming tax deed sales on https://www.stlucie.realtaxdeed.com/; using combined foreclosure+tax-deed site https://www.stlucie.realforeclose.com/"
+      ],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/11/2027",
+        "02/01/2027",
+        "02/08/2027"
+      ],
+      "expected_counts": {
+        "01/11/2027": 22,
+        "02/01/2027": 22,
+        "02/08/2027": 6
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:36:19+00:00"
+    },
+    "suwannee": {
+      "url": "https://www.suwannee.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 3,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/07/2027"
+      ],
+      "expected_counts": {
+        "01/07/2027": 3
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:36:43+00:00"
+    },
+    "volusia": {
+      "url": "https://www.volusia.realtaxdeed.com",
+      "status": "ok",
+      "auctions": 22,
+      "warnings": [],
+      "robots": "robots.txt HTTP 403; treating as no restrictions",
+      "sale_dates": [
+        "01/05/2027",
+        "01/12/2027",
+        "01/26/2027"
+      ],
+      "expected_counts": {
+        "01/05/2027": 8,
+        "01/12/2027": 7,
+        "01/26/2027": 7
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:37:10+00:00"
+    },
+    "walton": {
+      "url": "https://www.walton.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 3,
+      "warnings": [
+        "combined-site fallback https://www.walton.realforeclose.com/: 3 page(s) loaded, 1 tax-deed date(s), 1 upcoming",
+        "calendar: no upcoming tax deed sales on https://www.walton.realtaxdeed.com/; using combined foreclosure+tax-deed site https://www.walton.realforeclose.com/"
+      ],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/12/2027"
+      ],
+      "expected_counts": {
+        "01/12/2027": 3
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:38:11+00:00"
+    },
+    "washington": {
+      "url": "https://www.washington.realtaxdeed.com/",
+      "status": "ok",
+      "auctions": 91,
+      "warnings": [],
+      "robots": "robots.txt unreachable (SSLError); proceeding politely",
+      "sale_dates": [
+        "01/12/2027",
+        "01/26/2027",
+        "02/02/2027",
+        "02/09/2027",
+        "02/23/2027",
+        "03/02/2027",
+        "03/09/2027",
+        "03/30/2027"
+      ],
+      "expected_counts": {
+        "01/12/2027": 17,
+        "01/26/2027": 17,
+        "02/02/2027": 11,
+        "02/09/2027": 14,
+        "02/23/2027": 6,
+        "03/02/2027": 14,
+        "03/09/2027": 6,
+        "03/30/2027": 6
+      },
+      "excluded_foreclosure": 0,
+      "finished_at": "2027-01-01T11:39:20+00:00"
+    }
+  }
+}
