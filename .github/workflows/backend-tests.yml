@@ -21,12 +21,30 @@ jobs:
   probe-temporary:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          Q='f=json&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&geometry=-81.3796,28.5379,-81.3788,28.5387'
-          W='f=json&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&geometry=-80.8010,26.9490,-80.7990,26.9510'
-          for u in https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0 https://fwsprimary.wim.usgs.gov/server/rest/services/Wetlands/MapServer/0 https://ca.dep.state.fl.us/arcgis/rest/services/Map_Direct/Program_Support/MapServer/6; do
-            for q in "$Q" "$W"; do for i in 1 2; do echo "== $u"; curl -sS -m 25 -D - -H 'Origin: https://taxdeed.app' "$u/query?$q" -o /tmp/b -w 'time %{time_total}\n' | grep -iE '^HTTP|access-control|content-type|^time|server:' || true; head -c 500 /tmp/b; echo; done; done
-          done
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: npm, cache-dependency-path: tests/backend/package-lock.json }
+      - working-directory: tests/backend
+        run: |
+          npm ci --silent && npx playwright install --with-deps chromium > /dev/null
+          cat > probe.mjs <<'P'
+          import { chromium } from "playwright";
+          const U = "https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0/query?f=json&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&geometry=-80.8010,26.9490,-80.7990,26.9510";
+          for (const origin of ["https://taxdeed.app", "http://127.0.0.1:4173"]) for (const extra of [{}, { Referer: origin + "/" }]) {
+            const r = await fetch(U, { headers: { Origin: origin, ...extra } }); const t = await r.text();
+            console.log("PROBE node", origin, JSON.stringify(extra), r.status, r.headers.get("access-control-allow-origin"), t.length, t.slice(-300));
+          }
+          const b = await chromium.launch();
+          for (const origin of ["https://taxdeed.app", "http://127.0.0.1:4173"]) {
+            const p = await b.newPage(); await p.route(origin + "/**", (r) => r.fulfill({ contentType: "text/html", body: "x" }));
+            p.on("console", (m) => console.log("PROBE console", m.text().slice(0, 400))); p.on("requestfailed", (r) => console.log("PROBE failed", r.failure().errorText));
+            p.on("response", async (r) => { if (/usgs/.test(r.url())) console.log("PROBE response", r.status(), JSON.stringify(await r.allHeaders()).slice(0, 700)); });
+            await p.goto(origin + "/");
+            console.log("PROBE browser", origin, await p.evaluate((u) => fetch(u).then((r) => r.text()).then((t) => t.slice(-200)).catch((e) => "ERR " + e.message), U));
+          }
+          await b.close();
+          P
+          node probe.mjs
   backend:
     name: ${{ matrix.suite }}
     runs-on: ubuntu-latest
