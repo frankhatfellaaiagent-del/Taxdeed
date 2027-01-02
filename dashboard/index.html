@@ -3027,7 +3027,7 @@ function renderDetail() {
   const LC_LABEL = { avoid: "Likely a pass", review: "Worth a closer look", clear: lc && lc.from === "centroid" ? "No wetland or flood flags found" : "No land red flags found" };
   const canRunLc = ll || !!p.geometry;
   const landText = !isPaid()
-    ? `<span style="display:block;margin-bottom:10px">The land check &mdash; is it wet or in a FEMA flood zone, read live from the public maps &mdash; is a paid feature.</span>${upgradeChip("Unlock the land check")}`
+    ? `<span style="display:block;margin-bottom:10px">The land check &mdash; is it wet, in a FEMA flood zone, or landlocked, read live from the public maps &mdash; is a paid feature.</span>${upgradeChip("Unlock the land check")}`
     : (lc && lc.verdict && lc.verdict !== "unknown")
     ? `<b>${LC_LABEL[lc.verdict] || "Checked"}.</b> ${esc((lc.reasons || []).join(" · "))} &mdash; read live from the National Wetlands${lc.from === "centroid" ? " and FEMA flood maps" : ", FEMA flood and road maps, using the county appraiser&rsquo;s lot lines, which are not a survey"}. Confirm it yourself on the maps linked above.`
     : canRunLc
