@@ -39,9 +39,9 @@ test("the real maps answer the app", async () => {
 // which this one honestly does, so ask it directly: same query, the live site's origin.
 test("the wetlands map answers the app's query and lets taxdeed.app read it", async () => {
   const page = await openApp(browser), asked = [];
-  page.on("request", (r) => { if (/wetlandsmapservice/.test(r.url())) asked.push(r.url()); });
+  page.on("request", (r) => { if (/wetlandsmapservice/.test(r.url())) asked.push(r); });
   await page.evaluate((p) => lcRun(p), { geometry: box(-80.8, 26.95) });
-  const r = await fetch(asked[0], { headers: { Origin: "https://taxdeed.app" } });
+  const r = await fetch(asked[0].url(), { method: asked[0].method(), body: asked[0].postData(), headers: { Origin: "https://taxdeed.app", "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" } });
   assert.equal(r.status, 200); assert.match(r.headers.get("access-control-allow-origin"), /^(\*|https:\/\/taxdeed\.app)$/);
   const types = (await r.json()).features.map((f) => f.attributes.WETLAND_TYPE ?? f.attributes["Wetlands.WETLAND_TYPE"]);
   assert(types.includes("Lake"), JSON.stringify(types));
@@ -55,6 +55,7 @@ test("a subscriber opens a property, sees its lot lines, and gets a road answer"
     const id = await open(placed);
     await page.waitForFunction((id) => DATA.find((p) => p.id === id).geometry && document.querySelector("#parcelmap path"), id, { timeout: 30000 });
     await page.waitForTimeout(1500); await shot(page, placed ? "lot-lines" : "lot-lines-no-address");
+    for (const b of ["[data-detmap=map]", "#open-full-map"]) assert(await page.locator(b).evaluate((e) => { const r = e.getBoundingClientRect(); return e.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)); }), b + " is hidden under the map");
     await page.click("#run-landcheck");
     await page.waitForFunction(() => /Access: /.test(document.body.innerText), null, { timeout: 60000 });
     const text = await page.evaluate(() => document.body.innerText);
