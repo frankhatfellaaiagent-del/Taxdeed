@@ -34,14 +34,14 @@ jobs:
             const r = await fetch(U, { headers: { Origin: origin, ...extra } }); const t = await r.text();
             console.log("PROBE node", origin, JSON.stringify(extra), r.status, r.headers.get("access-control-allow-origin"), t.length, t.slice(-300));
           }
-          const b = await chromium.launch();
-          for (const origin of ["https://taxdeed.app", "http://127.0.0.1:4173"]) {
-            const p = await b.newPage(); await p.route(origin + "/**", (r) => r.fulfill({ contentType: "text/html", body: "x" }));
-            p.on("console", (m) => console.log("PROBE console", m.text().slice(0, 400))); p.on("requestfailed", (r) => console.log("PROBE failed", r.failure().errorText));
-            p.on("response", async (r) => { if (/usgs/.test(r.url())) console.log("PROBE response", r.status(), JSON.stringify(await r.allHeaders()).slice(0, 700)); });
-            await p.goto(origin + "/");
-            console.log("PROBE browser", origin, await p.evaluate((u) => fetch(u).then((r) => r.text()).then((t) => t.slice(-200)).catch((e) => "ERR " + e.message), U));
+          for (const h of [{ "Sec-Fetch-Mode": "cors", "Sec-Fetch-Site": "cross-site", "Sec-Fetch-Dest": "empty" }, { "User-Agent": "HeadlessChrome" }, { "Accept-Encoding": "gzip, deflate, br, zstd" }, { "Accept-Language": "en-US" }]) {
+            const r = await fetch(U, { headers: { Origin: "https://taxdeed.app", ...h } }); console.log("PROBE header", JSON.stringify(h), r.status, r.headers.get("access-control-allow-origin"), (await r.text()).slice(0, 150).replace(/\s+/g, " "));
           }
+          const b = await chromium.launch();
+          const q = await b.newPage(), nav = await q.goto(U); console.log("PROBE opened directly", nav.status(), JSON.stringify(nav.headers()), (await nav.text()).slice(0, 300).replace(/\s+/g, " "));
+          const p = await b.newPage(); await p.route("https://taxdeed.app/**", (r) => r.fulfill({ contentType: "text/html", body: "x" })); await p.goto("https://taxdeed.app/");
+          const D = "https://ca.dep.state.fl.us/arcgis/rest/services/Map_Direct/Program_Support/MapServer/6/query" + U.slice(U.indexOf("?"));
+          for (const box of ["-80.8010,26.9490,-80.7990,26.9510", "-81.3796,28.5379,-81.3788,28.5387", "-81.0,25.9,-80.998,25.902"]) console.log("PROBE state layer", box, await p.evaluate(async (u) => { const t = performance.now(); try { const r = await fetch(u); const j = await r.json(); return r.status + " " + Math.round(performance.now() - t) + "ms " + JSON.stringify(j.error || j.features.map((f) => f.attributes)).slice(0, 400); } catch (e) { return "ERR " + e.message; } }, D.replace(/geometry=-.*$/, "geometry=" + box)));
           await b.close();
           P
           node probe.mjs
