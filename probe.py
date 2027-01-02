@@ -22,7 +22,7 @@ def cutup(s,*n):
 def variants(p,c):
     s=re.sub(r"[^A-Za-z0-9]","",p); v=[p,s,p.replace("-"," "),p.replace(" ","")]
     if c=="duval": v.append(s+"R")
-    if c=="clay" and len(s)==20: v.append("-".join(cutup(s,2,2,2,6,3,2)))
+    if c=="clay" and len(s)==17: v.append("-".join(cutup(s,2,2,2,6,3,2)))
     if c=="flagler" and len(s)==19: v.append("-".join(cutup(s,2,2,2,4,5,4)))
     return [x for x in dict.fromkeys(v) if x]
 def one(c):
@@ -40,8 +40,24 @@ def one(c):
             if k: got.add(k); dup[k]+=1
     out.append(f"  {len(got)}/{len(ids)} several shapes {sum(1 for v in dup.values() if v>1)} missed {[i for i in ids if i not in got][:4]} {time.time()-t:.1f}s")
     return "\n".join(out)
-with ThreadPoolExecutor(8) as ex:
-    for t in ex.map(one,sorted(by)): print(t,flush=True)
-for w in ("CO_NO=22 AND PARCEL_ID LIKE '%01676001'","CO_NO=15 AND ALT_KEY='2001173'","CO_NO=19 AND ALT_KEY='1040531'"):
-    t=time.time(); f=q(where=w,outFields="PARCEL_ID,ALT_KEY"); print("== slow?",w,str(f)[:200],f"{time.time()-t:.1f}s",flush=True)
-t=time.time(); i=json.load(urllib.request.urlopen("https://www.arcgis.com/sharing/rest/content/items/efa909d6b1c841d298b0a649e7f71cf2?f=json",timeout=20)); print("== item",i.get("title"),"|",re.sub("<[^>]+>"," ",i.get("licenseInfo") or "")[:1200],"|",i.get("accessInformation"),"|",re.sub("<[^>]+>"," ",i.get("description") or "")[:900])
+
+P={r["parcel_id"]:r for r in D}
+def show(name,**k):
+    t=time.time(); f=q(**k); print("==",name,(json.dumps([x["attributes"] for x in f][:5])+f" n={len(f)}") if isinstance(f,list) else str(f),f"{time.time()-t:.1f}s",flush=True)
+def near(r,d=0.006): return dict(geometry=f"{r['lng']-d},{r['lat']-d},{r['lng']+d},{r['lat']+d}",geometryType="esriGeometryEnvelope",inSR=4326,spatialRel="esriSpatialRelIntersects")
+O="CO_NO,PARCEL_ID,ALT_KEY,PHY_ADDR1"
+for x in ("014426","014426","024426"): show("lee prefix "+x,where=f"PARCEL_ID LIKE '{x}%' AND CO_NO=46",outFields=O,resultRecordCount=4)
+for x in ("01-44-26-06-00061.0060","02-44-26-02-00017.0010"):
+    for pat in (x[:9]+"%", "0144260600061%"): show("lee "+x+" "+pat,where=f"PARCEL_ID LIKE '{pat}'",outFields=O,resultRecordCount=4)
+for c in ("lee","hillsborough","brevard","hernando"):
+    for r in [r for r in D if r["county"]==c and r["lat"]][:2]:
+        num=r["property_address"].split()[0]
+        show(f"{c} near {r['parcel_id']} {r['property_address']}",where=f"PHY_ADDR1 LIKE '{num} %'",outFields=O,**near(r))
+        show(f"{c} near altkey",where=f"ALT_KEY='{r['parcel_id']}'",outFields=O,**near(r))
+print("== timing one at a time")
+import random
+random.seed(4); S=[r for r in D if r["county"] in ("polk","duval","palmbeach","orange","marion","escambia","charlotte","volusia")]
+for r in random.sample(S,8):
+    inn=",".join("'"+v+"'" for v in variants(r["parcel_id"],r["county"]))
+    show("id only "+r["county"],where=f"PARCEL_ID IN ({inn})",outFields="CO_NO,PARCEL_ID",returnGeometry="true",outSR=4326,geometryPrecision=6)
+    show("id+county",where=f"CO_NO={NO[r['county']]} AND PARCEL_ID IN ({inn})",outFields="CO_NO,PARCEL_ID",returnGeometry="true",outSR=4326,geometryPrecision=6)
