@@ -71,19 +71,15 @@ review branch. It has no deploy step and no credentials beyond repository read.
 
 ## Boundaries and release review
 
-This patch improves client ownership and ordering. It does not certify database
-RLS, real Supabase reconnect/expiry behavior, FEEDBACK acceptance, payments, or
-existing-account promo redemption. Those need an approved staging/backend test.
-No production or customer-state mutation is part of this review.
-
-Shared rows still use the existing whole-row API. Three-way replay narrows the
-changes applied to the freshest read, but it is not a database transaction or
-compare-and-swap: truly simultaneous remote writers can still race between the
-read and upsert. A future server-side conditional-write/RPC protocol can close
-that concurrency window without guessing backend migrations here.
+The January 2027 update closes the two gaps this section used to list. Database
+isolation, reconnect and expiry, the FEEDBACK code and billing are tested on a real
+local backend (`tests/backend`), and shared and personal rows are saved with a
+server-side revision check, so simultaneous saves no longer overwrite each other
+(see GO_LIVE.md, "Saving at the same time"). Still untested: real Stripe, and the
+live project itself.
 
 Original unscoped data is retained and recoverable, not proof of ownership.
 People must confirm the correct account before import. Criteria/preferences in
 an older backup require manual review; they are not automatically assigned to a
 team. Browser storage must be available to retain offline work across closing a
-tab. Do not advertise this local test result as proof of customer isolation.
+tab.

@@ -25,17 +25,15 @@ accounts by hand (below) — e.g. demo or comp accounts.
 2. **First sign-in** — the app calls `ensure_my_profile()`, which creates the
    profile + a private team (`u-…`, named after what they typed) on Free, and
    applies any payment that was parked for their email (see step 4).
-3. **Upgrade** — every upgrade button opens the Stripe payment link with
-   `client_reference_id=<user id>` and `prefilled_email=<login email>`. Promo
-   codes (e.g. FEEDBACK) are entered on the Stripe page. If they came in
-   through a landing "Subscribe" button, the app shows a "Continue to
-   checkout" step right after signup.
-4. **Webhook** (`stripe-webhook`) — on `checkout.session.completed` it upgrades
-   the account by `client_reference_id` (`set_plan_by_user`), else by the paid
-   email (`set_plan_by_email`). If no account exists for that email yet, the
-   entitlement is **parked** in `pending_entitlements` and applied the moment
-   that email signs up. The app re-checks the plan when the customer returns to
-   its tab and unlocks without a reload.
+3. **Upgrade** — every upgrade button asks the `billing` function for a Stripe
+   Checkout page tied to the signed-in account. If they came in through a landing
+   page plan button, the app shows a "Continue to checkout" step right after signup.
+4. **Webhook** (`stripe-webhook`) — re-reads the customer's subscription from Stripe
+   and turns Full access on or off. A payment for an email with no account yet is
+   **parked** in `pending_entitlements` and applied when that email signs up.
+5. **Manage / cancel** — Settings > Manage billing opens Stripe's own page.
+
+Payments are off until the steps in [GO_LIVE.md](GO_LIVE.md) are done.
 
 ### Free-month codes (no card, no Stripe)
 
@@ -53,15 +51,11 @@ upgrade (any `set_plan_*`) clears the expiry.
 - Retire a code: `update trial_codes set active = false where code = 'FEEDBACK';`
 - Extend one person: `update profiles set plan = 'pro', plan_expires_at = now() + interval '30 days' where id = (select id from auth.users where email = '...');`
 
-**`PAYMENTS_LIVE`** (top of the app script in `dashboard/index.html`): while
-`false`, every Upgrade button shows an "email us to upgrade" panel instead of
-opening Stripe (used while the Stripe business verification is pending). Flip
-it to `true` once Stripe can take payments.
-
 Deep links: `/app/?signup=1` opens Create account; `&code=FEEDBACK` prefills a
 free-month code; add `&plan=monthly` or
-`&plan=yearly` to go straight on to checkout after signup; `?upgraded=1` (a
-good Stripe "after payment" redirect) re-checks the plan on return.
+`&plan=yearly` to go straight on to checkout after signup; `?upgraded=1`
+(the return from checkout) re-checks the plan, and `?billing=1` (the return from
+Manage billing) opens Settings.
 
 ## How it's wired
 
@@ -160,7 +154,7 @@ the list is there.
 
 Access is a **Free vs Paid** switch stored per account in `profiles.plan`
 (`'free'` default, or `'pro'`), added by
-`supabase/migrations/20260904_profiles_plan.sql`. The dashboard reads it on
+`supabase/migrations/20260905034544_profiles_plan.sql`. The dashboard reads it on
 sign-in; a signed-out visitor is **Free**. Free sees the next 5 days, view-only;
 **Paid** unlocks every date, the land check, downloads (CSV/PDF) and lists +
 team sharing. Paid is sold as **$297/month** or **$997/year (30-day money-back)**
@@ -171,7 +165,8 @@ The gating in the browser is **soft** (the data feed is a public file), so
 
 ### Give someone paid access (after they pay, or as a comp)
 
-There is no Stripe→app webhook yet, so set the tier by hand:
+Paying customers are handled by Stripe (see [GO_LIVE.md](GO_LIVE.md)). For a comp,
+set the tier by hand:
 
 ```sql
 -- grant paid access
@@ -180,47 +175,8 @@ update public.profiles set plan = 'pro' where id = '<auth-user-id>';
 update public.profiles set plan = 'free' where id = '<auth-user-id>';
 ```
 
-- A **paying** customer: create their login (as above), then set `plan = 'pro'`.
-- A **free / feedback (comp)** account: create the login and leave `plan` at
-  `'free'` for the limited view, or set `'pro'` to give them the full product
-  free for a while (downgrade later).
-- A **Stripe promo / trial** works the same on the app side — the coupon/trial
-  lives entirely in Stripe (turn on "Allow promotion codes" on the payment
-  links); you still flip `plan = 'pro'` for their account until a webhook
-  automates it.
+Access set by hand has no renewal, is never charged, and is never switched off by Stripe.
 
 **Never let end users update their own `plan`** — profiles must be
 select-only for users and written by the operator (service role). See the
 security note in the migration.
-
-### Wiring the Stripe links in the app
-
-Once the Stripe payment links exist, paste them into the constants at the top of
-`dashboard/index.html` — `STRIPE_MONTHLY_URL`, `STRIPE_YEARLY_URL`,
-`STRIPE_PORTAL_URL` — and into the two `<!-- STRIPE: paste ... -->` hrefs in the
-pricing section of `site/index.html`. Until then, the buttons fall back to the
-landing page pricing / the contact email.
-
-### Automatic access on payment (Stripe webhook)
-
-A Supabase edge function `supabase/functions/stripe-webhook` (deployed,
-`verify_jwt=false`, signature-verified) flips access automatically:
-
-- On `checkout.session.completed`, it matches the **email the person paid with**
-  to their auth user and sets `plan = 'pro'` (and stamps `profiles.stripe_customer`).
-- On `customer.subscription.deleted` / a non-active `...updated`, it sets that
-  customer's profile back to `plan = 'free'`.
-
-Mapping runs through two SECURITY DEFINER RPCs (`set_plan_by_email`,
-`set_plan_by_customer`, migration `20260907_stripe_plan_webhook.sql`), callable
-only by the service role — a customer can't self-upgrade.
-
-**The one rule for customers:** pay with the **same email as their app login**.
-They (or you) create the login first (invite-only, as above); paying then
-upgrades it within a second or two — they refresh the board and they're Paid.
-
-**Required secret:** set `STRIPE_WEBHOOK_SECRET` (the `whsec_…` from the Stripe
-webhook endpoint, Developers → Webhooks) in Supabase → Project Settings → Edge
-Functions → Secrets. Until it's set, the function returns 400 and Stripe shows
-failed deliveries. The manual `update ... set plan` SQL above still works as a
-fallback for comps or edge cases.

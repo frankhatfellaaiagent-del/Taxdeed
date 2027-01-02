@@ -40,19 +40,17 @@ jobs:
         run: |
           npm ci
           npx playwright install --with-deps chromium
-      - name: Start a local Supabase from the committed migrations
-        working-directory: tests/backend
-        run: npx supabase start --workdir ../.. -x studio,storage-api,imgproxy,logflare,vector,postgres-meta,supavisor,mailpit
-      - name: Serve the functions, pointed at the stand-in Stripe
+      - name: Start a local Supabase from the committed migrations and functions
         working-directory: tests/backend
         run: |
-          nohup npx supabase functions serve --workdir ../.. --env-file tests/backend/functions.env > /tmp/functions.log 2>&1 &
-          for i in $(seq 60); do
+          cp functions.env ../../supabase/functions/.env   # points billing at the stand-in Stripe
+          npx supabase start --workdir ../.. -x studio,storage-api,imgproxy,logflare,vector,postgres-meta,supavisor,mailpit > /dev/null
+          for i in $(seq 30); do
             code=$(curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:54321/functions/v1/billing -d '{}' || true)
             [ "$code" = 401 ] && { echo "functions are up"; exit 0; }
             sleep 2
           done
-          cat /tmp/functions.log; exit 1
+          echo "last answer: $code"; docker logs --tail 80 supabase_edge_runtime_taxdeed-local; exit 1
       - name: Run
         working-directory: tests/backend
         run: npm test
@@ -60,4 +58,4 @@ jobs:
           STRIPE_MOCK_URL: http://127.0.0.1:12111
       - name: Function logs
         if: failure()
-        run: tail -150 /tmp/functions.log
+        run: docker logs --tail 200 supabase_edge_runtime_taxdeed-local 2>&1 | grep -v '^$'
