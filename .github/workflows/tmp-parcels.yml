@@ -2,12 +2,6 @@ name: Temporary parcel probe
 on: { push: { branches: [claude/tmp-baseline-check] } }
 jobs:
   probe:
-    runs-on: ubuntu-latest
-    timeout-minutes: 6
-    steps:
-      - uses: actions/checkout@v4
-      - run: curl -s https://raw.githubusercontent.com/${{ github.repository }}/main/data/exports/master_list.json -o feed.json && node probe.cjs
-  backend:
     name: ${{ matrix.suite }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
