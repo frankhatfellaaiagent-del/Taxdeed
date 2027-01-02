@@ -6,7 +6,7 @@ const { execFileSync } = require('node:child_process');
 const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
 const html = fs.readFileSync(path.join(__dirname, '../dashboard/index.html'), 'utf8');
 const cut = (a, b) => { const i = html.indexOf(a), j = html.indexOf(b, i); assert(i >= 0 && j > i, a); return html.slice(i, j); };
-const code = cut('function wktToLatLngs(', '// ---------- on-demand land check') + cut('const LC_SFHA', 'function runLandCheck(');
+const code = 'const S={};' + cut('function parcelLatLng(', 'const inBounds') + cut('function wktToLatLngs(', 'function runLandCheck(');
 const LAT = 28.9, LNG = -81.3, KX = 111320 * Math.cos(LAT * Math.PI / 180), KY = 110940;
 const at = ([x, y]) => [LNG + x / KX, LAT + y / KY];                       // metres east/north of the lot's corner
 const road = (cls, ...pts) => ({ attributes: { MTFCC: cls }, geometry: { paths: [pts.map(at)] } });
@@ -41,9 +41,10 @@ const CASES = [
   ['a private road beside it and a street further off', LOT, [straight('S1740', -5), straight('S1400', -300)], 'verify', 300],
 ];
 function app(answer) {
-  const asked = [], c = vm.createContext({ console, fetch: async (u) => { asked.push(u); return answer(u); } });
+  const asked = [], c = vm.createContext({ console, URLSearchParams, localStorage: { getItem: () => null }, fetch: async (u, o) => { asked.push(u); return answer(u, o); } });
   vm.runInContext(code, c); c.asked = asked; return c;
 }
+const stateMap = (u) => /Florida_Statewide_Cadastral/.test(u);
 const ok = (body) => ({ ok: true, json: async () => body });
 const plain = (v) => JSON.parse(JSON.stringify(v));
 for (const [name, p, roads, status, metres] of CASES) test(name, async () => {
@@ -80,6 +81,55 @@ test('a wetlands map that does not answer is not a clean result', async () => {
 });
 test('only government map services are asked', async () => {
   const c = app(() => ok({ features: [] })); c.p = LOT; await vm.runInContext('lcRun(p)', c);
-  assert(c.asked.length >= 4); for (const u of c.asked) assert.match(new URL(u).hostname, /\.gov$/);
+  assert(c.asked.length >= 4); for (const u of c.asked) assert(stateMap(u) || /\.gov$/.test(new URL(u).hostname), u);
   assert.doesNotMatch(html + fs.readFileSync(path.join(__dirname, '../scraper/landcheck.py'), 'utf8'), /overpass/i);
+});
+
+// ---------- lot lines ----------
+// One real parcel number per county whose auctions and state map write it differently.
+const SAME = [['Clay', '050524-005932-004-45', '05-05-24-005932-004-45'], ['Duval', '000204-0000', '0002040000R'], ['Flagler', '2110282775000400340', '21-10-28-2775-00040-0340'],
+  ['Lake', '01-22-24-250003700000', '01-22-24-2500-037-00000'], ['Leon', '321715C0080', '321715  C0080'], ['Pinellas', '03-31-15-35329-000-4050', '15 31 03 35329 000 4050'],
+  ['Lee', '01-43-25-00-00003.0060', '01432500000030060'], ['Lee', '01-44-26-09-00091.0010', '014426L2090910010'], ['Palm Beach', '00-37-41-33-03-047-0101', '00374133030470101'],
+  ['Miami-Dade', '30-3121-023-0590', '3031210230590'], ['St. Lucie', '1301-612-0386-000-5', '1301-612-0386-000-5']];
+const outline = (w, h) => ({ rings: [[[0, 0], [w, 0], [w, h], [0, h], [0, 0]].map(at)] });
+test('a parcel number is recognized however the state writes it', () => {
+  const c = app(() => ok({ features: [] }));
+  for (const [county, ours, theirs] of SAME) { c.p = { county, parcel: ours }; assert(plain(vm.runInContext('lotIds(p)', c)).includes(theirs), county + ' ' + ours); }
+});
+test('lot lines found by parcel number give a real road answer', async () => {
+  const c = app((u, o) => stateMap(u) ? ok({ features: [{ attributes: { PARCEL_ID: '0002040000R' }, geometry: outline(40, 60) }] })
+    : ok({ features: /MapServer\/2\/query/.test(u) && /Transportation/.test(u) ? [straight('S1400', -200)] : [] }));
+  c.p = { id: 'x', county: 'Duval', parcel: '000204-0000', lat: LAT - 0.0019, lng: LNG };      // the address point is out by the road
+  const out = plain(await vm.runInContext('lcRun(p)', c));
+  assert.equal(out.from, 'boundary'); assert.deepEqual(out.access, { status: 'landlocked', nearest_road_m: 200 });
+  assert.match(new URL(c.asked[0]).searchParams.get('where'), /^CO_NO=26 AND PARCEL_ID IN \(.*'0002040000R'.*\)$/);
+  assert(Math.abs(c.p.lat - LAT) < 0.001, 'the pin moves onto the lot');
+});
+test('no match, two different matches, or an outline miles away all mean "not checked"', async () => {
+  const far = { rings: [[[0, 5000], [40, 5000], [40, 5060], [0, 5000]].map(at)] };
+  for (const features of [[], [{ attributes: { PARCEL_ID: 'A' }, geometry: outline(9, 9) }, { attributes: { PARCEL_ID: 'B' }, geometry: outline(9, 9) }], [{ attributes: { PARCEL_ID: 'A' }, geometry: far }]]) {
+    const c = app((u) => ok({ features: stateMap(u) ? features : [] }));
+    c.p = { id: 'x', county: 'Polk', parcel: '1', ...POINT }; const out = plain(await vm.runInContext('lcRun(p)', c));
+    assert.equal(out.from, 'centroid'); assert.match(out.reasons[2], /not checked/); assert.equal(c.p.geometry, undefined);
+  }
+});
+test('counties that list account numbers are searched only around the address', async () => {
+  const c = app(() => ok({ features: [] }));
+  for (const [p, n] of [[{ id: 'a', county: 'Citrus', parcel: '1040531' }, 0], [{ id: 'b', county: 'Brevard', parcel: '2002854', ...POINT }, 1]]) {
+    c.asked.length = 0; c.p = p; await vm.runInContext('lotLines(p)', c); assert.equal(c.asked.length, n);
+    if (n) { const s = new URL(c.asked[0]).searchParams; assert.equal(s.get('where'), "CO_NO=15 AND ALT_KEY='2002854'"); assert.equal(s.get('geometryType'), 'esriGeometryEnvelope'); }
+  }
+});
+test('an odd parcel number cannot change the question, and a failed lookup is tried again', async () => {
+  let up = false; const c = app(() => up ? ok({ features: [] }) : { ok: false, status: 503 });
+  c.p = { id: 'x', county: 'Polk', parcel: "1') OR (1=1" }; assert.equal(await vm.runInContext('lotLines(p)', c), false);
+  assert.match(new URL(c.asked[0]).searchParams.get('where'), /'1''\) OR \(1=1'/);
+  up = true; await vm.runInContext('lotLines(p)', c); assert.equal(c.asked.length, 2); await vm.runInContext('lotLines(p)', c); assert.equal(c.asked.length, 2);
+});
+test('results saved before are corrected, or dropped once the lot lines are known', () => {
+  const c = app(() => ok({ features: [] }));
+  vm.runInContext(`LC_MEM.x = undefined; localStorage.getItem = () => JSON.stringify({ verdict: 'avoid', from: 'centroid', reasons: ['Wetland: a', 'Flood: b', 'Access: no public road on the parcel'],
+    wetland: { status: 'none' }, flood: { status: 'none' }, access: { status: 'landlocked' } })`, c);
+  const r = plain(vm.runInContext("landCheckCached({ id: 'x' })", c)); assert.equal(r.verdict, 'clear'); assert.match(r.reasons[2], /not checked/);
+  assert.equal(vm.runInContext("landCheckCached({ id: 'x', geometry: 'POLYGON((0 0))' })", c), null);
 });

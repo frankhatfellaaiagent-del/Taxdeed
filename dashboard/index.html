@@ -2647,6 +2647,86 @@ function wktToLatLngs(wkt) {
   return rings;
 }
 
+// ---------- lot lines (State of Florida parcel map, looked up when a parcel opens) ----------
+// The feed has no lot outlines. Florida publishes every county's, compiled by the
+// Department of Revenue from the county property appraisers, free to use. Found
+// by parcel number, so a match is this parcel and not a neighbor; no match means
+// no outline, never a guess.
+const LOTS_Q = "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query";
+// The state numbers the counties 11 to 77 in this order (Miami-Dade files under "Dade").
+const LOT_COUNTIES = ("alachua baker bay bradford brevard broward calhoun charlotte citrus clay collier columbia miamidade desoto dixie "
+  + "duval escambia flagler franklin gadsden gilchrist glades gulf hamilton hardee hendry hernando highlands hillsborough holmes "
+  + "indianriver jackson jefferson lafayette lake lee leon levy liberty madison manatee marion martin monroe nassau okaloosa "
+  + "okeechobee orange osceola palmbeach pasco pinellas polk putnam stjohns stlucie santarosa sarasota seminole sumter suwannee "
+  + "taylor union volusia wakulla walton washington").split(" ");
+// These auctions list the appraiser's account number, which the state keeps in a
+// second column that is too slow to search without knowing roughly where to look.
+const LOT_BY_ACCOUNT = new Set(["brevard", "citrus", "hernando", "hillsborough"]);
+const lotCounty = (p) => String(p.county || "").toLowerCase().replace(/[^a-z]/g, "");
+// The ways the state may have written this parcel number.
+function lotIds(p) {
+  const raw = String(p.parcel || "").trim(), bare = raw.replace(/[^A-Za-z0-9]/g, ""), county = lotCounty(p);
+  const cut = (sep, ...sizes) => { let i = 0; return sizes.map((n) => bare.slice(i, i += n)).join(sep); };
+  const ids = [raw, bare, raw.replace(/-/g, " "), raw.replace(/ /g, "")];
+  if (county === "duval") ids.push(bare + "R");
+  if (county === "clay" && bare.length === 17) ids.push(cut("-", 2, 2, 2, 6, 3, 2));
+  if (county === "flagler" && bare.length === 19) ids.push(cut("-", 2, 2, 2, 4, 5, 4));
+  if (county === "lake" && bare.length === 18) ids.push(cut("-", 2, 2, 2, 4, 3, 5));
+  if (county === "leon" && bare.length === 11) ids.push(bare.slice(0, 6) + "  " + bare.slice(6));
+  if (county === "pinellas") { const t = raw.split("-"); if (t.length === 6) ids.push([t[2], t[1], t[0], ...t.slice(3)].join(" ")); }
+  // Lehigh Acres: the state adds the quarter section (L1 to L4) and drops two zeros.
+  const lehigh = county === "lee" && /^(\d{6})(\d{2})00(\d{3})(\d{4})$/.exec(bare);
+  if (lehigh) for (const n of [1, 2, 3, 4]) ids.push(`${lehigh[1]}L${n}${lehigh[2]}${lehigh[3]}${lehigh[4]}`);
+  return [...new Set(ids)].filter(Boolean);
+}
+async function lotQuery(where, extra = "") {
+  const r = await fetch(`${LOTS_Q}?f=json&where=${encodeURIComponent(where)}&outFields=PARCEL_ID&returnGeometry=true&outSR=4326&geometryPrecision=6${extra}`);
+  if (!r.ok) throw new Error("lots " + r.status);
+  const j = await r.json();
+  if (j.error || !Array.isArray(j.features)) throw new Error("lots error");
+  return j.features.filter((f) => f.geometry && (f.geometry.rings || []).length);
+}
+async function lotFind(p) {
+  const no = LOT_COUNTIES.indexOf(lotCounty(p)) + 11;
+  if (no < 11 || !p.parcel) return null;
+  const q = (v) => "'" + String(v).replace(/'/g, "''") + "'", placed = p.lat != null && p.lng != null;
+  let hits = [];
+  if (!LOT_BY_ACCOUNT.has(lotCounty(p))) hits = await lotQuery(`CO_NO=${no} AND PARCEL_ID IN (${lotIds(p).map(q).join(",")})`);
+  else if (placed) hits = await lotQuery(`CO_NO=${no} AND ALT_KEY=${q(p.parcel)}`, "&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects"
+    + "&geometry=" + [p.lng - 0.006, p.lat - 0.006, p.lng + 0.006, p.lat + 0.006].join(","));
+  // Two different parcels answering to one number is not an answer.
+  if (!hits.length || new Set(hits.map((f) => f.attributes.PARCEL_ID)).size > 1) return null;
+  const rings = hits.flatMap((f) => f.geometry.rings).filter((r) => r.length > 3);
+  // An outline miles from the street address is somebody else's.
+  if (!rings.length || (placed && Math.min(...rings.map((r) => lcLineGap([[p.lng, p.lat]], r))) > 3000)) return null;
+  return "MULTIPOLYGON(" + rings.map((r) => "((" + r.map((c) => c[0] + " " + c[1]).join(", ") + "))").join(", ") + ")";
+}
+const LOT_ASKED = {};   // one lookup per parcel; a failed one may be tried again
+function lotLines(p) {
+  if (p.geometry) return Promise.resolve(true);
+  return LOT_ASKED[p.id] = LOT_ASKED[p.id] || lotFind(p).then((wkt) => {
+    if (!wkt) return false;
+    p.geometry = wkt; p.lotLines = "state";
+    const at = parcelLatLng({ geometry: wkt });
+    if (at) [p.lat, p.lng] = at;      // the lot itself, not the curb in front of it
+    return true;
+  }).catch(() => { delete LOT_ASKED[p.id]; return false; });
+}
+// Draw them into the open page without disturbing someone who is typing a note.
+function showLotLines(p) {
+  if (S.screen !== "detail" || S.selId !== p.id) return;
+  const typing = /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || "");
+  const msg = document.getElementById("lc-msg");
+  if (document.getElementById("parcelmap") && (msg || typing)) {
+    initParcelMap(p);
+    const btn = document.getElementById("run-landcheck");
+    if (msg && btn && !btn.disabled) msg.innerHTML = lcIntro(p);
+  } else if (!typing) renderDetail();
+}
+const lcIntro = (p) => p.geometry
+  ? "Check the dirt &mdash; is it wet, in a flood zone, or landlocked? Runs live on the public wetlands, flood and road maps."
+  : "Check the dirt &mdash; is it wet or in a flood zone? Runs live on the public wetlands and flood maps.";
+
 // ---------- on-demand land check (free public GIS, runs in the browser) ----------
 // The "dirt" research MADD asked for, run only when someone clicks: is the
 // parcel wet (USFWS National Wetlands Inventory), in a FEMA flood zone, or
@@ -2655,10 +2735,22 @@ function wktToLatLngs(wkt) {
 // pass can pre-fill it). Every call is guarded — a source that doesn't answer
 // is "unknown", never an error.
 const LC_MEM = {};
+// A location looked up from a street address sits beside that street by
+// definition, so it can't show whether the lot has road access. Results saved
+// before this was understood are corrected when they are read back.
+const LC_ROAD_NOT_CHECKED = "Access: not checked. We only have a street address for this parcel, not its lot lines, so look at the satellite map";
+function lcNoRoadGuess(r) {
+  if (!r || r.from !== "centroid" || (r.access && r.access.by_address)) return r;
+  const flagged = (r.wetland || {}).status === "wetland" || (r.flood || {}).status === "sfha";
+  const read = [r.wetland, r.flood].filter((d) => d && d.status !== "unknown").length;
+  return { ...r, access: { status: "unknown", by_address: true }, verdict: !read ? "unknown" : flagged || read < 2 ? "review" : "clear",
+           reasons: [...(r.reasons || []).filter((x) => !/^Access:/.test(x)), LC_ROAD_NOT_CHECKED] };
+}
 function landCheckCached(p) {
-  if (LC_MEM[p.id]) return LC_MEM[p.id];
-  try { const s = localStorage.getItem("tdd_lc_" + p.id); if (s) return (LC_MEM[p.id] = JSON.parse(s)); } catch (e) {}
-  return p.landCheck || null;
+  let r = LC_MEM[p.id];
+  if (!r) try { const s = localStorage.getItem("tdd_lc_" + p.id); if (s) r = LC_MEM[p.id] = lcNoRoadGuess(JSON.parse(s)); } catch (e) {}
+  r = r || lcNoRoadGuess(p.landCheck) || null;
+  return r && r.from === "centroid" && p.geometry ? null : r;   // lot lines arrived since: worth running again
 }
 const LC_SFHA = new Set(["A", "AE", "AH", "AO", "AR", "A99", "V", "VE"]);
 // Census road classes (MTFCC) a lot can be reached from: state and county roads,
@@ -2736,10 +2828,13 @@ function lcGeom(p) {
     rings, from: fromBoundary ? "boundary" : "centroid",
   };
 }
-async function lcArcgis(url, bbox, outFields) {
-  const q = `${url}?f=json&geometry=${bbox.join(",")}&geometryType=esriGeometryEnvelope`
-    + `&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=${encodeURIComponent(outFields)}&returnGeometry=false`;
-  const r = await fetch(q);
+// What the map shows on the lot itself, or inside the box around an address.
+async function lcArcgis(url, g, outFields) {
+  const lot = g.from === "boundary";
+  const body = new URLSearchParams({ f: "json", inSR: "4326", spatialRel: "esriSpatialRelIntersects", outFields, returnGeometry: "false",
+    geometryType: lot ? "esriGeometryPolygon" : "esriGeometryEnvelope",
+    geometry: lot ? JSON.stringify({ rings: g.rings, spatialReference: { wkid: 4326 } }) : g.bbox.join(",") });
+  const r = await (lot ? fetch(url, { method: "POST", body }) : fetch(url + "?" + body));
   if (!r.ok) throw new Error("gis " + r.status);
   const j = await r.json();
   if (j.error) throw new Error("gis error");
@@ -2771,6 +2866,7 @@ async function lcArcgisPoint(url, cen, outFields) {   // cen = [lng,lat]
   return (j.features || []).map((f) => f.attributes || {});
 }
 async function lcRun(p) {
+  await lotLines(p);
   const g = lcGeom(p);
   if (!g) return { verdict: "unknown", reasons: ["No parcel location to check"],
                    wetland: { status: "unknown" }, flood: { status: "unknown" }, access: { status: "unknown" } };
@@ -2781,7 +2877,7 @@ async function lcRun(p) {
     // with the layer name (Wetlands.WETLAND_TYPE), so naming a bare field draws a
     // 400. Envelope first (full parcel extent); centroid point as a fallback on
     // the same host in case the envelope is rejected or times out.
-    try { f = await lcArcgis(nwi, g.bbox, "*"); }
+    try { f = await lcArcgis(nwi, g, "*"); }
     catch (e) { try { f = await lcArcgisPoint(nwi, g.cen, "*"); } catch (e2) {} }
     if (f) {
       wet = f.length ? { status: "wetland", types: [...new Set(f.map((a) => (lcAttr(a, "WETLAND_TYPE") || "").trim()).filter(Boolean))] } : { status: "none" };
@@ -2789,7 +2885,7 @@ async function lcRun(p) {
     }
   }
   try {
-    const f = await lcArcgis(FEMA_Q, g.bbox, "FLD_ZONE");
+    const f = await lcArcgis(FEMA_Q, g, "FLD_ZONE");
     const zones = [...new Set(f.map((a) => (a.FLD_ZONE || "").trim()).filter(Boolean))];
     const sfha = zones.filter((z) => LC_SFHA.has(z));
     flood = !zones.length ? { status: "none" } : { status: sfha.length ? "sfha" : "mapped", zones, sfha_zones: sfha };
@@ -2816,7 +2912,7 @@ async function lcRun(p) {
     ? "Access: only a private road is mapped next to the parcel — confirm you’d have the right to use it"
     : `Access: nearest road ~${access.nearest_road_m} m away — confirm legal access`; }
   else if (access.status === "frontage") accessLine = `Access: a mapped road runs along the parcel (~${access.nearest_road_m} m)`;
-  else if (access.by_address) accessLine = "Access: not checked. We only have a street address for this parcel, not its lot lines, so look at the satellite map";
+  else if (access.by_address) accessLine = LC_ROAD_NOT_CHECKED;
   else accessLine = "Access: couldn’t read the road map — check it yourself";
   const reasons = [wetLine, floodLine, accessLine];
   // A map we couldn't read is not a clean result.
@@ -2885,6 +2981,7 @@ function initParcelMap(p) {
   if (rings.length) {
     const poly = L.polygon(rings, {
       color: "#d9a92a", weight: 2.5, opacity: 1, fillColor: "#e6c25a", fillOpacity: 0.3,
+      attribution: p.lotLines === "state" ? "Lot lines: county property appraisers, FL Dept. of Revenue" : "",
     }).addTo(map);
     if (p.acreage) poly.bindTooltip(esc(p.acreage) + " ac", { permanent: true, direction: "center", className: "ac" });
     try { map.fitBounds(poly.getBounds(), { padding: [26, 26], maxZoom: 18 }); } catch (e) {}
@@ -2927,9 +3024,9 @@ function renderDetail() {
   const landText = !isPaid()
     ? `<span style="display:block;margin-bottom:10px">The land check &mdash; is it wet or in a FEMA flood zone, read live from the public maps &mdash; is a paid feature.</span>${upgradeChip("Unlock the land check")}`
     : (lc && lc.verdict && lc.verdict !== "unknown")
-    ? `<b>${LC_LABEL[lc.verdict] || "Checked"}.</b> ${esc((lc.reasons || []).join(" · "))} &mdash; read live from the National Wetlands${lc.from === "centroid" ? " and FEMA flood maps" : ", FEMA flood and road maps"}. Confirm it yourself on the maps linked above.`
+    ? `<b>${LC_LABEL[lc.verdict] || "Checked"}.</b> ${esc((lc.reasons || []).join(" · "))} &mdash; read live from the National Wetlands${lc.from === "centroid" ? " and FEMA flood maps" : ", FEMA flood and road maps, using the county appraiser&rsquo;s lot lines, which are not a survey"}. Confirm it yourself on the maps linked above.`
     : canRunLc
-      ? `<span id="lc-msg" style="display:block;margin-bottom:10px">${p.geometry ? "Check the dirt &mdash; is it wet, in a flood zone, or landlocked? Runs live on the public wetlands, flood and road maps." : "Check the dirt &mdash; is it wet or in a flood zone? Runs live on the public wetlands and flood maps."}</span>
+      ? `<span id="lc-msg" style="display:block;margin-bottom:10px">${lcIntro(p)}</span>
          <button id="run-landcheck" class="btn btn-secondary" style="font-size:15px;padding:11px 24px">Run land check</button>`
       : `The county didn&rsquo;t publish coordinates for this parcel, so it can&rsquo;t be auto-checked. Use the wetlands, flood and satellite map links above to eyeball it.`;
   const findings = [
@@ -3155,6 +3252,7 @@ function renderDetail() {
     if (pv) pv.onclick = () => stepParcel(-1);
     if (nx) nx.onclick = () => stepParcel(1); }
   initParcelMap(p);
+  if (!p.geometry && !LOT_ASKED[p.id]) lotLines(p).then((found) => { if (found) showLotLines(p); });
   // Map / Satellite toggle on the parcel map.
   $("scr-detail").querySelectorAll("[data-detmap]").forEach((b) => b.onclick = () => {
     const sat = b.dataset.detmap === "sat";
