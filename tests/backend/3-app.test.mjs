@@ -53,6 +53,8 @@ test("the pricing page says what checkout charges, and its saving adds up", asyn
   assert(text.includes(saving), saving); assert.doesNotMatch(text, /months free/i);
   await shot(page.locator("#pricing"), "pricing-desktop");
   await page.setViewportSize({ width: 390, height: 844 }); await shot(page.locator("#pricing"), "pricing-phone");
+  const spill = await page.evaluate(() => [...document.querySelectorAll("#pricing *")].filter((e) => e.getBoundingClientRect().right > innerWidth + 1).length);
+  assert.equal(spill, 0, "something runs off the edge of a phone screen");
   for (const plan of ["monthly", "yearly"]) assert.equal(await page.locator(`#pricing a[href$="plan=${plan}"]`).count(), 1);
   await context.close();
 });
