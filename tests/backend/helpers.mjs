@@ -66,6 +66,7 @@ export function serveApp() {
       let s = body.toString();
       s = swap(s, /const SUPABASE_URL\s*=\s*"[^"]*"/, `const SUPABASE_URL = "${API}"`);
       s = swap(s, /const SUPABASE_ANON_KEY\s*=\s*"[^"]*"/, `const SUPABASE_ANON_KEY = "${ANON}"`);
+      s = swap(s, /const SYNC_ON = [^;]*;/, "const SYNC_ON = true;");   // the local backend is plain http
       s = swap(s, /const PAYMENTS_LIVE = false;/, "const PAYMENTS_LIVE = true;");
       body = s;
     }
@@ -81,7 +82,8 @@ export async function openApp(browser, { query = "", viewport, context } = {}) {
   page.on("pageerror", (e) => page.problems.push(e.message));
   page.on("request", (r) => { if (/\.supabase\.co/.test(r.url())) page.problems.push("reached the live project: " + r.url()); });
   await page.goto(APP + query);
-  await page.waitForFunction(() => typeof CLOUD !== "undefined" && CLOUD && DATA.length > 0, null, { timeout: 30000 });
+  await page.waitForFunction(() => typeof CLOUD !== "undefined" && CLOUD && DATA.length > 0, null, { timeout: 30000 })
+    .catch(async (e) => { throw new Error(`the app did not start: ${e.message} ${JSON.stringify(page.problems)} ${(await page.evaluate(() => document.body.innerText)).slice(0, 300)}`); });
   return page;
 }
 export async function uiSignIn(page, email) {
