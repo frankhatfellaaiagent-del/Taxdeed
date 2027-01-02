@@ -4,7 +4,7 @@ import { after, before, test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { chromium } from "playwright";
-import { account, admin, APP, FN, newEmail, openApp, PASSWORD, profile, serveApp, synced, uiSignIn, until } from "./helpers.mjs";
+import { account, admin, APP, FN, newEmail, openApp, PASSWORD, profile, serveApp, shot, synced, uiSignIn, until } from "./helpers.mjs";
 import { startFakeStripe } from "./fake-stripe.mjs";
 
 let browser, server, stripe;
@@ -29,17 +29,32 @@ test("subscribe, use it, cancel: all from the buttons", async () => {
   await synced(page);
   await page.evaluate(() => go("settings"));
   await page.waitForFunction(() => /\$297\/mo, renews/.test(document.querySelector("#sub-detail")?.textContent || ""));
+  await shot(page, "settings-subscribed");
   await page.click("#sub-manage");
   await page.waitForURL(/\/portal\//);
   await page.click("#cancel");
   await page.waitForURL(/127\.0\.0\.1:4173\/app/);
   await page.waitForFunction(() => /Cancelled\. You keep full access until/.test(document.querySelector("#sub-detail")?.textContent || ""), null, { timeout: 30000 });
   assert.equal(await page.evaluate(() => isPaid()), true);
+  await shot(page, "settings-cancelled");
   const sub = Object.values(stripe.db.subs).at(-1); sub.status = "canceled"; await stripe.send("customer.subscription.deleted", sub);
   await page.reload(); await page.waitForFunction(() => typeof CLOUD !== "undefined" && CLOUD && CLOUD.user && DATA.length > 0);
   await synced(page);
   assert.equal(await page.evaluate(() => isPaid()), false);
   clean(page);
+});
+
+test("the pricing page says what checkout charges, and its saving adds up", async () => {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 } }), page = await context.newPage();
+  await page.goto("http://127.0.0.1:4173/"); await page.waitForFunction(() => /\d/.test(document.querySelector("#st-upcoming").textContent));
+  const text = await page.innerText("#pricing"), monthly = 29700 / 100, yearly = 99700 / 100;
+  assert.match(text, new RegExp(`\\$${monthly}\\s*/mo`)); assert.match(text, new RegExp(`\\$${yearly}\\s*/yr`));
+  const saving = "$" + (monthly * 12 - yearly).toLocaleString("en-US");
+  assert(text.includes(saving), saving); assert.doesNotMatch(text, /months free/i);
+  await shot(page.locator("#pricing"), "pricing-desktop");
+  await page.setViewportSize({ width: 390, height: 844 }); await shot(page.locator("#pricing"), "pricing-phone");
+  for (const plan of ["monthly", "yearly"]) assert.equal(await page.locator(`#pricing a[href$="plan=${plan}"]`).count(), 1);
+  await context.close();
 });
 
 test("backing out of checkout leaves a working free account", async () => {

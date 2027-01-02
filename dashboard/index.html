@@ -374,7 +374,7 @@ async function openBilling(body) {
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${token || ""}` }, body: JSON.stringify(body) });
     const out = await res.json().catch(() => ({}));
     if (!isCurrentSession(epoch, userId, sb)) return;
-    if (res.ok && /^(https:|http:\/\/127\.0\.0\.1:)\/?\/?/.test(out.url || "")) { location.assign(out.url); return; }
+    if (res.ok && /^https:\/\/|^http:\/\/127\.0\.0\.1:/.test(out.url || "")) { location.assign(out.url); return; }
     if (out.error === "already_active") { await refreshPlan(); go("settings"); }
     showNotice(out.message || "Billing isn't responding right now. Nothing was charged. Please try again in a minute.", 9000);
   } catch (e) {
