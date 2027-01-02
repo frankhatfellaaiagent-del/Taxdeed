@@ -28,6 +28,9 @@ Do the steps in this order; each one is safe with whatever came before it.
    `STRIPE_WEBHOOK_SECRET` (that endpoint's signing secret) and `STRIPE_SECRET_KEY`
    (a restricted key with write access to Checkout Sessions, Customers and Customer
    portal, and read access to Prices and Subscriptions).
+   In Stripe's billing settings, under failed payments, choose to **cancel the
+   subscription** once all retries fail. Left at "past due", a customer whose card
+   never works again would keep access.
 6. **Switch on.** Set `PAYMENTS_LIVE = true` in `dashboard/index.html` and merge.
    Merging to `main` deploys the site.
 7. **Prove it.** Subscribe with a real card on a fresh account, check Settings
@@ -63,3 +66,9 @@ the very same field at the same moment, the later save wins.
 - `tests/backend`: the real app and functions on a throwaway local Supabase, with a
   stand-in Stripe (`backend-tests.yml`). Runs on every pull request, holds no
   credentials, and refuses to run against anything but the local machine.
+- Checked by hand in Stripe's own sandbox on Jan 2, 2027: both prices, the customer,
+  the checkout page (amount, renewal wording), the portal configuration and session,
+  a paid start, a declined first payment (`incomplete`), a declined later payment
+  (`past_due`), cancel at period end, and the end (`canceled`). Every status and
+  field matches what the code reads. Not yet run there: the two functions themselves
+  and a card typed on the hosted page, which need the keys from step 5.
