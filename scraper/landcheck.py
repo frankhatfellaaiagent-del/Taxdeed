@@ -10,7 +10,8 @@ drive:
 
 Everything here is a deterministic query against a free, public, statewide GIS
 service keyed off the parcel geometry — no per-county scraping, no API key, no
-LLM. One NWI service covers all of Florida, one FEMA service, OSM for roads, so
+LLM. One NWI service covers all of Florida, one FEMA service, one
+Census Bureau road service, so
 coverage is uniform; the only thing that stops a check is a parcel we have no
 geometry for. Results are advisory: we report the facts and a soft verdict
 (clear / review / avoid), never a hard "this is unbuildable".
@@ -46,15 +47,21 @@ NWI_URLS = [
 ]
 # FEMA National Flood Hazard Layer — layer 28 is the flood hazard zones.
 FEMA_URL = "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query"
-# OpenStreetMap roads, via Overpass.
-OVERPASS_URL = "https://overpass-api.de/api/interpreter"
+# US Census Bureau road centerlines (a US government work, free for a paid app):
+# layer 1 is secondary roads, layer 2 local roads and their private/trail classes.
+ROAD_URLS = [
+    "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/"
+    f"Transportation_LargeScale/MapServer/{n}/query" for n in (1, 2)]
 
 # FEMA zones that are a Special Flood Hazard Area (the 1%-annual "100-year").
 SFHA_ZONES = {"A", "AE", "AH", "AO", "AR", "A99", "V", "VE"}
-# Road classes that give real legal/physical access (not footpaths/tracks).
-ACCESS_HIGHWAYS = {"motorway", "trunk", "primary", "secondary", "tertiary",
-                   "unclassified", "residential", "living_street", "service"}
+# Census road classes (MTFCC) a lot can be reached from: state and county roads,
+# local streets, frontage roads, alleys. Not interstates or ramps: touching one
+# is not a way in. S1740 is a private ranch or service road.
+ACCESS_ROADS = {"S1200", "S1400", "S1640", "S1730"}
+PRIVATE_ROADS = {"S1740"}
 NEAR_M = 35.0        # a road this close to the boundary = frontage
+NEAR_POINT_M = 50.0  # same, when all we have is the parcel's center point
 FAR_M = 150.0        # no road within this = likely landlocked
 
 
@@ -94,15 +101,33 @@ def _geom_param(rings: list) -> str:
     return json.dumps({"rings": rings, "spatialReference": {"wkid": 4326}})
 
 
-def _haversine_m(a: tuple, b: tuple) -> float:
-    lng1, lat1 = a
-    lng2, lat2 = b
-    r = 6371000.0
-    p1, p2 = math.radians(lat1), math.radians(lat2)
-    dp = math.radians(lat2 - lat1)
-    dl = math.radians(lng2 - lng1)
-    h = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
-    return 2 * r * math.asin(min(1.0, math.sqrt(h)))
+def _line_gap_m(a: list, b: list) -> float:
+    """Shortest distance in metres between two lines of [lng, lat] points.
+
+    Whole segments, not just corner points: a straight country road can run half
+    a mile between two points. Same method as lcLineGap in dashboard/index.html.
+    """
+    lng0, lat0 = a[0][0], a[0][1]
+    kx, ky = 111320 * math.cos(math.radians(lat0)), 110940
+    la = [((p[0] - lng0) * kx, (p[1] - lat0) * ky) for p in a]
+    lb = [((p[0] - lng0) * kx, (p[1] - lat0) * ky) for p in b]
+
+    def to_seg(p, u, v):
+        dx, dy = v[0] - u[0], v[1] - u[1]
+        ln = dx * dx + dy * dy
+        t = max(0.0, min(1.0, ((p[0] - u[0]) * dx + (p[1] - u[1]) * dy) / ln)) if ln else 0.0
+        return math.hypot(p[0] - u[0] - t * dx, p[1] - u[1] - t * dy)
+
+    def side(u, v, p):
+        return (v[0] - u[0]) * (p[1] - u[1]) - (v[1] - u[1]) * (p[0] - u[0])
+
+    best = math.inf
+    for p, q in zip(la, la[1:] or la):
+        for u, v in zip(lb, lb[1:] or lb):
+            if side(p, q, u) * side(p, q, v) < 0 and side(u, v, p) * side(u, v, q) < 0:
+                return 0.0
+            best = min(best, to_seg(p, u, v), to_seg(q, u, v), to_seg(u, p, q), to_seg(v, p, q))
+    return best
 
 
 # --------------------------------------------------------------- ArcGIS -------
@@ -205,42 +230,57 @@ def check_flood(rings: list, session) -> dict:
 
 
 # ----------------------------------------------------------------- roads ------
-def check_access(rings: list, session) -> dict:
-    """Nearest public road to the parcel boundary, via OSM Overpass."""
-    cen = _centroid(rings)
-    if not cen:
-        return {"status": "unknown"}
-    lng, lat = cen
-    # Roads within FAR_M of the centroid; we then measure to the boundary.
-    q = (f"[out:json][timeout:20];way(around:{int(FAR_M)+200},{lat},{lng})"
-         f"[highway];out geom;")
-    try:
-        resp = session.post(OVERPASS_URL, data={"data": q}, timeout=TIMEOUT)
-        resp.raise_for_status()
-        elements = resp.json().get("elements", [])
-    except (requests.RequestException, ValueError) as exc:
-        log.debug("Overpass query failed: %s", exc)
-        return {"status": "unknown"}
-    boundary = [tuple(p) for ring in rings for p in ring]
-    nearest = None
-    for el in elements:
-        if el.get("tags", {}).get("highway") not in ACCESS_HIGHWAYS:
-            continue
-        for nd in el.get("geometry", []) or []:
-            rp = (nd.get("lon"), nd.get("lat"))
-            if rp[0] is None:
-                continue
-            for bp in boundary:
-                d = _haversine_m(rp, bp)
-                if nearest is None or d < nearest:
-                    nearest = d
-    if nearest is None:
-        return {"status": "landlocked", "nearest_road_m": None}
-    if nearest <= NEAR_M:
-        return {"status": "frontage", "nearest_road_m": round(nearest)}
-    if nearest >= FAR_M:
-        return {"status": "landlocked", "nearest_road_m": round(nearest)}
-    return {"status": "verify", "nearest_road_m": round(nearest)}
+def _roads_near(rings: list, session) -> list[dict] | None:
+    """Mapped roads within 400 m of the parcel. None unless every layer answers:
+    half a road map would call a lot landlocked when it isn't."""
+    xs = [p[0] for r in rings for p in r]
+    ys = [p[1] for r in rings for p in r]
+    dy = 400 / 110940
+    dx = 400 / (111320 * math.cos(math.radians(ys[0])))
+    box = f"{min(xs) - dx},{min(ys) - dy},{max(xs) + dx},{max(ys) + dy}"
+    roads: list[dict] = []
+    for url in ROAD_URLS:
+        try:
+            resp = session.get(url, params={
+                "f": "json", "geometry": box, "geometryType": "esriGeometryEnvelope",
+                "inSR": 4326, "outSR": 4326, "spatialRel": "esriSpatialRelIntersects",
+                "outFields": "MTFCC", "returnGeometry": "true"}, timeout=TIMEOUT)
+            resp.raise_for_status()
+            data = resp.json()
+        except (requests.RequestException, ValueError) as exc:
+            log.debug("Road query failed: %s", exc)
+            return None
+        if data.get("error") or data.get("exceededTransferLimit") or not isinstance(data.get("features"), list):
+            return None
+        roads += data["features"]
+    return roads
+
+
+def classify_access(roads: list[dict], rings: list, point=None) -> dict:
+    """Road access from road features. `point` is set when `rings` is only a box
+    drawn around the parcel's center, not its real outline."""
+    def nearest(classes, lines) -> float:
+        return min((_line_gap_m(path, line)
+                    for f in roads if _attr(f.get("attributes") or {}, "MTFCC") in classes
+                    for path in (f.get("geometry") or {}).get("paths") or [] if path
+                    for line in lines), default=math.inf)
+
+    edge = nearest(ACCESS_ROADS, rings)
+    near = nearest(ACCESS_ROADS, [[list(point)]]) if point else edge
+    metres = round(near) if math.isfinite(near) else None
+    if near <= (NEAR_POINT_M if point else NEAR_M):
+        return {"status": "frontage", "nearest_road_m": metres}
+    if edge < FAR_M:
+        return {"status": "verify", "nearest_road_m": metres}
+    if nearest(PRIVATE_ROADS, rings) <= NEAR_M:
+        return {"status": "verify", "nearest_road_m": metres, "private_road": True}
+    return {"status": "landlocked", "nearest_road_m": metres}
+
+
+def check_access(rings: list, session, point=None) -> dict:
+    """Nearest mapped road to the parcel, from the US Census Bureau."""
+    roads = _roads_near(rings, session)
+    return {"status": "unknown"} if roads is None else classify_access(roads, rings, point)
 
 
 # ---------------------------------------------------------------- verdict -----
@@ -275,12 +315,14 @@ def derive(wet: dict, flood: dict, access: dict) -> dict:
     m = access.get("nearest_road_m")
     if a_s == "landlocked":
         avoid = True
-        access_line = "Access: no public road on the parcel" + (f" — nearest ~{m} m away" if m else "") + " — likely landlocked"
+        access_line = "Access: no road mapped on the parcel" + (f" — nearest ~{m} m away" if m else "") + " — likely landlocked"
     elif a_s == "verify":
         review = True
-        access_line = f"Access: nearest public road ~{m} m away — confirm legal access"
+        access_line = ("Access: only a private road is mapped next to the parcel — confirm you'd have the right to use it"
+                       if access.get("private_road") else
+                       f"Access: nearest road ~{m} m away — confirm legal access")
     elif a_s == "frontage":
-        access_line = f"Access: a public road runs along the parcel (~{m} m)"
+        access_line = f"Access: a mapped road runs along the parcel (~{m} m)"
     else:
         access_line = "Access: couldn't read the road map — check it yourself"
 
@@ -296,15 +338,17 @@ def assess(geometry_wkt: str | None, lat=None, lng=None, session=None) -> dict:
     sess = session or requests.Session()
     sess.headers.setdefault("User-Agent", UA)
     rings = _rings_from_wkt(geometry_wkt or "")
+    point = None
     if not rings and lat is not None and lng is not None:
-        rings = [_envelope_ring(float(lng), float(lat))]
+        point = (float(lng), float(lat))
+        rings = [_envelope_ring(*point)]
     if not rings:
         return {"verdict": "unknown", "reasons": ["No parcel boundary or coordinates to check"],
                 "wetland": {"status": "unknown"}, "flood": {"status": "unknown"},
                 "access": {"status": "unknown"}}
     wet = check_wetlands(rings, sess)
     flood = check_flood(rings, sess)
-    access = check_access(rings, sess)
+    access = check_access(rings, sess, point)
     out = derive(wet, flood, access)
     out.update({"wetland": wet, "flood": flood, "access": access,
                 "from": "boundary" if _rings_from_wkt(geometry_wkt or "") else "centroid"})

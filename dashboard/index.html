@@ -2650,7 +2650,7 @@ function wktToLatLngs(wkt) {
 // ---------- on-demand land check (free public GIS, runs in the browser) ----------
 // The "dirt" research MADD asked for, run only when someone clicks: is the
 // parcel wet (USFWS National Wetlands Inventory), in a FEMA flood zone, or
-// landlocked (nearest OSM public road)? No key, no server, nothing pulled until
+// landlocked (nearest mapped road, US Census Bureau)? No key, no server, nothing pulled until
 // asked; the result is cached per parcel in this browser (and a feed-side bulk
 // pass can pre-fill it). Every call is guarded — a source that doesn't answer
 // is "unknown", never an error.
@@ -2661,8 +2661,11 @@ function landCheckCached(p) {
   return p.landCheck || null;
 }
 const LC_SFHA = new Set(["A", "AE", "AH", "AO", "AR", "A99", "V", "VE"]);
-const LC_ROADS = new Set(["motorway", "trunk", "primary", "secondary", "tertiary",
-                          "unclassified", "residential", "living_street", "service"]);
+// Census road classes (MTFCC) a lot can be reached from: state and county roads,
+// local streets, frontage roads, alleys. Interstates and ramps are left out on
+// purpose: touching one is not a way in. S1740 is a private ranch or service road.
+const LC_ROADS = new Set(["S1200", "S1400", "S1640", "S1730"]);
+const LC_PRIVATE_ROADS = new Set(["S1740"]);
 // Official public NWI REST host first, mirror second. (www.fws.gov/wetlands/...
 // is the website behind a WAF, not an API — it 403s — so it's not listed.)
 const NWI_Q = [
@@ -2670,40 +2673,69 @@ const NWI_Q = [
   "https://fwsprimary.wim.usgs.gov/server/rest/services/Wetlands/MapServer/0/query",
 ];
 const FEMA_Q = "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query";
-const OVERPASS_MIRRORS = ["https://overpass-api.de/api/interpreter",
-                          "https://overpass.kumi.systems/api/interpreter"];
-async function lcOverpass(q) {
-  for (const url of OVERPASS_MIRRORS) {
-    try { const r = await fetch(url + "?data=" + encodeURIComponent(q)); if (r.ok) return await r.json(); } catch (e) {}
-  }
-  throw new Error("overpass unreachable");
-}
+// US Census Bureau road centerlines: a US government work, so free for a paid app.
+// Layer 1 is secondary roads, layer 2 local roads (and their private/trail classes).
+const ROADS_Q = [1, 2].map((n) => `https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation_LargeScale/MapServer/${n}/query`);
 function lcAttr(a, name) {   // read a field by bare name, tolerating a layer-qualified key (Wetlands.WETLAND_TYPE)
   if (a[name] != null) return a[name];
   for (const k in a) if (k.split(".").pop() === name) return a[k];
   return null;
 }
-function lcHaversine(a, b) {   // a,b = [lng,lat]
-  const R = 6371000, r = Math.PI / 180;
-  const dLat = (b[1] - a[1]) * r, dLng = (b[0] - a[0]) * r;
-  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.sin(dLng / 2) ** 2;
-  return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
+// Shortest distance in metres between two lines, each a list of [lng,lat]. Works
+// on whole segments, not just corner points: a straight country road can run
+// half a mile between two points.
+function lcLineGap(a, b) {
+  const lat0 = a[0][1] * Math.PI / 180, kx = 111320 * Math.cos(lat0), ky = 110940;
+  const xy = (q) => [(q[0] - a[0][0]) * kx, (q[1] - a[0][1]) * ky];
+  const A = a.map(xy), B = b.map(xy);
+  const toSeg = (p, u, v) => {
+    const dx = v[0] - u[0], dy = v[1] - u[1], len = dx * dx + dy * dy;
+    const t = len ? Math.max(0, Math.min(1, ((p[0] - u[0]) * dx + (p[1] - u[1]) * dy) / len)) : 0;
+    return Math.hypot(p[0] - u[0] - t * dx, p[1] - u[1] - t * dy);
+  };
+  const side = (u, v, p) => Math.sign((v[0] - u[0]) * (p[1] - u[1]) - (v[1] - u[1]) * (p[0] - u[0]));
+  let best = Infinity;
+  for (let i = 0; i < Math.max(1, A.length - 1); i++) for (let j = 0; j < Math.max(1, B.length - 1); j++) {
+    const p = A[i], q = A[i + 1] || p, u = B[j], v = B[j + 1] || u;
+    if (side(p, q, u) * side(p, q, v) < 0 && side(u, v, p) * side(u, v, q) < 0) return 0;
+    best = Math.min(best, toSeg(p, u, v), toSeg(q, u, v), toSeg(u, p, q), toSeg(v, p, q));
+  }
+  return best;
+}
+// roads: ArcGIS features ({attributes, geometry:{paths}}); g: what lcGeom returned.
+function lcAccess(roads, g) {
+  const nearest = (classes, rings) => {
+    let d = Infinity;
+    for (const f of roads) if (classes.has(lcAttr(f.attributes || {}, "MTFCC")))
+      for (const path of (f.geometry && f.geometry.paths) || []) if (path.length)
+        for (const ring of rings) d = Math.min(d, lcLineGap(path, ring));
+    return d;
+  };
+  const m = (d) => Number.isFinite(d) ? Math.round(d) : null;
+  const edge = nearest(LC_ROADS, g.rings);
+  // With only a point there is no lot line to measure from, so "a road runs along
+  // it" needs the road close to the point itself, not to the box drawn around it.
+  const near = g.from === "centroid" ? nearest(LC_ROADS, [[g.cen]]) : edge;
+  if (near <= (g.from === "centroid" ? 50 : 35)) return { status: "frontage", nearest_road_m: m(near) };
+  if (edge < 150) return { status: "verify", nearest_road_m: m(near) };
+  if (nearest(LC_PRIVATE_ROADS, g.rings) <= 35) return { status: "verify", nearest_road_m: m(near), private_road: true };
+  return { status: "landlocked", nearest_road_m: m(near) };
 }
 function lcGeom(p) {
-  const pts = [];   // [lng,lat]
-  const rings = p.geometry ? wktToLatLngs(p.geometry) : [];
-  for (const ring of rings) for (const [lat, lng] of ring) pts.push([lng, lat]);
-  const fromBoundary = pts.length > 0;
-  if (!pts.length && p.lat != null && p.lng != null) {
+  let rings = (p.geometry ? wktToLatLngs(p.geometry) : []).map((ring) => ring.map(([lat, lng]) => [lng, lat]));
+  const fromBoundary = rings.length > 0;
+  if (!fromBoundary && p.lat != null && p.lng != null) {
     const d = 0.0009;
-    pts.push([p.lng - d, p.lat - d], [p.lng + d, p.lat - d], [p.lng + d, p.lat + d], [p.lng - d, p.lat + d]);
+    rings = [[[p.lng - d, p.lat - d], [p.lng + d, p.lat - d], [p.lng + d, p.lat + d], [p.lng - d, p.lat + d]]];
   }
+  const pts = rings.flat();   // [lng,lat]
   if (!pts.length) return null;
+  for (const ring of rings) ring.push(ring[0]);   // close the outline so its last side counts
   const xs = pts.map((q) => q[0]), ys = pts.map((q) => q[1]);
   return {
     bbox: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)],
     cen: [xs.reduce((a, b) => a + b, 0) / xs.length, ys.reduce((a, b) => a + b, 0) / ys.length],
-    boundary: pts, from: fromBoundary ? "boundary" : "centroid",
+    rings, from: fromBoundary ? "boundary" : "centroid",
   };
 }
 async function lcArcgis(url, bbox, outFields) {
@@ -2714,6 +2746,21 @@ async function lcArcgis(url, bbox, outFields) {
   const j = await r.json();
   if (j.error) throw new Error("gis error");
   return (j.features || []).map((f) => f.attributes || {});
+}
+// Every mapped road within reach of the parcel. Throws unless all layers answer:
+// half a road map would call a lot landlocked when it isn't.
+async function lcRoadsNear(g) {
+  const pad = 400, dy = pad / 110940, dx = pad / (111320 * Math.cos(g.cen[1] * Math.PI / 180));
+  const box = [g.bbox[0] - dx, g.bbox[1] - dy, g.bbox[2] + dx, g.bbox[3] + dy].join(",");
+  const layers = await Promise.all(ROADS_Q.map(async (url) => {
+    const r = await fetch(`${url}?f=json&geometry=${box}&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326`
+      + "&spatialRel=esriSpatialRelIntersects&outFields=MTFCC&returnGeometry=true");
+    if (!r.ok) throw new Error("roads " + r.status);
+    const j = await r.json();
+    if (j.error || !Array.isArray(j.features) || j.exceededTransferLimit) throw new Error("roads error");
+    return j.features;
+  }));
+  return layers.flat();
 }
 async function lcArcgisPoint(url, cen, outFields) {   // cen = [lng,lat]
   const geom = encodeURIComponent(JSON.stringify({ x: cen[0], y: cen[1], spatialReference: { wkid: 4326 } }));
@@ -2749,23 +2796,7 @@ async function lcRun(p) {
     const sfha = zones.filter((z) => LC_SFHA.has(z));
     flood = !zones.length ? { status: "none" } : { status: sfha.length ? "sfha" : "mapped", zones, sfha_zones: sfha };
   } catch (e) {}
-  try {
-    const [lng, lat] = g.cen;
-    const oq = `[out:json][timeout:20];way(around:350,${lat},${lng})[highway];out geom;`;
-    const els = (await lcOverpass(oq)).elements || [];
-    let nearest = null;
-    for (const el of els) {
-      if (!LC_ROADS.has((el.tags || {}).highway)) continue;
-      for (const nd of el.geometry || []) for (const bp of g.boundary) {
-        const d = lcHaversine([nd.lon, nd.lat], bp);
-        if (nearest == null || d < nearest) nearest = d;
-      }
-    }
-    access = nearest == null ? { status: "landlocked", nearest_road_m: null }
-      : nearest <= 35 ? { status: "frontage", nearest_road_m: Math.round(nearest) }
-      : nearest >= 150 ? { status: "landlocked", nearest_road_m: Math.round(nearest) }
-      : { status: "verify", nearest_road_m: Math.round(nearest) };
-  } catch (e) {}
+  try { access = lcAccess(await lcRoadsNear(g), g); } catch (e) {}
   // Always give a plain read of ALL THREE, whether they flag or not — so the
   // card says "no wetland here" out loud instead of going silent when a parcel
   // is clean. avoid/review only trip on real problems; the verdict is unchanged.
@@ -2780,9 +2811,11 @@ async function lcRun(p) {
   else if (flood.status === "none") floodLine = "Flood: not in a mapped FEMA flood zone";
   else floodLine = "Flood: couldn’t read the map — check it yourself";
   let accessLine;
-  if (access.status === "landlocked") { avoid = true; accessLine = "Access: no public road on the parcel" + (access.nearest_road_m ? ` — nearest ~${access.nearest_road_m} m away` : "") + " — likely landlocked"; }
-  else if (access.status === "verify") { review = true; accessLine = `Access: nearest public road ~${access.nearest_road_m} m away — confirm legal access`; }
-  else if (access.status === "frontage") accessLine = `Access: a public road runs along the parcel (~${access.nearest_road_m} m)`;
+  if (access.status === "landlocked") { avoid = true; accessLine = "Access: no road mapped on the parcel" + (access.nearest_road_m ? ` — nearest ~${access.nearest_road_m} m away` : "") + " — likely landlocked"; }
+  else if (access.status === "verify") { review = true; accessLine = access.private_road
+    ? "Access: only a private road is mapped next to the parcel — confirm you’d have the right to use it"
+    : `Access: nearest road ~${access.nearest_road_m} m away — confirm legal access`; }
+  else if (access.status === "frontage") accessLine = `Access: a mapped road runs along the parcel (~${access.nearest_road_m} m)`;
   else accessLine = "Access: couldn’t read the road map — check it yourself";
   const reasons = [wetLine, floodLine, accessLine];
   let verdict = avoid ? "avoid" : review ? "review" : "clear";

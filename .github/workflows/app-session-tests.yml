@@ -5,6 +5,7 @@ on:
     paths:
       - "dashboard/**"
       - "tests/**"
+      - "scraper/landcheck.py"
       - ".github/workflows/app-session-tests.yml"
   push:
     branches: ["chatgpt/app-fixes-*"]
@@ -33,6 +34,10 @@ jobs:
           node tests/app-regressions.cjs
           node tests/app-session-regressions.cjs
           node --test tests/state-sync.test.cjs
+      - name: Land check, road access (the app and the bulk job agree; no network)
+        run: |
+          python3 -m pip install -q -r requirements.txt
+          node --test tests/land-access.test.cjs
       - name: Install pinned browser test runner
         run: npm ci --prefix tests/browser
       - name: Install isolated Chromium

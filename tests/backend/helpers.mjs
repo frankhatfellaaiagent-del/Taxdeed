@@ -20,7 +20,7 @@ export const APP_PORT = 4173;
 export const APP = `http://127.0.0.1:${APP_PORT}/app/`;
 let n = 0;
 // Pictures for a person to look over; kept with the run.
-export const shot = async (target, name) => { const dir = path.join(root, "test-results"); fs.mkdirSync(dir, { recursive: true }); await target.screenshot({ path: path.join(dir, name + ".png") }); };
+export const shot = async (target, name) => { const dir = path.join(root, "test-results"); fs.mkdirSync(dir, { recursive: true }); await target.screenshot({ path: path.join(dir, name + ".jpg"), type: "jpeg", quality: 70 }); };
 export const newEmail = (who) => `qa-${who}-${Date.now().toString(36)}${n++}@example.test`;
 export const call = async (name, body, token, headers = {}) => {
   const res = await fetch(FN + name, { method: "POST", body: JSON.stringify(body),

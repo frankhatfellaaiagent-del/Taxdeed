@@ -446,7 +446,7 @@ def landcheck_records(records: list[dict], counties: list[str] | None = None,
         n_done += 1
         if res.get("verdict") in ("avoid", "review"):
             n_flag += 1
-        time.sleep(0.5)   # polite to the free GIS + Overpass
+        time.sleep(0.5)   # polite to the free GIS services
         if (i + 1) % 25 == 0:
             log.info("  %d/%d land-checked (%d flagged)", i + 1, len(targets), n_flag)
             out_p.parent.mkdir(parents=True, exist_ok=True)

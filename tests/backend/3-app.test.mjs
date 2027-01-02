@@ -20,6 +20,7 @@ test("subscribe, use it, cancel: all from the buttons", async () => {
   const page = await openApp(browser, { query: "?signup=1&plan=monthly" });
   await page.fill("#login-name", "QA Buyer"); await page.fill("#login-email", email); await page.fill("#login-pass", PASSWORD);
   await page.click("#login-submit");
+  await page.waitForSelector("#co-go"); await shot(page, "checkout-step");
   await page.click("#co-go");
   await page.waitForURL(/\/pay\//);
   assert.equal(await page.textContent("#amount"), "29700");
@@ -30,6 +31,7 @@ test("subscribe, use it, cancel: all from the buttons", async () => {
   await page.evaluate(() => go("settings"));
   await page.waitForFunction(() => /\$297\/mo, renews/.test(document.querySelector("#sub-detail")?.textContent || ""));
   await shot(page, "settings-subscribed");
+  await page.setViewportSize({ width: 390, height: 844 }); await page.locator("#sub-detail").scrollIntoViewIfNeeded(); await shot(page, "settings-subscribed-phone"); await page.setViewportSize({ width: 1280, height: 900 });
   await page.click("#sub-manage");
   await page.waitForURL(/\/portal\//);
   await page.click("#cancel");
@@ -41,6 +43,9 @@ test("subscribe, use it, cancel: all from the buttons", async () => {
   await page.reload(); await page.waitForFunction(() => typeof CLOUD !== "undefined" && CLOUD && CLOUD.user && DATA.length > 0);
   await synced(page);
   assert.equal(await page.evaluate(() => isPaid()), false);
+  await page.evaluate(() => go("settings")); await shot(page, "settings-after-it-ended");
+  await page.evaluate(() => openUpgrade()); await page.waitForTimeout(400); await shot(page, "upgrade-window");
+  await page.setViewportSize({ width: 390, height: 844 }); await shot(page, "upgrade-window-phone");
   clean(page);
 });
 
