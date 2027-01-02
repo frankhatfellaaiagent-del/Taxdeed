@@ -2404,8 +2404,19 @@ function wktToLatLngs(wkt) {
 const LC_MEM = {};
 function landCheckCached(p) {
   if (LC_MEM[p.id]) return LC_MEM[p.id];
-  try { const s = localStorage.getItem("tdd_lc_" + p.id); if (s) return (LC_MEM[p.id] = JSON.parse(s)); } catch (e) {}
-  return p.landCheck || null;
+  try { const s = localStorage.getItem("tdd_lc_" + p.id); if (s) return (LC_MEM[p.id] = lcNoRoadGuess(JSON.parse(s))); } catch (e) {}
+  return lcNoRoadGuess(p.landCheck) || null;
+}
+// A location looked up from a street address sits beside that street by
+// definition, so it can't show whether the lot has road access. Results saved
+// before this was understood are corrected when they are read back.
+const LC_ROAD_NOT_CHECKED = "Access: not checked. We only have a street address for this parcel, not its lot lines, so look at the satellite map";
+function lcNoRoadGuess(r) {
+  if (!r || r.from !== "centroid" || (r.access && r.access.by_address)) return r;
+  const flagged = (r.wetland || {}).status === "wetland" || (r.flood || {}).status === "sfha";
+  const read = [r.wetland, r.flood].some((d) => d && d.status !== "unknown");
+  return { ...r, access: { status: "unknown", by_address: true }, verdict: flagged ? "review" : read ? "clear" : "unknown",
+           reasons: [...(r.reasons || []).filter((x) => !/^Access:/.test(x)), LC_ROAD_NOT_CHECKED] };
 }
 const LC_SFHA = new Set(["A", "AE", "AH", "AO", "AR", "A99", "V", "VE"]);
 const LC_ROADS = new Set(["motorway", "trunk", "primary", "secondary", "tertiary",
@@ -2496,7 +2507,8 @@ async function lcRun(p) {
     const sfha = zones.filter((z) => LC_SFHA.has(z));
     flood = !zones.length ? { status: "none" } : { status: sfha.length ? "sfha" : "mapped", zones, sfha_zones: sfha };
   } catch (e) {}
-  try {
+  if (g.from === "centroid") access = { status: "unknown", by_address: true };
+  else try {
     const [lng, lat] = g.cen;
     const oq = `[out:json][timeout:20];way(around:350,${lat},${lng})[highway];out geom;`;
     const els = (await lcOverpass(oq)).elements || [];
@@ -2530,6 +2542,7 @@ async function lcRun(p) {
   if (access.status === "landlocked") { avoid = true; accessLine = "Access: no public road on the parcel" + (access.nearest_road_m ? ` — nearest ~${access.nearest_road_m} m away` : "") + " — likely landlocked"; }
   else if (access.status === "verify") { review = true; accessLine = `Access: nearest public road ~${access.nearest_road_m} m away — confirm legal access`; }
   else if (access.status === "frontage") accessLine = `Access: a public road runs along the parcel (~${access.nearest_road_m} m)`;
+  else if (access.by_address) accessLine = LC_ROAD_NOT_CHECKED;
   else accessLine = "Access: couldn’t read the road map — check it yourself";
   const reasons = [wetLine, floodLine, accessLine];
   let verdict = avoid ? "avoid" : review ? "review" : "clear";
@@ -2541,7 +2554,7 @@ function runLandCheck(p) {
   const btn = document.getElementById("run-landcheck");
   const msg = document.getElementById("lc-msg");
   if (btn) { btn.disabled = true; btn.textContent = "Checking…"; }
-  if (msg) msg.innerHTML = '<span class="ai-spin"></span> Checking wetlands, flood and road access…';
+  if (msg) msg.innerHTML = '<span class="ai-spin"></span> Checking wetlands and flood…';
   lcRun(p).then((res) => {
     LC_MEM[p.id] = res;
     try { localStorage.setItem("tdd_lc_" + p.id, JSON.stringify(res)); } catch (e) {}
@@ -2630,14 +2643,14 @@ function renderDetail() {
   // query — an address alone can't be checked, so we say so instead of offering
   // a check that can only fail.
   const lc = landCheckCached(p);
-  const LC_LABEL = { avoid: "Likely a pass", review: "Worth a closer look", clear: "No land red flags found" };
+  const LC_LABEL = { avoid: "Likely a pass", review: "Worth a closer look", clear: lc && lc.from === "centroid" ? "No wetland or flood flags found" : "No land red flags found" };
   const canRunLc = ll || !!p.geometry;
   const landText = !isPaid()
-    ? `<span style="display:block;margin-bottom:10px">The land check &mdash; is it wet, in a FEMA flood zone, or landlocked, read live from the public maps &mdash; is a paid feature.</span>${upgradeChip("Unlock the land check")}`
+    ? `<span style="display:block;margin-bottom:10px">The land check &mdash; is it wet or in a FEMA flood zone, read live from the public maps &mdash; is a paid feature.</span>${upgradeChip("Unlock the land check")}`
     : (lc && lc.verdict && lc.verdict !== "unknown")
-    ? `<b>${LC_LABEL[lc.verdict] || "Checked"}.</b> ${esc((lc.reasons || []).join(" · "))} &mdash; read live from the National Wetlands, FEMA flood and road maps${lc.from === "centroid" ? " (from the parcel's point, not its full boundary — confirm)" : ""}. Confirm it yourself on the maps linked above.`
+    ? `<b>${LC_LABEL[lc.verdict] || "Checked"}.</b> ${esc((lc.reasons || []).join(" · "))} &mdash; read live from the National Wetlands and FEMA flood maps${lc.from === "centroid" ? " (from the parcel's point, not its full boundary — confirm)" : ""}. Confirm it yourself on the maps linked above.`
     : canRunLc
-      ? `<span id="lc-msg" style="display:block;margin-bottom:10px">Check the dirt &mdash; is it wet, in a flood zone, or landlocked? Runs live on the public wetlands, flood and road maps.</span>
+      ? `<span id="lc-msg" style="display:block;margin-bottom:10px">Check the dirt &mdash; is it wet or in a flood zone? Runs live on the public wetlands and flood maps.</span>
          <button id="run-landcheck" class="btn btn-secondary" style="font-size:15px;padding:11px 24px">Run land check</button>`
       : `The county didn&rsquo;t publish coordinates for this parcel, so it can&rsquo;t be auto-checked. Use the wetlands, flood and satellite map links above to eyeball it.`;
   const findings = [
