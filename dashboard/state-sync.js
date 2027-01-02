@@ -6,14 +6,7 @@
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   "use strict";
   const clone = (v) => v === undefined ? undefined : JSON.parse(JSON.stringify(v));
-  // Compares values, not text: the database returns object keys in its own order.
-  function equal(a, b) {
-    if (a === b) return true;
-    if (!a || !b || typeof a !== "object" || typeof b !== "object" || Array.isArray(a) !== Array.isArray(b)) return false;
-    if (Array.isArray(a)) return a.length === b.length && a.every((v, i) => equal(v, b[i]));
-    const ka = Object.keys(a).filter((k) => a[k] !== undefined), kb = Object.keys(b).filter((k) => b[k] !== undefined);
-    return ka.length === kb.length && ka.every((k) => Object.prototype.hasOwnProperty.call(b, k) && equal(a[k], b[k]));
-  }
+  const equal = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   const object = (v) => v && typeof v === "object" && !Array.isArray(v);
   const safe = (k) => !["__proto__", "prototype", "constructor"].includes(k);
 

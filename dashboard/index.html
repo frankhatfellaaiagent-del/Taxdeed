@@ -344,50 +344,47 @@ const TYPES = ["Single family", "Vacant land", "Multi-family", "Commercial", "Co
 const BRAND = "Tax Deed Radar";
 const SUPPORT_EMAIL = "frankhatfellaaiagent@gmail.com";
 // ---------- pricing / access tier ----------
-// One product, sold monthly or yearly. The `billing` edge function opens Stripe
-// Checkout and Stripe's own manage/cancel page for the signed-in account; no
-// Stripe key or card detail ever touches this app. The amounts below are what we
-// advertise, and checkout refuses to open if Stripe's price differs from them.
-const BILLING_FN_URL = `${SUPABASE_URL}/functions/v1/billing`;
+// One product, sold monthly or yearly through Stripe payment links (public
+// hosted URLs — no API key lives in the app). Fill these in with the real
+// Stripe links; while blank, the Subscribe/Upgrade buttons fall back to the
+// landing page's pricing section. The 30-day money-back guarantee on the annual
+// plan is a Stripe refund + copy, not code.
+const STRIPE_MONTHLY_URL = "https://buy.stripe.com/cNi28qgVzbirfKVdmIbV600";  // $297/month
+const STRIPE_YEARLY_URL  = "https://buy.stripe.com/fZu00ifRv9aj0Q1dmIbV601";  // $997/year (30-day guarantee)
+const STRIPE_PORTAL_URL  = "";                 // customer portal (manage / cancel) — set up later
+// Stripe can't take live payments until the business verification is finished.
 // While false, every Upgrade button offers "email us to upgrade" (a personal
-// hand-off) instead of checkout. Flip to true at go-live (docs/GO_LIVE.md).
+// hand-off) instead of a Stripe checkout that would fail. Flip to true once
+// Stripe is verified — nothing else needs to change.
 const PAYMENTS_LIVE = false;
 const PRICE_MONTHLY = "$297";
 const PRICE_YEARLY  = "$997";
 const FREE_DAYS = 5;                            // Free tier: auctions within this many days
+const UPGRADE_FALLBACK = "../#pricing";         // landing page pricing anchor (app is at /app/)
 // Self-serve account creation (supabase/functions/signup): the account is
 // created confirmed server-side, so no confirmation email is needed to get in.
 const SIGNUP_FN_URL = `${SUPABASE_URL}/functions/v1/signup`;
-// Ask the billing function for a Stripe page and go there. Same tab on purpose:
-// phones block pop-ups opened after a network call, and Stripe sends people back.
-// Unsaved work is journaled per account, so leaving the page can't lose it.
-let _billingBusy = false;
-async function openBilling(body) {
-  if (_billingBusy || !(CLOUD && CLOUD.user)) return;
-  const epoch = AUTH_EPOCH, userId = CLOUD.user.id, sb = CLOUD.sb;
-  _billingBusy = true;
-  showNotice("Opening secure billing\u2026", 15000);
-  try {
-    const { data } = await sb.auth.getSession();
-    const token = data && data.session && data.session.access_token;
-    const res = await fetch(BILLING_FN_URL, { method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Bearer ${token || ""}` }, body: JSON.stringify(body) });
-    const out = await res.json().catch(() => ({}));
-    if (!isCurrentSession(epoch, userId, sb)) return;
-    if (res.ok && /^(https:|http:\/\/127\.0\.0\.1:)\/?\/?/.test(out.url || "")) { location.assign(out.url); return; }
-    if (out.error === "already_active") { await refreshPlan(); go("settings"); }
-    showNotice(out.message || "Billing isn't responding right now. Nothing was charged. Please try again in a minute.", 9000);
-  } catch (e) {
-    if (isCurrentSession(epoch, userId, sb)) showNotice("Couldn't reach billing. Nothing was charged. Check your connection and try again.", 9000);
-  } finally { _billingBusy = false; }
+// A Stripe checkout for the signed-in account. client_reference_id ties the
+// payment to this exact account (the webhook upgrades it) and prefilled_email
+// saves retyping. Promo codes (e.g. a first month free) are entered at checkout.
+function checkoutUrl(plan) {
+  const base = plan === "yearly" ? STRIPE_YEARLY_URL : STRIPE_MONTHLY_URL;
+  if (!base) return UPGRADE_FALLBACK;
+  const u = CLOUD && CLOUD.user;
+  if (!u) return base;
+  const q = new URLSearchParams();
+  if (u.email) q.set("prefilled_email", u.email);
+  q.set("client_reference_id", u.id);
+  return base + (base.includes("?") ? "&" : "?") + q.toString();
 }
 // Every upgrade entry point lands here: signed out -> create an account first
-// (the plan is remembered); signed in -> open checkout.
+// (the plan is remembered); signed in -> open checkout and watch for the upgrade.
 function startCheckout(plan) {
   plan = plan === "yearly" ? "yearly" : "monthly";
   if (!(CLOUD && CLOUD.user)) { PENDING_PLAN = plan; openAuth("signup"); return; }
   if (!PAYMENTS_LIVE) { showCheckoutStep(plan); return; }   // "email us to upgrade"
-  return openBilling({ action: "checkout", plan });
+  window.open(checkoutUrl(plan), "_blank", "noopener");
+  watchForUpgrade(false);
 }
 const openUpgrade = () => startCheckout("monthly");
 // A small "Upgrade to unlock" link used in place of a gated control; clicks go
@@ -401,7 +398,6 @@ let PLAN_TIER = "free";
 // drops an expired trial to Free on the next load; isPaid() also stops the
 // moment it passes, so a tab left open can't outlive the month.
 let PLAN_EXPIRES = null;
-let BILLING = null;     // the Stripe subscription behind the plan (see refreshPlan)
 const trialEnded = () => !!PLAN_EXPIRES && Date.parse(PLAN_EXPIRES) <= Date.now();
 const isPaid = () => PLAN_TIER === "pro" && !trialEnded();
 const onTrial = () => isPaid() && !!PLAN_EXPIRES;
@@ -946,6 +942,7 @@ function scopedRequest(query) {
 }
 function makeSyncQueue(epoch, userId, teamId, sb, journalKey, userJournalKey, retained = {}) {
   const current = () => isCurrentSession(epoch, userId, sb) && TEAM_ID === teamId;
+  let lastStamp = 0;
   return TaxDeedState.createQueue({
     current,
     initial: retained,
@@ -965,50 +962,39 @@ function makeSyncQueue(epoch, userId, teamId, sb, journalKey, userJournalKey, re
     write: async (name, payload, entry) => {
       if (!current()) return { error: new Error("Session changed") };
       const m = SYNC_MAP[name];
-      const table = m.scope === "team" ? "team_state" : "user_state";
-      const ownerColumn = m.scope === "team" ? "team_id" : "user_id", ownerId = m.scope === "team" ? teamId : userId;
-      const fields = "data, rev, updated_at";
-      // Compare-and-swap: read the row, apply only this edit's changes to it, and
-      // write back only if nobody saved in between (the row's `rev` still matches;
-      // the server advances it on every write). If someone did, read again and
-      // re-apply, so two people saving at once both keep their work. Where both
-      // changed the very same field, the later save wins.
-      for (let attempt = 0; attempt < 8; attempt++) {
-        if (attempt) await new Promise((done) => setTimeout(done, 40 * attempt + Math.random() * 120));
+      let data = payload;
+      if (m.scope === "team" && !entry.seed) {
+        // Read immediately before an explicit shared edit and apply its delta.
+        // This is not a replacement write of an unread/stale team cache.
+        const remote = await scopedRequest(sb.from("team_state").select("data, updated_at").eq("team_id", teamId).eq("key", m.key).maybeSingle());
         if (!current()) return { error: new Error("Session changed") };
-        const read = await scopedRequest(sb.from(table).select(fields).eq(ownerColumn, ownerId).eq("key", m.key).maybeSingle());
-        if (!current()) return { error: new Error("Session changed") };
-        if (read.error) return read;
-        let saved = read.data, result = null;
-        if (!read.data) {
-          const empty = name === "team" ? { lists: [], membership: {} } : name === "lists" ? [] : {};
-          const data = entry.seed || m.scope === "user" ? payload : TaxDeedState.rebase(entry.base, payload, empty);
-          result = await scopedRequest(sb.from(table).upsert({ [ownerColumn]: ownerId, key: m.key, data: cloneCacheValue(data) },
-            { onConflict: ownerColumn + ",key", ignoreDuplicates: true }).select(fields));
-        } else if (!entry.seed) {   // a seed never replaces a row that exists
-          const data = TaxDeedState.rebase(entry.base, payload, read.data.data);
-          if (!TaxDeedState.equal(data, read.data.data))
-            result = await scopedRequest(sb.from(table).update({ data: cloneCacheValue(data) })
-              .eq(ownerColumn, ownerId).eq("key", m.key).eq("rev", read.data.rev).select(fields));
-        }
-        if (!current()) return { error: new Error("Session changed") };
-        if (result) {
-          if (result.error) return result;
-          saved = result.data && result.data[0];
-          if (!saved) continue;   // someone else saved first
-        }
-        SYNC_BASES[name] = cloneCacheValue(saved.data);
-        if (saved.updated_at && (!SYNC_ACK_TIMES[name] || Date.parse(saved.updated_at) > Date.parse(SYNC_ACK_TIMES[name]))) SYNC_ACK_TIMES[name] = saved.updated_at;
-        // Keep an edit made while the request was in flight, and pick up what
-        // others changed; redraw only if that differs from what is on screen.
-        const shown = syncValue(name), merged = TaxDeedState.rebase(payload, shown, saved.data);
-        if (!TaxDeedState.equal(shown, merged)) {
-          setSyncValue(name, merged);
-          if (SYNC_READY && DATA.length) { if (name === "teambuybox") recomputeBuybox(); rerender(); }
-        }
-        return { error: null };
+        if (remote.error) return remote;
+        data = TaxDeedState.rebase(entry.base, payload, remote.data ? remote.data.data : (name === "team" ? {lists:[],membership:{}} : {}));
       }
-      return { error: new Error("This is being edited in several places at once") };
+      lastStamp = Math.max(Date.now(), lastStamp + 1);
+      const stamp = new Date(lastStamp).toISOString();
+      const row = { [m.scope === "team" ? "team_id" : "user_id"]: m.scope === "team" ? teamId : userId,
+        key: m.key, data: cloneCacheValue(data), updated_at: stamp };
+      const result = await scopedRequest(sb.from(m.scope === "team" ? "team_state" : "user_state")
+        .upsert(row, { onConflict: m.scope === "team" ? "team_id,key" : "user_id,key", ...(entry.seed ? {ignoreDuplicates:true} : {}) }));
+      if (!current()) return { error: new Error("Session changed") };
+      if (!result.error) {
+        let acknowledgedStamp = stamp;
+        if (entry.seed) {
+          const stored = await scopedRequest(sb.from("team_state").select("data, updated_at").eq("team_id",teamId).eq("key",m.key).maybeSingle());
+          if (!current()) return {error:new Error("Session changed")};
+          if (stored.error || !stored.data) return {error:stored.error || new Error("Seed could not be read back")};
+          data = stored.data.data;
+          acknowledgedStamp = stored.data.updated_at || null;
+          setSyncValue(name,TaxDeedState.rebase(payload,syncValue(name),data));
+        }
+        SYNC_BASES[name] = cloneCacheValue(data);
+        if (acknowledgedStamp && (!SYNC_ACK_TIMES[name] || Date.parse(acknowledgedStamp) > Date.parse(SYNC_ACK_TIMES[name]))) SYNC_ACK_TIMES[name] = acknowledgedStamp;
+        // Preserve an edit made while the request was in flight, while keeping
+        // unrelated fields found by the fresh shared-state read.
+        if (m.scope === "team" && !entry.seed) setSyncValue(name, TaxDeedState.rebase(payload, syncValue(name), data));
+      }
+      return result;
     },
   });
 }
@@ -1033,7 +1019,7 @@ function cloudPush(name, payload) {
 // Apply an incoming change only when it truly differs — this swallows the echo
 // of our own writes, so typing in a notes box never loses the caret.
 function applySnap(current, next) {
-  return TaxDeedState.equal(current, next) ? null : next;
+  return JSON.stringify(current) === JSON.stringify(next) ? null : next;
 }
 
 // Union two devices' personal lists by name for the first-contact merge. A
@@ -1066,7 +1052,7 @@ function applyUserRow(key, data) {
     // field this device just edited; only rerender on a real change, which keeps
     // the echo of our own write from disturbing the notes caret.
     const merged = mergeInterest(interest, remapIdKeys(data || {}).out);
-    if (!TaxDeedState.equal(merged, interest)) { interest = merged; store.set("tdd_interest", interest); rerender(); }
+    if (JSON.stringify(merged) !== JSON.stringify(interest)) { interest = merged; store.set("tdd_interest", interest); rerender(); }
   }
   else if (key === "prefs") { const n = applySnap(prefs, { ...cloneCacheValue(DEFAULT_PREFS), ...(data || {}) }); if (n) { prefs = n; store.set("tdd_prefs", prefs); rerender(); } }
   else if (key === "lists") { const n = applySnap(lists, data || []); if (n) { lists = n; store.set("tdd_lists", lists); rerender(); } }
@@ -1082,7 +1068,7 @@ async function onSignedIn(user) {
   cancelCloudTimers(); clearSessionUi();
   (CLOUD.channels || []).forEach((c) => { try { CLOUD.sb.removeChannel(c); } catch {} });
   CLOUD.channels = []; CLOUD.user = user;
-  TEAM_ID = null; TEAM_NAME = ""; IS_ADMIN = false; PLAN_TIER = "free"; PLAN_EXPIRES = null; BILLING = null;
+  TEAM_ID = null; TEAM_NAME = ""; IS_ADMIN = false; PLAN_TIER = "free"; PLAN_EXPIRES = null;
   WORKSPACE_ERROR = false; SYNC_ERROR = false; SYNC_ACK_TIMES = {};
   switchCacheOwner(user.id);
   SYNC_BASES = Object.fromEntries(Object.keys(SYNC_MAP).map((key) => [key,cloneCacheValue(syncValue(key))]));
@@ -1149,10 +1135,7 @@ async function onSignedIn(user) {
       SYNC_BASES[key] = base;
       // Personal merges are owner-scoped. Shared rows are written only for an
       // actual retained/new edit, or an insert-only missing buy-box seed.
-      // For personal rows the baseline is what the server really holds, so work
-      // that exists only in this browser counts as a change and gets saved.
-      const stored = SYNC_MAP[key].scope === "user" ? cloneCacheValue(U[SYNC_MAP[key].key] || (key === "lists" ? [] : {})) : base;
-      if (SYNC_MAP[key].scope === "user" || edit) queue.enqueue(key, value, {base:stored,seed:!!(edit && edit.seed),replaceBase:true});
+      if (SYNC_MAP[key].scope === "user" || edit) queue.enqueue(key, value, {base,seed:!!(edit && edit.seed),replaceBase:true});
       else if (key === "teambuybox" && !T.buybox) queue.enqueue(key, value, {base,seed:true,replaceBase:true});
     }
     if (!(await queue.start())) throw new Error("Could not save pending account changes");
@@ -1201,7 +1184,6 @@ function onSignedOut() {
   IS_ADMIN = false;
   PLAN_TIER = "free";
   PLAN_EXPIRES = null;
-  BILLING = null;
   WORKSPACE_ERROR = false;
   SYNC_ERROR = false;
   team = { lists: [], membership: {} };
@@ -1291,7 +1273,6 @@ let PENDING_NAME = null;   // name typed at signup — labels the new workspace
 let PENDING_CODE = null;   // promo code from a shared link (?code=FEEDBACK)
 let JUST_STARTED_TRIAL = false;
 let RETURNED_FROM_CHECKOUT = false;
-let RETURNED_FROM_PORTAL = false;
 const planLabel = (plan) => plan === "yearly" ? `${PRICE_YEARLY}/yr` : `${PRICE_MONTHLY}/mo`;
 
 // The form's subtitle: what happens when they press the button.
@@ -1350,7 +1331,7 @@ function showCheckoutStep(plan) {
       + `&body=${encodeURIComponent(`Account: ${who}\nPlan: ${yearly ? "Yearly" : "Monthly"} (${planLabel(plan)})\n\n`)}`;
     $("checkout-step").innerHTML = `${CORNERS}
       <div style="font-family:var(--font-heading);font-weight:600;font-size:22px;margin-bottom:4px">Let&rsquo;s get you set up.</div>
-      <div class="text-muted" style="font-size:13px;margin-bottom:16px">Online checkout is coming soon. Email us and we&rsquo;ll set your account up on <b>${planLabel(plan)}</b> personally.</div>
+      <div class="text-muted" style="font-size:13px;margin-bottom:16px">Email us to confirm access and billing terms for <b>${planLabel(plan)}</b>. Paid access is currently arranged by email.</div>
       <a class="btn btn-primary" id="co-mail" href="${esc(href)}" style="width:100%;display:flex;justify-content:center">Email us to upgrade &middot; ${planLabel(plan)}</a>
       <div style="display:flex;justify-content:space-between;gap:8px;margin-top:10px;font-size:12.5px">
         <button class="btn btn-ghost" type="button" id="co-switch" style="font-size:12.5px;padding:2px 4px">Switch to ${other} &middot; ${planLabel(other)}</button>
@@ -1366,13 +1347,13 @@ function showCheckoutStep(plan) {
   }
   $("checkout-step").innerHTML = `${CORNERS}
     <div style="font-family:var(--font-heading);font-weight:600;font-size:22px;margin-bottom:4px">You&rsquo;re in. One more step.</div>
-    <div class="text-muted" style="font-size:13px;margin-bottom:16px">Finish at Stripe&rsquo;s secure checkout. It renews at <b>${planLabel(plan)}</b> until you cancel, which you can do any time in Settings.</div>
+    <div class="text-muted" style="font-size:13px;margin-bottom:16px">Finish at Stripe&rsquo;s secure checkout. <b>Have a promo code?</b> Enter it there.</div>
     <button class="btn btn-primary" type="button" id="co-go" style="width:100%">Continue to checkout &middot; ${planLabel(plan)}</button>
     <div style="display:flex;justify-content:space-between;gap:8px;margin-top:10px;font-size:12.5px">
       <button class="btn btn-ghost" type="button" id="co-switch" style="font-size:12.5px;padding:2px 4px">Switch to ${other} &middot; ${planLabel(other)}</button>
       <button class="btn btn-ghost" type="button" id="co-later" style="font-size:12.5px;padding:2px 4px">Not now</button>
     </div>
-    <div class="text-muted" style="font-size:11.5px;margin-top:12px"><b>Have a promo code?</b> Enter it at checkout. You&rsquo;ll come straight back here with your account unlocked.</div>`;
+    <div class="text-muted" style="font-size:11.5px;margin-top:12px">Checkout opens in a new tab. Come back here when you&rsquo;re done &mdash; your account unlocks automatically.</div>`;
   $("login-form").hidden = true; $("checkout-step").hidden = false;
   $("login-overlay").hidden = false;
   $("co-go").onclick = () => { $("login-overlay").hidden = true; startCheckout(plan); };
@@ -1399,7 +1380,6 @@ function watchForUpgrade(now) {
     if (!isCurrentSession(epoch, userId, sb) || (isPaid() && !PLAN_EXPIRES)) { stop(); return; }
     const { data } = await sb.from("profiles").select("plan, plan_expires_at").eq("id", userId).maybeSingle();
     if (!isCurrentSession(epoch, userId, sb)) { stop(); return; }
-    BILLING = null;
     if (data && data.plan === "pro" && !data.plan_expires_at) {
       PLAN_TIER = "pro"; PLAN_EXPIRES = null; stop(); renderAccount(); rerender();
       showNotice("You're on Full access — every date, the land check, downloads and lists are unlocked.", 9000);
@@ -1407,12 +1387,7 @@ function watchForUpgrade(now) {
   };
   const burst = () => {
     clearInterval(timer); tries = 0; check();
-    timer = setInterval(() => {
-      if (++tries <= 20) { check(); return; }
-      clearInterval(timer);
-      if (now && isCurrentSession(epoch, userId, sb) && !isPaid())
-        showNotice(`Stripe hasn't confirmed a payment yet. If you finished checkout, reload in a few minutes, or write to ${SUPPORT_EMAIL}.`, 15000);
-    }, 3000);
+    timer = setInterval(() => { if (++tries > 20) clearInterval(timer); else check(); }, 3000);
   };
   const onBack = () => { if (document.visibilityState === "visible") burst(); };
   document.addEventListener("visibilitychange", onBack);
@@ -1422,43 +1397,15 @@ function watchForUpgrade(now) {
   if (now) burst();
 }
 
-// The subscription behind this account, for Settings: when it renews or ends, and
-// whether a payment failed. BILLING: null = not read yet; {} = nothing from Stripe.
-async function refreshPlan() {
-  if (!(CLOUD && CLOUD.user)) return;
-  const epoch = AUTH_EPOCH, userId = CLOUD.user.id, sb = CLOUD.sb;
-  const { data, error } = await sb.from("profiles")
-    .select("plan, plan_expires_at, stripe_customer, billing_status, billing_interval, billing_period_end, billing_cancel_at_end, billing_entitled")
-    .eq("id", userId).maybeSingle();
-  if (!isCurrentSession(epoch, userId, sb)) return;
-  if (error || !data) { const el = $("sub-detail"); if (el) el.textContent = "Couldn't load your billing details just now."; return; }
-  BILLING = data.stripe_customer ? data : {};
-  const tier = data.plan === "pro" ? "pro" : "free";
-  if (tier !== PLAN_TIER || (data.plan_expires_at || null) !== PLAN_EXPIRES) {
-    PLAN_TIER = tier; PLAN_EXPIRES = data.plan_expires_at || null; renderAccount();
-  }
-  if (S.screen === "settings") renderSettings();
-}
-function billingLine() {
-  const b = BILLING || {};
-  if (!b.billing_entitled) return "Your access was set up by us and has no renewal.";
-  const price = b.billing_interval === "year" ? planLabel("yearly") : planLabel("monthly");
-  const on = b.billing_period_end ? fmtDay(b.billing_period_end) : null;
-  if (b.billing_status === "past_due") return `<b style="color:var(--color-danger)">Your last payment didn&rsquo;t go through.</b> Update your card under Manage billing to keep full access.`;
-  if (b.billing_cancel_at_end) return `Cancelled. You keep full access${on ? ` until <b>${esc(on)}</b>` : " until the end of the period you paid for"}, and you won&rsquo;t be charged again.`;
-  return `${price}${on ? `, renews <b>${esc(on)}</b>` : ""}. Cancel any time under Manage billing.`;
-}
-
 function clearAuthDeepLink() {
   const p = new URLSearchParams(location.search);
-  ["plan", "signup", "code", "upgraded", "billing"].forEach((k) => p.delete(k));
+  ["plan", "signup", "code", "upgraded"].forEach((k) => p.delete(k));
   const qs = p.toString();
   history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
 }
 
 function afterSignedIn() {
   clearAuthDeepLink();
-  if (RETURNED_FROM_PORTAL) { RETURNED_FROM_PORTAL = false; BILLING = null; go("settings"); }
   if (RETURNED_FROM_CHECKOUT) {
     RETURNED_FROM_CHECKOUT = false;
     if (isPaid()) showNotice("You're on Full access — welcome aboard.", 9000);
@@ -1490,11 +1437,10 @@ function readDeepLink() {
   const plan = p.get("plan");
   if (plan === "monthly" || plan === "yearly") PENDING_PLAN = plan;
   RETURNED_FROM_CHECKOUT = p.has("upgraded");
-  RETURNED_FROM_PORTAL = p.has("billing");
   const code = (p.get("code") || "").trim();
   if (code) PENDING_CODE = code.toUpperCase().slice(0, 40);
   const signup = p.has("signup");
-  return signup || PENDING_PLAN || PENDING_CODE ? "signup" : RETURNED_FROM_CHECKOUT || RETURNED_FROM_PORTAL ? "signin" : null;
+  return signup || PENDING_PLAN || PENDING_CODE ? "signup" : RETURNED_FROM_CHECKOUT ? "signin" : null;
 }
 
 function wireLogin() {
@@ -4172,8 +4118,7 @@ function renderSettings() {
               <div style="font-family:var(--font-heading);font-weight:600;font-size:20px">Full access</div>
               <span class="tag tag-accent">active</span>
             </div>
-            <div class="text-muted" style="font-size:12.5px;margin-bottom:14px">Every county, all dates, the land check, downloads and lists.</div>
-            <div id="sub-detail" style="font-size:13px;margin-bottom:14px">${BILLING ? billingLine() : "Checking your billing&hellip;"}</div>
+            <div class="text-muted" style="font-size:12.5px;margin-bottom:14px">Every county, all dates, the land check, downloads and lists. Billed ${PRICE_MONTHLY}/month or ${PRICE_YEARLY}/year.</div>
             <div style="display:flex;gap:8px;flex-wrap:wrap">
               <button class="btn btn-secondary" id="sub-manage" style="font-size:12.5px;padding:5px 11px">Manage billing</button>
             </div>`
@@ -4187,8 +4132,7 @@ function renderSettings() {
               <button class="btn btn-primary" id="sub-monthly" style="font-size:12.5px;padding:6px 13px">Go monthly &middot; ${PRICE_MONTHLY}/mo</button>
               <button class="btn btn-secondary" id="sub-yearly" style="font-size:12.5px;padding:6px 13px">Go yearly &middot; ${PRICE_YEARLY}/yr</button>
             </div>
-            <div class="text-muted" style="font-size:12px;margin-top:10px">Renews until you cancel. Yearly includes a 30-day money-back guarantee.${PAYMENTS_LIVE ? " Have a promo code? Enter it at checkout." : ""}</div>
-            ${BILLING && BILLING.stripe_customer ? `<button class="btn btn-ghost" id="sub-manage" style="font-size:12.5px;padding:5px 9px;margin-top:8px">Past invoices</button>` : ""}`}
+            <div class="text-muted" style="font-size:12px;margin-top:10px">Confirm cancellation and refund terms with the team before paying.${PAYMENTS_LIVE ? " Have a promo code? Enter it at checkout." : ""}</div>`}
         </div>
       </div>
 
@@ -4234,10 +4178,9 @@ function renderSettings() {
   const sm = $("sub-monthly"); if (sm) sm.onclick = () => startCheckout("monthly");
   const sy = $("sub-yearly");  if (sy) sy.onclick = () => startCheckout("yearly");
   const smg = $("sub-manage"); if (smg) smg.onclick = () => {
-    if (BILLING && BILLING.stripe_customer) return openBilling({ action: "portal" });
-    window.location.href = mailto(`${BRAND} — manage my subscription`);
+    if (STRIPE_PORTAL_URL) window.open(STRIPE_PORTAL_URL, "_blank", "noopener");
+    else window.location.href = mailto(`${BRAND} — manage my subscription`);
   };
-  if (signedIn && !BILLING) refreshPlan();
 }
 
 // ---------- exports ----------
