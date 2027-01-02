@@ -11,16 +11,18 @@ function mockBackend(){
  backend.release=key=>backend.gates[key]?.release();
  function query(table){
   let filters={},op='select',payload,options={},signal;
-  const q={select(){return q},eq(k,v){filters[k]=v;return q},abortSignal(s){signal=s;return q},upsert(p,o){op='upsert';payload=clone(p);options=o||{};return q},maybeSingle(){return execute(true)},then(resolve,reject){return execute(false).then(resolve,reject)}};
+  const q={select(){return q},eq(k,v){filters[k]=v;return q},abortSignal(s){signal=s;return q},upsert(p,o){op='upsert';payload=clone(p);options=o||{};return q},update(p){op='update';payload=clone(p);return q},maybeSingle(){return execute(true)},then(resolve,reject){return execute(false).then(resolve,reject)}};
   async function execute(single){
-   if(op==='upsert'){
-    const entry={table,row:clone(payload),options:clone(options),accepted:false};backend.writes.push(entry);
-    const key='write:'+payload.key;if(backend.gates[key])await backend.gates[key].promise;
+   if(op!=='select'){
+    const row=op==='update'?{...filters,...payload}:payload,guard=row.rev;delete row.rev;
+    const entry={table,row:clone(row),options:clone(options),accepted:false};backend.writes.push(entry);
+    const key='write:'+row.key;if(backend.gates[key])await backend.gates[key].promise;
     if(signal?.aborted)return {error:{message:'Aborted'}};
-    if(backend.fail===payload.key)return {error:{message:'Synthetic denied/offline'}};
-    const id=payload.user_id||payload.team_id,storeKey=table+':'+id+':'+payload.key;
-    if(!options.ignoreDuplicates||!backend.rows[storeKey])backend.rows[storeKey]=clone(payload);
-    entry.accepted=true;return {data:null,error:null};
+    if(backend.fail===row.key)return {error:{message:'Synthetic denied/offline'}};
+    const id=row.user_id||row.team_id,storeKey=table+':'+id+':'+row.key,old=backend.rows[storeKey];
+    if(op==='update'?(!old||(old.rev||1)!==(guard||1)):!!old)return {data:[],error:null};
+    backend.rows[storeKey]={...clone(row),rev:old?(old.rev||1)+1:1,updated_at:new Date(Math.max(Date.now(),old&&old.updated_at?Date.parse(old.updated_at)+1:0)).toISOString()};
+    entry.accepted=true;return {data:[clone(backend.rows[storeKey])],error:null};
    }
    const key='read:'+table;if(backend.gates[key])await backend.gates[key].promise;
    if(signal?.aborted)return {error:{message:'Aborted'}};

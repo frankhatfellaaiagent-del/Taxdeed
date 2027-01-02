@@ -1,0 +1,63 @@
+name: Backend tests (local Supabase, no live data)
+
+# Starts a throwaway Supabase on the runner (same database, sign-in, realtime and
+# function servers as the live project), rebuilds the schema from supabase/migrations,
+# and runs the real app and functions against it with made-up accounts and a stand-in
+# Stripe. It holds no credentials and never contacts the live project or real Stripe.
+
+on:
+  pull_request:
+    paths: ["dashboard/**", "supabase/**", "tests/backend/**", ".github/workflows/backend-tests.yml"]
+  push:
+    branches: ["claude/**"]
+    paths: ["dashboard/**", "supabase/**", "tests/backend/**", ".github/workflows/backend-tests.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    services:
+      stripe-mock:
+        image: stripe/stripe-mock:latest
+        ports: ["12111:12111"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: tests/backend/package-lock.json
+      - name: Install test tools
+        working-directory: tests/backend
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Start a local Supabase from the committed migrations
+        working-directory: tests/backend
+        run: npx supabase start --workdir ../.. -x studio,storage-api,imgproxy,logflare,vector,postgres-meta,supavisor,mailpit
+      - name: Serve the functions, pointed at the stand-in Stripe
+        working-directory: tests/backend
+        run: |
+          nohup npx supabase functions serve --workdir ../.. --env-file tests/backend/functions.env > /tmp/functions.log 2>&1 &
+          for i in $(seq 60); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:54321/functions/v1/billing -d '{}' || true)
+            [ "$code" = 401 ] && { echo "functions are up"; exit 0; }
+            sleep 2
+          done
+          cat /tmp/functions.log; exit 1
+      - name: Run
+        working-directory: tests/backend
+        run: npm test
+        env:
+          STRIPE_MOCK_URL: http://127.0.0.1:12111
+      - name: Function logs
+        if: failure()
+        run: tail -150 /tmp/functions.log

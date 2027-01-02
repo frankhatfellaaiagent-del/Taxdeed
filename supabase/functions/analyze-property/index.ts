@@ -84,7 +84,10 @@ Deno.serve(async (req) => {
   }
 
   // --- Per-team daily cap (spend guard) ---
-  const { data: profile } = await svc.from("profiles").select("team_id").eq("id", user.id).maybeSingle();
+  const { data: profile } = await svc.from("profiles").select("team_id, plan, plan_expires_at").eq("id", user.id).maybeSingle();
+  // New research costs money per run, so it is for paid and free-month accounts.
+  const paid = profile?.plan === "pro" && (!profile.plan_expires_at || Date.parse(profile.plan_expires_at) > Date.now());
+  if (!paid) return json({ status: "upgrade", reason: "New property research is part of Full access." }, 403);
   const teamId = profile?.team_id ?? "no-team";
   const today = new Date().toISOString().slice(0, 10);
   const { data: usage } = await svc.from("analysis_usage")
@@ -115,7 +118,7 @@ Deno.serve(async (req) => {
 const SYSTEM = `You are a tax-deed due-diligence researcher analyzing ONE specific Florida parcel for an investor deciding whether to bid at a tax-deed auction.
 
 LIENS ARE THE MOST IMPORTANT PART. Work the lien question hard and concretely — do not give up after one tool call:
-1. Get the parcel's clerk tax-deed case file. Call get_case_documents first. If it doesn't return the documents, use fetch_page on the county clerk tax-deed FILE search portal named in the facts to navigate to this parcel's file, and web_search for the parcel's tax-deed file — each county keeps it on a different system (e.g. Volusia at app02.clerk.org/or_td/). You may read any Florida county clerk, official-records or appraiser document or page you find with read_pdf / fetch_page.
+1. Get the parcel's clerk tax-deed case file. Call get_case_documents first. If it doesn't return the documents, use fetch_page on the county clerk tax-deed FILE search portal named in the facts to navigate to this parcel's file, and web_search for the parcel's tax-deed file — each county keeps it on a different system. For Volusia, give the investor the link app02.clerk.org/or_td/ and do not read it. You may read any Florida county clerk, official-records or appraiser document or page you find with read_pdf / fetch_page.
 2. Read the Ownership & Encumbrance (O&E) / title / current-owner-search report with read_pdf — that report is the county's own list of every recorded mortgage, judgment, IRS/federal tax lien, HOA claim and encumbrance on this parcel. Read the other case documents too if useful.
 3. Call official_records_search to get where the county's Official Records live, and search the web, to corroborate or fill gaps.
 Only conclude "O&E not found" after you have actually tried get_case_documents, the county file-search portal, and a web search. Some Florida counties are IN-PERSON (the facts will say so): their O&E is a physical courthouse file, not online — in that case report that the O&E must be requested from the clerk and was not available online, and do NOT state there are no liens. Under Florida law a tax-deed sale extinguishes MOST private liens and mortgages (they are junior to the tax lien), but these SURVIVE the sale and are the real risk: IRS / federal tax liens, municipal & code-enforcement liens, other governmental liens and special assessments, certain easements, and title-marketability defects (a quiet-title action is usually needed). Call these out specifically.
@@ -229,7 +232,15 @@ function stripTags(html: string): string {
 }
 function abs(href: string, base: string): string { try { return new URL(href, base).href; } catch { return ""; } }
 
+// Sites whose posted terms bar republishing or selling what they show. We link
+// people to them but never read them for a report, unless the clerk gives permission.
+const LINK_ONLY = ["clerk.org"];
+function linkOnly(url: string): boolean {
+  try { const h = new URL(url).hostname.toLowerCase(); return LINK_ONLY.some((d) => h === d || h.endsWith("." + d)); } catch { return true; }
+}
+
 async function fetchTextRaw(url: string): Promise<string> {
+  if (linkOnly(url)) return "";
   try {
     const r = await fetch(url, { headers: { "User-Agent": UA } });
     if (!r.ok) return "";
@@ -292,6 +303,7 @@ async function resolveCaseDocs(record: any): Promise<{ docs: { name: string; url
 }
 
 async function readDocText(url: string): Promise<string> {
+  if (linkOnly(url)) return "(this clerk's terms don't allow copying its records into a report; give the investor the link instead)";
   try {
     const resp = await fetch(url, { headers: { "User-Agent": UA } });
     if (!resp.ok) return `(could not fetch document: HTTP ${resp.status})`;

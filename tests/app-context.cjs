@@ -39,6 +39,7 @@ function context(extra='') {
  let AUTH_FORM_VERSION=0,_acctMenuOpen=false,AUTH_MODE='signup',PENDING_SIGNUP_EMAIL=null,PENDING_PLAN=null,PENDING_NAME=null,PENDING_CODE=null,JUST_STARTED_TRIAL=false,RETURNED_FROM_CHECKOUT=false;
  const PAYMENTS_LIVE=false,PRICE_MONTHLY='$297',PRICE_YEARLY='$997',FREE_DAYS=5,SIGNUP_FN_URL='https://invalid.test/local-stub-signup';
  const planLabel=(p)=>p==='yearly'?'$997/yr':'$297/mo';
+ for(const p of [Promise.prototype,Object.getPrototypeOf(async function(){}())])p.select=function(){return this};/* lets a test wrap q.upsert in a plain async function */
  const calls=[],notices=[];
  let response={ok:true,status:200,body:{trial_days:30}};
  const fetch=async(url,opts)=>{calls.push({type:'signup',url,opts});if(response.throw)throw Error('offline');if(response.gate)await response.gate;return {ok:response.ok,status:response.status,json:async()=>response.body};};
@@ -58,11 +59,29 @@ function context(extra='') {
  const remote={},writes=[],channels=[],failures={reads:{},writes:false};
  const sb={
   rpc:async()=>({data:[{team_id:'team_'+CLOUD.user.id,plan:'free'}]}),
-  from(table){let selection={};const q={select(){return q},eq(k,v){selection[k]=v;return q},maybeSingle:async()=>({data:table==='team_state'?(remote[selection.team_id]||[]).find(r=>r.key===selection.key)||null:null,error:failures.reads[table]||null}),then(resolve,reject){return Promise.resolve({data:remote[selection.user_id||selection.team_id]||[],error:failures.reads[table]||null}).then(resolve,reject)},upsert:async(row,options={})=>{writes.push({table,row:JSON.parse(JSON.stringify(row))});if(!failures.writes){const id=row.user_id||row.team_id;const values=remote[id]||(remote[id]=[]);const i=values.findIndex(r=>r.key===row.key);if(i<0)values.push(JSON.parse(JSON.stringify(row)));else if(!options.ignoreDuplicates)values[i]=JSON.parse(JSON.stringify(row));}return {error:failures.writes?{message:'Synthetic write failure'}:null}}};return q;},
+  // A stand-in for the two state tables that behaves like the real ones: the
+  // "server" advances rev and updated_at, an insert never replaces a row, and an
+  // update guarded by eq('rev', n) changes nothing if the row has moved on. Every
+  // write goes through q.upsert so a test can delay or fail it in one place.
+  from(table){let selection={},patch=null;const copy=(v)=>JSON.parse(JSON.stringify(v));
+   const find=()=>(remote[selection.user_id||selection.team_id]||[]).find(r=>r.key===selection.key);
+   const q={select(){if(!patch)return q;const row={...selection,data:patch.data};delete row.rev;return q.upsert(row,{cas:selection.rev});},
+    update(p){patch=p;return q},eq(k,v){selection[k]=v;return q},
+    maybeSingle:async()=>({data:find()?copy(find()):null,error:failures.reads[table]||null}),
+    then(resolve,reject){return Promise.resolve({data:remote[selection.user_id||selection.team_id]||[],error:failures.reads[table]||null}).then(resolve,reject)},
+    upsert:async(row,options={})=>{row=copy(row);
+     if(failures.writes){writes.push({table,row});return {data:null,error:{message:'Synthetic write failure'}};}
+     const id=row.user_id||row.team_id,values=remote[id]||(remote[id]=[]),old=values.find(r=>r.key===row.key);
+     if(old?(options.ignoreDuplicates||(old.rev||1)!==(options.cas||1)):options.ignoreDuplicates!==true)return {data:[],error:null};
+     writes.push({table,row});
+     const next={...(old||{}),...row,rev:old?(old.rev||1)+1:1,updated_at:new Date(Math.max(Date.now(),old&&old.updated_at?Date.parse(old.updated_at)+1:0)).toISOString()};
+     if(old)values[values.indexOf(old)]=next;else values.push(next);
+     return {data:[copy(next)],error:null};}};
+   return q;},
   channel(name){const q={on(event,filter,cb){channels.push({name,filter,cb});return q},subscribe(){return q}};return q;},removeChannel(){},auth:{}
  };
- let CLOUD={sb,user:null,channels:[]};
- const pendingTimers=new Map();let timerId=0;const setTimeout=(f)=>{pendingTimers.set(++timerId,f);return timerId;};const clearTimeout=(id)=>pendingTimers.delete(id);
+ let CLOUD={sb,user:null,channels:[]};let RETURNED_FROM_PORTAL=false;const go=()=>{};
+ const pendingTimers=new Map();let timerId=0;/* short waits (the retry after a save conflict) run at once; the rest stay parked */const setTimeout=(f,ms=0)=>{if(ms>0&&ms<500){Promise.resolve().then(f);return 0;}pendingTimers.set(++timerId,f);return timerId;};const clearTimeout=(id)=>pendingTimers.delete(id);
  const setInterval=setTimeout,clearInterval=clearTimeout;
  const cloudTimers={};const SYNC_MAP={interest:{scope:'user',key:'interest',value:p=>p().data},prefs:{scope:'user',key:'prefs',value:p=>p().data},lists:{scope:'user',key:'lists',value:p=>p().data},team:{scope:'team',key:'lists',value:p=>p()},teambuybox:{scope:'team',key:'buybox',value:p=>p()}};
  `+fs.readFileSync(path.join(__dirname,'../dashboard/state-sync.js'),'utf8')+pieces.trial+pieces.cache+pieces.defaults+pieces.snap+pieces.applyRows+pieces.session+pieces.cleanup+pieces.push+extra,c);
