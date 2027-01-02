@@ -10,17 +10,26 @@ let browser, server;
 before(async () => { [browser, server] = await Promise.all([chromium.launch(), serveApp()]); });
 after(async () => { await browser?.close(); await server?.close(); });
 
-test("the real road map answers the app, and finds a road by nearly every street address", async () => {
+// Outlines of made-up lots at real places: a downtown Orlando block, and the
+// middle of Lake Okeechobee, which no road reaches.
+const box = (lng, lat, d = 0.0004) => `POLYGON((${[[-d, -d], [d, -d], [d, d], [-d, d], [-d, -d]].map(([x, y]) => `${lng + x} ${lat + y}`).join(", ")}))`;
+test("the real maps answer the app", async () => {
   const page = await openApp(browser);
-  const got = await page.evaluate(async () => {
-    const seen = {}, picks = DATA.filter((p) => p.lat != null && /^\s*[1-9]\d* /.test(p.rawAddr) && (seen[p.county] = (seen[p.county] || 0) + 1) <= 2).slice(0, 24), out = [];
-    for (const p of picks) { const r = await lcRun(p); out.push({ county: p.county, road: r.access.status, metres: r.access.nearest_road_m, wet: r.wetland.status, flood: r.flood.status }); }
+  page.on("response", async (r) => { if (/wetlands/i.test(r.url())) console.log("wetlands", r.status(), r.headers()["access-control-allow-origin"], (await r.text().catch((e) => e.message)).slice(0, 200)); });
+  page.on("requestfailed", (r) => { if (/\.gov\//.test(r.url())) console.log("failed", new URL(r.url()).host, r.failure()?.errorText); });
+  const look = (p) => page.evaluate((p) => lcRun(p), p);
+  const town = await look({ geometry: box(-81.3792, 28.5383) }), lake = await look({ geometry: box(-80.8, 26.95) });
+  console.log(JSON.stringify(town.reasons), JSON.stringify(lake.reasons));
+  const spots = await page.evaluate(async () => {
+    const seen = {}, out = [];
+    for (const p of DATA.filter((p) => p.lat != null && (seen[p.county] = (seen[p.county] || 0) + 1) <= 1).slice(0, 12)) { const r = await lcRun(p); out.push([p.county, r.wetland.status, r.flood.status, r.access.by_address === true]); }
     return out;
   });
-  console.log(got.map((r) => JSON.stringify(r)).join("\n"));
-  assert(got.length >= 12, "too few addresses to judge by");
-  assert(got.every((r) => r.road !== "unknown"), "the road map did not answer");
-  assert(got.filter((r) => r.road === "landlocked").length <= got.length * 0.1, "street addresses read as landlocked");
+  console.log(JSON.stringify(spots));
+  assert.equal(town.access.status, "frontage"); assert.equal(lake.access.status, "landlocked");
+  assert(spots.every((s) => s[3]), "an address-only parcel got a road answer");
+  assert(spots.filter((s) => s[2] !== "unknown").length >= 11, "the flood map did not answer");
+  assert(spots.filter((s) => s[1] !== "unknown").length >= 11, "the wetlands map did not answer");
   assert.deepEqual(page.problems, []);
 });
 
@@ -31,7 +40,7 @@ test("a subscriber presses Run land check and reads the answer", async () => {
   await page.click("#run-landcheck");
   await page.waitForFunction(() => /Access: /.test(document.body.innerText), null, { timeout: 60000 });
   const text = await page.evaluate(() => document.body.innerText);
-  assert.doesNotMatch(text, /couldn.t read the road map/);
+  assert.match(text, /Access: not checked/);
   await page.getByText(/Access: /).first().scrollIntoViewIfNeeded(); await shot(page, "land-check");
   assert.deepEqual(page.problems, []);
 });

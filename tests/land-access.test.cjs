@@ -12,6 +12,21 @@ const at = ([x, y]) => [LNG + x / KX, LAT + y / KY];                       // me
 const road = (cls, ...pts) => ({ attributes: { MTFCC: cls }, geometry: { paths: [pts.map(at)] } });
 const lot = (w, h) => 'POLYGON((' + [[0, 0], [w, 0], [w, h], [0, h], [0, 0]].map((p) => at(p).join(' ')).join(', ') + '))';
 const LOT = { geometry: lot(40, 60) }, POINT = { lat: LAT, lng: LNG };
+// The bulk job's answer for the same parcel; each service gives the same features.
+const bulk = (p, byHost) => JSON.parse(execFileSync('python3', ['-c', `
+import json, sys
+from scraper import landcheck as L
+p, by = json.load(sys.stdin)
+class R:
+    def __init__(s, f): s.f = f
+    def raise_for_status(s): pass
+    def json(s): return {"features": s.f}
+class S:
+    headers = {}
+    def get(s, url, **k): return R(next((f for key, f in by if key in url), []))
+    post = get
+print(json.dumps(L.assess(p.get("geometry"), p.get("lat"), p.get("lng"), S())))`],
+  { cwd: path.join(__dirname, '..'), input: JSON.stringify([p, byHost]), encoding: 'utf8' }));
 // A straight road with a point only every 2 km: the nearest corner point is 1 km off.
 const straight = (cls, y) => road(cls, [-1000, y], [1000, y]);
 const CASES = [
@@ -24,9 +39,6 @@ const CASES = [
   ['only an interstate, ramp, trail or footpath', LOT, ['S1100', 'S1630', 'S1500', 'S1710', 'S1820'].map((c) => straight(c, -5)), 'landlocked', null],
   ['only a private road', LOT, [straight('S1740', -5)], 'verify', null],
   ['a private road beside it and a street further off', LOT, [straight('S1740', -5), straight('S1400', -300)], 'verify', 300],
-  ['center point only, street in front', POINT, [straight('S1400', -38)], 'frontage', 38],
-  ['center point only, street near the box but not the point', POINT, [straight('S1400', -95)], 'verify', 95],
-  ['center point only, nothing close', POINT, [straight('S1400', -300)], 'landlocked', 300],
 ];
 function app(answer) {
   const asked = [], c = vm.createContext({ console, fetch: async (u) => { asked.push(u); return answer(u); } });
@@ -40,20 +52,7 @@ for (const [name, p, roads, status, metres] of CASES) test(name, async () => {
   assert.equal(out.access.status, status); assert.equal(out.access.nearest_road_m, metres);
   assert.equal(out.verdict, { frontage: 'clear', verify: 'review', landlocked: 'avoid' }[status]);
   if (name.startsWith('only a private')) assert.match(out.reasons[2], /only a private road/);
-  const py = JSON.parse(execFileSync('python3', ['-c', `
-import json, sys
-from scraper import landcheck as L
-p, roads = json.load(sys.stdin)
-class R:
-    def __init__(s, f): s.f = f
-    def raise_for_status(s): pass
-    def json(s): return {"features": s.f}
-class S:
-    headers = {}
-    def get(s, url, **k): return R(roads if "Transportation_LargeScale/MapServer/2/" in url else [])
-    post = get
-print(json.dumps(L.assess(p.get("geometry"), p.get("lat"), p.get("lng"), S())))`],
-    { cwd: path.join(__dirname, '..'), input: JSON.stringify([p, roads]), encoding: 'utf8' }));
+  const py = bulk(p, [['Transportation_LargeScale/MapServer/2/', roads]]);
   assert.deepEqual(py.access, out.access); assert.equal(py.verdict, out.verdict);
 });
 test('a road map that only half answers is "could not read", never "landlocked"', async () => {
@@ -62,6 +61,22 @@ test('a road map that only half answers is "could not read", never "landlocked"'
     c.p = LOT; const out = plain(await vm.runInContext('lcRun(p)', c));
     assert.equal(out.access.status, 'unknown'); assert.match(out.reasons[2], /check it yourself/);
   }
+});
+test('a street address alone never earns an answer about road access', async () => {
+  const wet = [{ attributes: { WETLAND_TYPE: 'Freshwater Pond' } }], sfha = [{ attributes: { FLD_ZONE: 'AE' } }];
+  for (const [by, verdict] of [[[], 'clear'], [[['Wetlands', wet], ['NFHL', sfha]], 'review']]) {
+    const c = app((u) => ok({ features: (by.find(([k]) => u.includes(k)) || [0, []])[1] }));
+    c.p = POINT; const out = plain(await vm.runInContext('lcRun(p)', c)), py = bulk(POINT, by);
+    assert.equal(out.verdict, verdict); assert.deepEqual(out.access, { status: 'unknown', by_address: true });
+    assert.match(out.reasons[2], /not checked/); assert(!c.asked.some((u) => /Transportation/.test(u)));
+    if (verdict === 'review') for (const i of [0, 1]) assert.match(out.reasons[i], /within about 100 m of the address/);
+    assert.deepEqual(py.reasons, out.reasons); assert.equal(py.verdict, verdict); assert.deepEqual(py.access, out.access);
+  }
+});
+test('a wetlands map that does not answer is not a clean result', async () => {
+  const c = app((u) => /Wetlands/.test(u) ? { ok: false, status: 503 } : ok({ features: [] }));
+  c.p = POINT; const out = plain(await vm.runInContext('lcRun(p)', c));
+  assert.equal(out.verdict, 'review'); assert.match(out.reasons[0], /couldn.t read the map/);
 });
 test('only government map services are asked', async () => {
   const c = app(() => ok({ features: [] })); c.p = LOT; await vm.runInContext('lcRun(p)', c);

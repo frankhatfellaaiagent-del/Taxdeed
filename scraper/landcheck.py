@@ -61,7 +61,6 @@ SFHA_ZONES = {"A", "AE", "AH", "AO", "AR", "A99", "V", "VE"}
 ACCESS_ROADS = {"S1200", "S1400", "S1640", "S1730"}
 PRIVATE_ROADS = {"S1740"}
 NEAR_M = 35.0        # a road this close to the boundary = frontage
-NEAR_POINT_M = 50.0  # same, when all we have is the parcel's center point
 FAR_M = 150.0        # no road within this = likely landlocked
 
 
@@ -256,9 +255,8 @@ def _roads_near(rings: list, session) -> list[dict] | None:
     return roads
 
 
-def classify_access(roads: list[dict], rings: list, point=None) -> dict:
-    """Road access from road features. `point` is set when `rings` is only a box
-    drawn around the parcel's center, not its real outline."""
+def classify_access(roads: list[dict], rings: list) -> dict:
+    """Road access from road features and the real lot outline."""
     def nearest(classes, lines) -> float:
         return min((_line_gap_m(path, line)
                     for f in roads if _attr(f.get("attributes") or {}, "MTFCC") in classes
@@ -266,9 +264,8 @@ def classify_access(roads: list[dict], rings: list, point=None) -> dict:
                     for line in lines), default=math.inf)
 
     edge = nearest(ACCESS_ROADS, rings)
-    near = nearest(ACCESS_ROADS, [[list(point)]]) if point else edge
-    metres = round(near) if math.isfinite(near) else None
-    if near <= (NEAR_POINT_M if point else NEAR_M):
+    metres = round(edge) if math.isfinite(edge) else None
+    if edge <= NEAR_M:
         return {"status": "frontage", "nearest_road_m": metres}
     if edge < FAR_M:
         return {"status": "verify", "nearest_road_m": metres}
@@ -277,10 +274,10 @@ def classify_access(roads: list[dict], rings: list, point=None) -> dict:
     return {"status": "landlocked", "nearest_road_m": metres}
 
 
-def check_access(rings: list, session, point=None) -> dict:
+def check_access(rings: list, session) -> dict:
     """Nearest mapped road to the parcel, from the US Census Bureau."""
     roads = _roads_near(rings, session)
-    return {"status": "unknown"} if roads is None else classify_access(roads, rings, point)
+    return {"status": "unknown"} if roads is None else classify_access(roads, rings)
 
 
 # ---------------------------------------------------------------- verdict -----
@@ -289,20 +286,22 @@ def derive(wet: dict, flood: dict, access: dict) -> dict:
     # should say "no wetland here" out loud, not go silent on a clean parcel.
     # avoid/review only trip on real problems; the verdict is unchanged.
     avoid = review = False
+    by_address = bool(access.get("by_address"))
+    where = "within about 100 m of the address" if by_address else "on the parcel"
 
     ws = wet.get("status")
     if ws == "wetland":
         review = True
-        wet_line = "Wetland: mapped on the parcel (" + ", ".join(wet.get("types", [])) + ") — confirm"
+        wet_line = f"Wetland: mapped {where} (" + ", ".join(wet.get("types", [])) + ") — confirm"
     elif ws == "none":
-        wet_line = "Wetland: none mapped on the parcel"
+        wet_line = f"Wetland: none mapped {where}"
     else:
         wet_line = "Wetland: couldn't read the map — check it yourself"
 
     fs = flood.get("status")
     if fs == "sfha":
         review = True
-        flood_line = "Flood: in a FEMA high-risk zone (" + ", ".join(flood.get("sfha_zones", [])) + ")"
+        flood_line = "Flood: " + (f"FEMA high-risk zone {where}" if by_address else "in a FEMA high-risk zone") + " (" + ", ".join(flood.get("sfha_zones", [])) + ")"
     elif fs == "mapped":
         zones = flood.get("zones", [])
         flood_line = "Flood: outside the FEMA high-risk zone" + (f" (zone {', '.join(zones)})" if zones else "")
@@ -323,12 +322,18 @@ def derive(wet: dict, flood: dict, access: dict) -> dict:
                        f"Access: nearest road ~{m} m away — confirm legal access")
     elif a_s == "frontage":
         access_line = f"Access: a mapped road runs along the parcel (~{m} m)"
+    elif by_address:
+        access_line = ("Access: not checked. We only have a street address for this parcel, "
+                       "not its lot lines, so look at the satellite map")
     else:
         access_line = "Access: couldn't read the road map — check it yourself"
 
     reasons = [wet_line, flood_line, access_line]
+    # A map we couldn't read is not a clean result.
+    if any(d.get("status") == "unknown" and not d.get("by_address") for d in (wet, flood, access)):
+        review = True
     verdict = "avoid" if avoid else "review" if review else "clear"
-    if verdict == "clear" and all(d.get("status") == "unknown" for d in (wet, flood, access)):
+    if all(d.get("status") == "unknown" for d in (wet, flood, access)):
         verdict = "unknown"
     return {"verdict": verdict, "reasons": reasons}
 
@@ -338,18 +343,19 @@ def assess(geometry_wkt: str | None, lat=None, lng=None, session=None) -> dict:
     sess = session or requests.Session()
     sess.headers.setdefault("User-Agent", UA)
     rings = _rings_from_wkt(geometry_wkt or "")
-    point = None
+    by_address = not rings
     if not rings and lat is not None and lng is not None:
-        point = (float(lng), float(lat))
-        rings = [_envelope_ring(*point)]
+        rings = [_envelope_ring(float(lng), float(lat))]
     if not rings:
         return {"verdict": "unknown", "reasons": ["No parcel boundary or coordinates to check"],
                 "wetland": {"status": "unknown"}, "flood": {"status": "unknown"},
                 "access": {"status": "unknown"}}
     wet = check_wetlands(rings, sess)
     flood = check_flood(rings, sess)
-    access = check_access(rings, sess, point)
+    # A location looked up from a street address sits beside that street by
+    # definition, so only a real outline can say anything about road access.
+    access = {"status": "unknown", "by_address": True} if by_address else check_access(rings, sess)
     out = derive(wet, flood, access)
     out.update({"wetland": wet, "flood": flood, "access": access,
-                "from": "boundary" if _rings_from_wkt(geometry_wkt or "") else "centroid"})
+                "from": "centroid" if by_address else "boundary"})
     return out

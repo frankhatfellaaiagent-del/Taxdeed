@@ -44,8 +44,6 @@ test("subscribe, use it, cancel: all from the buttons", async () => {
   await synced(page);
   assert.equal(await page.evaluate(() => isPaid()), false);
   await page.evaluate(() => go("settings")); await shot(page, "settings-after-it-ended");
-  await page.evaluate(() => openUpgrade()); await page.waitForTimeout(400); await shot(page, "upgrade-window");
-  await page.setViewportSize({ width: 390, height: 844 }); await shot(page, "upgrade-window-phone");
   clean(page);
 });
 
