@@ -41,7 +41,7 @@ const CASES = [
   ['a private road beside it and a street further off', LOT, [straight('S1740', -5), straight('S1400', -300)], 'verify', 300],
 ];
 function app(answer) {
-  const asked = [], c = vm.createContext({ console, URLSearchParams, localStorage: { getItem: () => null }, fetch: async (u, o) => { asked.push(u); return answer(u, o); } });
+  const asked = [], c = vm.createContext({ console, setTimeout: (f) => setTimeout(f, 0), URLSearchParams, localStorage: { getItem: () => null }, fetch: async (u, o) => { asked.push(u); return answer(u, o); } });
   vm.runInContext(code, c); c.asked = asked; return c;
 }
 const stateMap = (u) => /Florida_Statewide_Cadastral/.test(u);
@@ -62,6 +62,11 @@ test('a road map that only half answers is "could not read", never "landlocked"'
     c.p = LOT; const out = plain(await vm.runInContext('lcRun(p)', c));
     assert.equal(out.access.status, 'unknown'); assert.match(out.reasons[2], /check it yourself/);
   }
+});
+test('a map that drops one request still gives its answer', async () => {
+  const dropped = new Set(), c = app((u) => { const host = u.split('?')[0]; if (/Transportation|NFHL/.test(u) && !dropped.has(host)) { dropped.add(host); return { ok: false, status: 503 }; } return ok({ features: [] }); });
+  c.p = LOT; const out = plain(await vm.runInContext('lcRun(p)', c));
+  assert.equal(dropped.size, 3); assert.equal(out.access.status, 'landlocked'); assert.equal(out.flood.status, 'none');
 });
 test('a street address alone never earns an answer about road access', async () => {
   const wet = [{ attributes: { WETLAND_TYPE: 'Freshwater Pond' } }], sfha = [{ attributes: { FLD_ZONE: 'AE' } }];

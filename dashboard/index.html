@@ -2841,19 +2841,21 @@ async function lcArcgis(url, g, outFields) {
   if (j.error) throw new Error("gis error");
   return (j.features || []).map((f) => f.attributes || {});
 }
+// The public maps drop a request now and then; ask once more before saying we couldn't read one.
+const lcTwice = async (ask) => { try { return await ask(); } catch (e) { await new Promise((ok) => setTimeout(ok, 1500)); return await ask(); } };
 // Every mapped road within reach of the parcel. Throws unless all layers answer:
 // half a road map would call a lot landlocked when it isn't.
 async function lcRoadsNear(g) {
   const pad = 400, dy = pad / 110940, dx = pad / (111320 * Math.cos(g.cen[1] * Math.PI / 180));
   const box = [g.bbox[0] - dx, g.bbox[1] - dy, g.bbox[2] + dx, g.bbox[3] + dy].join(",");
-  const layers = await Promise.all(ROADS_Q.map(async (url) => {
+  const layers = await Promise.all(ROADS_Q.map((url) => lcTwice(async () => {
     const r = await fetch(`${url}?f=json&geometry=${box}&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326`
       + "&spatialRel=esriSpatialRelIntersects&outFields=MTFCC&returnGeometry=true");
     if (!r.ok) throw new Error("roads " + r.status);
     const j = await r.json();
     if (j.error || !Array.isArray(j.features) || j.exceededTransferLimit) throw new Error("roads error");
     return j.features;
-  }));
+  })));
   return layers.flat();
 }
 async function lcArcgisPoint(url, cen, outFields) {   // cen = [lng,lat]
@@ -2886,7 +2888,7 @@ async function lcRun(p) {
     }
   }
   try {
-    const f = await lcArcgis(FEMA_Q, g, "FLD_ZONE");
+    const f = await lcTwice(() => lcArcgis(FEMA_Q, g, "FLD_ZONE"));
     const zones = [...new Set(f.map((a) => (a.FLD_ZONE || "").trim()).filter(Boolean))];
     const sfha = zones.filter((z) => LC_SFHA.has(z));
     flood = !zones.length ? { status: "none" } : { status: sfha.length ? "sfha" : "mapped", zones, sfha_zones: sfha };
@@ -3026,10 +3028,11 @@ function renderDetail() {
   const lc = landCheckCached(p);
   const LC_LABEL = { avoid: "Likely a pass", review: "Worth a closer look", clear: lc && lc.from === "centroid" ? "No wetland or flood flags found" : "No land red flags found" };
   const canRunLc = ll || !!p.geometry;
+  const lcMissed = lc && [lc.wetland, lc.flood, lc.access].some((d) => d && d.status === "unknown" && !d.by_address);   // a map didn't answer
   const landText = !isPaid()
     ? `<span style="display:block;margin-bottom:10px">The land check &mdash; is it wet, in a FEMA flood zone, or landlocked, read live from the public maps &mdash; is a paid feature.</span>${upgradeChip("Unlock the land check")}`
     : (lc && lc.verdict && lc.verdict !== "unknown")
-    ? `<b>${LC_LABEL[lc.verdict] || "Checked"}.</b> ${esc((lc.reasons || []).join(" · "))} &mdash; read live from the National Wetlands${lc.from === "centroid" ? " and FEMA flood maps" : ", FEMA flood and road maps, using the county appraiser&rsquo;s lot lines, which are not a survey"}. Confirm it yourself on the maps linked above.`
+    ? `<b>${LC_LABEL[lc.verdict] || "Checked"}.</b> ${esc((lc.reasons || []).join(" · "))} &mdash; read live from the National Wetlands${lc.from === "centroid" ? " and FEMA flood maps" : ", FEMA flood and road maps, using the county appraiser&rsquo;s lot lines, which are not a survey"}. Confirm it yourself on the maps linked above.${lcMissed ? ` <button id="run-landcheck" class="lnk" style="background:none;border:none;padding:0;cursor:pointer;color:var(--gold-ink);font-size:inherit;font-weight:500;text-decoration:underline">Check again</button>` : ""}`
     : canRunLc
       ? `<span id="lc-msg" style="display:block;margin-bottom:10px">${lcIntro(p)}</span>
          <button id="run-landcheck" class="btn btn-secondary" style="font-size:15px;padding:11px 24px">Run land check</button>`
