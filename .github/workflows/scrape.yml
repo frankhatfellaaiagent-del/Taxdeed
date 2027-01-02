@@ -257,3 +257,13 @@ jobs:
           steps.scrape.outcome == 'failure' &&
           (steps.discover.outcome == 'failure' || steps.discover.outcome == 'skipped')
         run: exit 1
+
+      - name: Report a site that asked us to agree to something
+        # The scrape stops there without pressing anything, and the feed keeps the
+        # last saved listings. Fail the job so a person sees it and decides.
+        if: always()
+        run: |
+          if grep -l '"stopped_for_agreement"' output/runs/*/run_meta.json 2>/dev/null; then
+            echo "::error::A county site asked the visitor to accept or agree to something. The run stopped there and pressed nothing."
+            exit 1
+          fi

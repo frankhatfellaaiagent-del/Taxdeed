@@ -56,6 +56,55 @@ LABELS = {
                    "total market value"],
     "assessed_value": ["assessed value", "total assessed value"],
 }
+# Words county sites print around the data: menus, column headings, buttons. On
+# some layouts the cell next to a label is one of these, not the value. Every
+# entry was saved as somebody's owner, land use or value before it was listed.
+PAGE_WORDS = {n for names in LABELS.values() for n in names} | {
+    "actions", "address search", "cap differential", "condition", "conditions",
+    "description", "exemptions", "frontage", "land dimensions", "land value",
+    "parcel id", "search", "search clear", "tax area", "taxable value", "type",
+    "zoning"}
+# The same words glued onto a real value: "Owner(s) Mailing Address Actions SMITH
+# JOHN ... Change of Mailing Address".
+_PAGE_LEAD_RE = re.compile(r"^(?:owner\(s\)\s+mailing address\s+actions)\b\s*", re.I)
+_PAGE_TAIL_RE = re.compile(r"\s*\b(?:change of mailing|update mailing)(?: address)?$", re.I)
+_OWNER_HEADING_RE = re.compile(r"^owner(?: name\s*\d*| of record)?\s*(?:\[.*)?$", re.I | re.S)
+
+
+def clean_value(field: str, value):
+    """The value, or None when it is the page's own wording instead of data.
+    A blank field is honest; "Address Search" as an owner is not."""
+    if value is None or isinstance(value, (int, float)):
+        return value
+    text = _PAGE_TAIL_RE.sub("", _PAGE_LEAD_RE.sub("", str(value).strip())).strip()
+    if text.rstrip(":").strip().lower() in PAGE_WORDS or not re.search(r"\w", text):
+        return None
+    if field == "owner_name" and (_OWNER_HEADING_RE.match(text) or not re.search(r"[A-Za-z]", text)):
+        return None
+    if field == "acreage" and not re.match(r"[\d,]*\.?\d+\s*(?:ac\b|acres?\b|$)", text, re.I):
+        return None                       # a dollar figure or a heading, not a size
+    if field in ("just_value", "assessed_value"):
+        m = re.search(r"\$?\s*(\d[\d,]*(?:\.\d+)?)", text)
+        return float(m.group(1).replace(",", "")) if m else None
+    return text
+
+
+def clean_entry(entry: dict) -> dict:
+    """Drop page wording an earlier run already stored."""
+    bad = False
+    for f in LABELS:
+        if f in entry:
+            value = clean_value(f, entry[f])
+            if value is None:
+                del entry[f]
+                bad = True
+            else:
+                entry[f] = value
+    if bad and entry.get("ok") and not any(
+            k not in ("fetched_at", "ok", "url", "appraiser_error") for k in entry):
+        entry["ok"] = False
+        entry["error"] = "only page wording was saved"   # keeps its place in the refresh order
+    return entry
 
 
 def record_key(r: dict) -> str:
@@ -131,21 +180,17 @@ def parse_appraiser_page(html: str) -> dict:
                 value = _value_after(cell)
                 if value and value.rstrip(":").lower() != text:
                     found[field] = value[:200]
-    # Normalize money fields to floats when they look like dollars.
-    for f in ("just_value", "assessed_value"):
-        if f in found:
-            m = re.search(r"\$?\s*([\d,]+(?:\.\d+)?)", found[f])
-            found[f] = float(m.group(1).replace(",", "")) if m else found.pop(f, None)
-            if found.get(f) is None:
-                found.pop(f, None)
-    return found
+    # Money becomes a number; page wording becomes a blank, never a guess from
+    # further down the page.
+    return clean_entry(found)
 
 
 def load_enrichment(path: str | Path | None = None) -> dict:
     p = Path(path) if path else DEFAULT_OUT
     if p.exists():
         try:
-            return json.loads(p.read_text(encoding="utf-8"))
+            store = json.loads(p.read_text(encoding="utf-8"))
+            return {k: clean_entry(v) for k, v in store.items()}
         except (json.JSONDecodeError, OSError):
             log.warning("enrichment store unreadable, starting fresh: %s", p)
     return {}
@@ -195,7 +240,10 @@ def enrich_records(records: list[dict], counties: list[str] | None = None,
             age = now - datetime.fromisoformat(entry["fetched_at"])
         except (KeyError, ValueError):
             return False
-        return age.days < (refresh_days if entry.get("ok") else fail_retry_days)
+        # Entries emptied by clean_entry wait their normal turn; hundreds of them
+        # coming due on one night would crowd out new listings.
+        waits = entry.get("ok") or entry.get("error") == "only page wording was saved"
+        return age.days < (refresh_days if waits else fail_retry_days)
 
     targets = [r for r in select_targets(records, counties, None)
                if not is_fresh(store.get(record_key(r), {}))]

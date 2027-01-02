@@ -19,7 +19,7 @@ from pathlib import Path
 import yaml
 
 from . import diffing, geocode, judgment
-from .enrich import load_enrichment
+from .enrich import clean_value, load_enrichment
 from .models import et_today_key
 
 log = logging.getLogger(__name__)
@@ -248,6 +248,10 @@ def export_run(run_dir: str | Path, out_dir: str | Path | None = None) -> dict:
                 # carries them (the dashboard computes per-team flags itself).
                 rec.pop("buybox", None)
                 rec.pop("buybox_notes", None)
+                # Nor page wording that an older run saved as data.
+                for f in ("owner_name", "property_use", "mailing_address", "acreage"):
+                    if rec.get(f):
+                        rec[f] = clean_value(f, rec[f]) or ""
                 county_runs.setdefault(rec["county"],
                                        (prior.get("county_runs") or {}).get(rec["county"],
                                                                             prior.get("source_run", "")))
