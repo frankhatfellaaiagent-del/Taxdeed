@@ -2,6 +2,8 @@
 
 Design rules:
 - A county that errors is logged and skipped; the run continues.
+- A site that asks the visitor to agree to something stops the run: nothing is
+  pressed, and the remaining counties keep their last saved listings.
 - Every record passes a taxdeed sanity check; foreclosure-smelling records are
   excluded and written to excluded_foreclosure.json for audit.
 - Output is deterministic: sorted records, stable columns, one CSV + one JSON
@@ -21,6 +23,7 @@ from urllib.parse import urljoin
 from .models import CSV_COLUMNS, AuctionRecord, et_today_key
 from .parsing import looks_like_foreclosure, parse_auction_items, parse_calendar_dates
 from .robots import check_robots
+from .sources import AgreementRequired
 
 log = logging.getLogger(__name__)
 
@@ -178,7 +181,8 @@ def _write_status(out_dir: Path, meta: dict, current: str | None, total: int):
 
 def run_scrape(source, counties: list[dict], out_dir: str | Path, months: int = 2,
                skip_robots: bool = False) -> dict:
-    """Scrape a list of counties sequentially. Never raises for a single county."""
+    """Scrape a list of counties sequentially. Never raises for a single county,
+    but stops early if a site asks the visitor to agree to something."""
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     meta = {
@@ -216,6 +220,11 @@ def run_scrape(source, counties: list[dict], out_dir: str | Path, months: int = 
             all_excluded.extend(result["excluded"])
             log.info("[%s] %d records, %d excluded, %d warnings", slug,
                      len(result["records"]), len(result["excluded"]), len(result["warnings"]))
+        except AgreementRequired as e:
+            centry["status"] = "needs_agreement"
+            centry["error"] = str(e)
+            meta["stopped_for_agreement"] = {"county": slug, "url": e.url, "button": e.label}
+            log.error("[%s] STOPPED: %s. Nothing was pressed; a person has to decide.", slug, e)
         except Exception as e:
             centry["status"] = "error"
             centry["error"] = f"{e.__class__.__name__}: {e}"
@@ -223,6 +232,8 @@ def run_scrape(source, counties: list[dict], out_dir: str | Path, months: int = 
             log.error("[%s] FAILED: %s (county skipped, run continues)", slug, e)
         centry["finished_at"] = _now_iso()
         meta["counties"][slug] = centry
+        if "stopped_for_agreement" in meta:
+            break
         done = len(meta["counties"])
         nxt = counties[done]["slug"] if done < len(counties) else None
         _write_status(out_dir, meta, current=nxt, total=len(counties))

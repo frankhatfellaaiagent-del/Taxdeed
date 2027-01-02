@@ -71,6 +71,22 @@ class FixtureSource:
         pass
 
 
+# Text of every button or link a visitor can see.
+VISIBLE_CONTROLS_JS = """() => [...document.querySelectorAll(
+  'button, a, input[type=button], input[type=submit], [role=button]')]
+  .filter(e => e.offsetWidth && e.offsetHeight && getComputedStyle(e).visibility !== 'hidden')
+  .map(e => (e.value || e.innerText || '').trim()).filter(Boolean)"""
+ASKS_TO_AGREE = re.compile(r"\b(accept|agree)\b", re.I)
+
+
+class AgreementRequired(Exception):
+    """A site asked the visitor to accept something. Only a person can do that."""
+
+    def __init__(self, url: str, label: str):
+        super().__init__(f"{url} asks the visitor to agree before going on (button: {label!r})")
+        self.url, self.label = url, label
+
+
 class LiveSource:
     """Fetches rendered pages with Playwright (RealAuction pages fill auction
     details in with JavaScript, so plain requests is not reliable for them)."""
@@ -139,25 +155,23 @@ class LiveSource:
 
     def home_html(self, county_slug: str, base_url: str) -> str | None:
         html = self._goto(base_url, wait_selector="select")
-        self._dismiss_modals()
+        self._stop_if_asked_to_agree()
         return self._page.content()
 
-    def _dismiss_modals(self):
-        """Best-effort click-through of announcement/terms popups some county
-        skins show before any page content is usable."""
-        for sel in ["button:has-text('Accept')", "button:has-text('I Agree')",
-                    "button:has-text('Agree')", "button:has-text('OK')",
-                    "button:has-text('Continue')", "input[value*='Accept' i]",
-                    "a:has-text('Accept')", ".ui-dialog button"]:
-            try:
-                el = self._page.locator(sel).first
-                if el.count() > 0 and el.is_visible():
-                    el.click(timeout=3000)
-                    log.info("Dismissed a popup via %r", sel)
-                    self._page.wait_for_timeout(500)
-                    return
-            except Exception:
-                continue
+    def _stop_if_asked_to_agree(self):
+        """Stop when a page asks the visitor to accept or agree to something.
+
+        Agreeing to a site's terms is the owner's decision, so the refresh never
+        presses these buttons. Plain announcements are left on screen: the
+        listings are in the page underneath them either way."""
+        try:
+            labels = self._page.evaluate(VISIBLE_CONTROLS_JS)
+        except Exception as e:
+            log.warning("Could not check %s for an agreement prompt: %s", self._page.url, e)
+            return
+        for label in labels:
+            if ASKS_TO_AGREE.search(label):
+                raise AgreementRequired(self._page.url, " ".join(label.split())[:80])
 
     def _looks_like_404(self) -> bool:
         try:
@@ -189,7 +203,9 @@ class LiveSource:
         # is where announcement popups appear.
         try:
             self._goto(base_url)
-            self._dismiss_modals()
+            self._stop_if_asked_to_agree()
+        except AgreementRequired:
+            raise
         except Exception as e:
             log.warning("[%s] could not preload home page: %s", county_slug, e)
         url = self._app_url(base_url, "zaction=USER&zmethod=CALENDAR")
@@ -200,7 +216,7 @@ class LiveSource:
                 self._page.wait_for_selector("[dayid], .CALBOX, .CALDAYBOX", timeout=15000)
             except Exception:
                 log.warning("Calendar day cells never appeared on %s", url)
-        self._dismiss_modals()
+        self._stop_if_asked_to_agree()
         pages = [self._page.content()]
 
         # Month stepping: the calendar is server-rendered, so request each

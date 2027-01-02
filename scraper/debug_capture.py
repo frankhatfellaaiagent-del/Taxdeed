@@ -136,7 +136,7 @@ def capture(url: str, out_dir: str | Path):
                 src._page.wait_for_selector("[dayid], .CALBOX, .CALDAYBOX", timeout=15000)
             except Exception:
                 pass
-        src._dismiss_modals()
+        src._stop_if_asked_to_agree()
         html = src._page.content()
         (out / "calendar.html").write_text(html, encoding="utf-8")
         src._page.screenshot(path=str(out / "calendar.png"), full_page=True)
