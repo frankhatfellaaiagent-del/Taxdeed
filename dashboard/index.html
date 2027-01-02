@@ -2623,6 +2623,7 @@ const REPORTALL = {
   minZoom: 14,                    // parcels typically only render above this zoom
   attribution: "Parcels &copy; ReportAll USA",
 };
+let _lotPin = null;   // the address pin, until the lot lines replace it
 let _parcelMap = null, _detailSat = true;   // parcel map basemap: satellite by default
 // A WKT POLYGON / MULTIPOLYGON (lng-lat order, as ReportAll returns it) ->
 // Leaflet ring arrays ([lat,lng]). Returns [] on anything it can't parse, so a
@@ -2717,8 +2718,8 @@ function showLotLines(p) {
   if (S.screen !== "detail" || S.selId !== p.id) return;
   const typing = /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || "");
   const msg = document.getElementById("lc-msg");
-  if (document.getElementById("parcelmap") && (msg || typing)) {
-    initParcelMap(p);
+  if (document.getElementById("parcelmap") && _parcelMap && (msg || typing)) {
+    drawLot(_parcelMap, p);
     const btn = document.getElementById("run-landcheck");
     if (msg && btn && !btn.disabled) msg.innerHTML = lcIntro(p);
   } else if (!typing) renderDetail();
@@ -2963,7 +2964,7 @@ function initParcelMap(p) {
   if (!window.L || p.lat == null || p.lng == null) return;
   const el = document.getElementById("parcelmap");
   if (!el) return;
-  if (_parcelMap) { try { _parcelMap.remove(); } catch (e) {} _parcelMap = null; }
+  if (_parcelMap) { try { _parcelMap.stop(); _parcelMap.remove(); } catch (e) {} _parcelMap = null; _lotPin = null; }
   el.classList.toggle("map-glow", !_detailSat);   // dark-theme tint on street tiles only
   const map = L.map(el, { zoomControl: false, scrollWheelZoom: false, attributionControl: true }).setView([p.lat, p.lng], 17);
   _parcelMap = map;
@@ -2975,8 +2976,14 @@ function initParcelMap(p) {
       minZoom: REPORTALL.minZoom, maxZoom: 20, opacity: 1, attribution: REPORTALL.attribution,
     }).addTo(map);
   }
-  // The real lot lines: outline the parcel boundary in gold and frame the map to
-  // it, with a centered acreage label — so the card shows the exact parcel.
+  drawLot(map, p);
+  // The container is laid out after innerHTML; let Leaflet re-measure it.
+  setTimeout(() => { try { map.invalidateSize(); } catch (e) {} }, 60);
+}
+// The real lot lines: outline the parcel boundary in gold and frame the map to
+// it, with a centered acreage label — so the card shows the exact parcel.
+function drawLot(map, p) {
+  if (_lotPin) { _lotPin.remove(); _lotPin = null; }
   const rings = wktToLatLngs(p.geometry);
   if (rings.length) {
     const poly = L.polygon(rings, {
@@ -2984,13 +2991,11 @@ function initParcelMap(p) {
       attribution: p.lotLines === "state" ? "Lot lines: county property appraisers, FL Dept. of Revenue" : "",
     }).addTo(map);
     if (p.acreage) poly.bindTooltip(esc(p.acreage) + " ac", { permanent: true, direction: "center", className: "ac" });
-    try { map.fitBounds(poly.getBounds(), { padding: [26, 26], maxZoom: 18 }); } catch (e) {}
+    try { map.fitBounds(poly.getBounds(), { padding: [26, 26], maxZoom: 18, animate: false }); } catch (e) {}
   } else {
-    L.circleMarker([p.lat, p.lng], { radius: 7, color: "#fff", weight: 2, fillColor: "#c6a147", fillOpacity: 1 })
+    _lotPin = L.circleMarker([p.lat, p.lng], { radius: 7, color: "#fff", weight: 2, fillColor: "#c6a147", fillOpacity: 1 })
       .addTo(map).bindPopup("Parcel " + p.parcel);
   }
-  // The container is laid out after innerHTML; let Leaflet re-measure it.
-  setTimeout(() => { try { map.invalidateSize(); } catch (e) {} }, 60);
 }
 
 function renderDetail() {
@@ -3071,7 +3076,7 @@ function renderDetail() {
       <div style="display:flex;flex-direction:column;gap:26px;min-width:0">
         <div style="position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)">
           ${ll
-            ? `<div id="parcelmap" style="height:400px"></div>
+            ? `<div id="parcelmap" style="height:400px;isolation:isolate"></div>
                <div style="position:absolute;top:12px;right:12px;z-index:5;display:inline-flex;border-radius:999px;overflow:hidden;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)">
                  <button class="seg3 ${!_detailSat ? "on" : ""}" data-detmap="map" style="padding:7px 16px">Map</button>
                  <button class="seg3 ${_detailSat ? "on" : ""}" data-detmap="sat" style="padding:7px 16px">Satellite</button>
