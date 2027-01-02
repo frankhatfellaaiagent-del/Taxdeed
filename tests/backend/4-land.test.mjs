@@ -15,8 +15,6 @@ after(async () => { await browser?.close(); await server?.close(); });
 const box = (lng, lat, d = 0.0004) => `POLYGON((${[[-d, -d], [d, -d], [d, d], [-d, d], [-d, -d]].map(([x, y]) => `${lng + x} ${lat + y}`).join(", ")}))`;
 test("the real maps answer the app", async () => {
   const page = await openApp(browser);
-  page.on("response", async (r) => { if (/wetlands/i.test(r.url())) console.log("wetlands", r.status(), r.headers()["access-control-allow-origin"], (await r.text().catch((e) => e.message)).slice(0, 200)); });
-  page.on("requestfailed", (r) => { if (/\.gov\//.test(r.url())) console.log("failed", new URL(r.url()).host, r.failure()?.errorText); });
   const look = (p) => page.evaluate((p) => lcRun(p), p);
   const town = await look({ geometry: box(-81.3792, 28.5383) }), lake = await look({ geometry: box(-80.8, 26.95) });
   console.log(JSON.stringify(town.reasons), JSON.stringify(lake.reasons));
@@ -29,8 +27,19 @@ test("the real maps answer the app", async () => {
   assert.equal(town.access.status, "frontage"); assert.equal(lake.access.status, "landlocked");
   assert(spots.every((s) => s[3]), "an address-only parcel got a road answer");
   assert(spots.filter((s) => s[2] !== "unknown").length >= 11, "the flood map did not answer");
-  assert(spots.filter((s) => s[1] !== "unknown").length >= 11, "the wetlands map did not answer");
   assert.deepEqual(page.problems, []);
+});
+
+// The wetlands service turns away browsers that call themselves HeadlessChrome,
+// which this one honestly does, so ask it directly: same query, the live site's origin.
+test("the wetlands map answers the app's query and lets taxdeed.app read it", async () => {
+  const page = await openApp(browser), asked = [];
+  page.on("request", (r) => { if (/wetlandsmapservice/.test(r.url())) asked.push(r.url()); });
+  await page.evaluate((p) => lcRun(p), { geometry: box(-80.8, 26.95) });
+  const r = await fetch(asked[0], { headers: { Origin: "https://taxdeed.app" } });
+  assert.equal(r.status, 200); assert.match(r.headers.get("access-control-allow-origin"), /^(\*|https:\/\/taxdeed\.app)$/);
+  const types = (await r.json()).features.map((f) => f.attributes.WETLAND_TYPE ?? f.attributes["Wetlands.WETLAND_TYPE"]);
+  assert(types.includes("Lake"), JSON.stringify(types));
 });
 
 test("a subscriber presses Run land check and reads the answer", async () => {

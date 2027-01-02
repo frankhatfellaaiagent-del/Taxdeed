@@ -37,13 +37,12 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 
 # USFWS National Wetlands Inventory — layer 0 is the wetlands polygons. The
-# official public REST host is fwspublicservices.wim.usgs.gov; fwsprimary is a
-# mirror. (www.fws.gov/wetlands/... is the public website behind a WAF, not an
+# official public REST host is fwspublicservices.wim.usgs.gov; its old
+# mirror is gone. (www.fws.gov/wetlands/... is the public website behind a WAF, not an
 # API — it 403s scripted queries — so it's deliberately not in this list.) Try
 # each in order and use whichever answers (logged, so we can pin the winner).
 NWI_URLS = [
     "https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0/query",
-    "https://fwsprimary.wim.usgs.gov/server/rest/services/Wetlands/MapServer/0/query",
 ]
 # FEMA National Flood Hazard Layer — layer 28 is the flood hazard zones.
 FEMA_URL = "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query"

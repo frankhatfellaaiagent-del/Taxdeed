@@ -2666,11 +2666,10 @@ const LC_SFHA = new Set(["A", "AE", "AH", "AO", "AR", "A99", "V", "VE"]);
 // purpose: touching one is not a way in. S1740 is a private ranch or service road.
 const LC_ROADS = new Set(["S1200", "S1400", "S1640", "S1730"]);
 const LC_PRIVATE_ROADS = new Set(["S1740"]);
-// Official public NWI REST host first, mirror second. (www.fws.gov/wetlands/...
+// Official public NWI REST host (its old mirror is gone). (www.fws.gov/wetlands/...
 // is the website behind a WAF, not an API — it 403s — so it's not listed.)
 const NWI_Q = [
   "https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0/query",
-  "https://fwsprimary.wim.usgs.gov/server/rest/services/Wetlands/MapServer/0/query",
 ];
 const FEMA_Q = "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query";
 // US Census Bureau road centerlines: a US government work, so free for a paid app.
