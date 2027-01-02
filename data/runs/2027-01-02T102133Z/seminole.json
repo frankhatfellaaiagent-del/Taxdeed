@@ -1,0 +1,32 @@
+[
+  {
+    "county": "seminole",
+    "sale_date": "02/11/2027",
+    "sale_time": "",
+    "auction_type": "TAXDEED",
+    "case_number": "20260123/2024-006421",
+    "certificate_number": "2024-006421",
+    "parcel_id": "36-19-30-514-0000-0080",
+    "owner_name": "",
+    "property_address": "1610 WILLIAM CLARK AVE, SANFORD, FL- 32771",
+    "property_use": "",
+    "acreage": "",
+    "opening_bid": 9469.27,
+    "assessed_value": null,
+    "auction_status": "Canceled per County",
+    "auction_url": "https://www.seminole.realtaxdeed.com/index.cfm?zaction=auction&zmethod=details&AID=1532128&bypassPage=1",
+    "appraiser_url": "https://www.scpafl.org/search/parcels/details?PID=36-19-30-514-0000-0080",
+    "clerk_case_url": "",
+    "source_host": "www.seminole.realtaxdeed.com",
+    "scraped_at": "2027-01-02T10:54:08+00:00",
+    "raw_fields": {
+      "auction type": "TAXDEED",
+      "case": "20260123/2024-006421",
+      "certificate": "2024-006421",
+      "opening bid": "$9,469.27",
+      "parcel id": "36-19-30-514-0000-0080",
+      "property address": "1610 WILLIAM CLARK AVE",
+      "(cont:property_address)": "SANFORD, FL- 32771"
+    }
+  }
+]
