@@ -1,0 +1,70 @@
+name: Stripe sandbox test (test money only)
+
+# Runs the real billing code against Stripe's own sandbox, on a throwaway local
+# Supabase. Does nothing until the owner adds a repository secret named
+# STRIPE_SANDBOX_KEY (the sandbox's sk_test_ key), and refuses a live key. Never
+# contacts the live project. GitHub doesn't give secrets to pull requests from forks.
+
+on:
+  pull_request:
+    paths: ["supabase/functions/**", "supabase/migrations/**", "tests/backend/5-stripe-sandbox.test.mjs", ".github/workflows/stripe-sandbox.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: stripe-sandbox
+  cancel-in-progress: false
+
+jobs:
+  stripe-sandbox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      STRIPE_SANDBOX_KEY: ${{ secrets.STRIPE_SANDBOX_KEY }}
+    steps:
+      - name: Is there a sandbox key?
+        id: key
+        run: |
+          case "$STRIPE_SANDBOX_KEY" in
+            "") echo "::notice::No STRIPE_SANDBOX_KEY yet, so nothing was tested against Stripe."; echo "go=no" >> "$GITHUB_OUTPUT";;
+            sk_test_*|rk_test_*) echo "go=yes" >> "$GITHUB_OUTPUT";;
+            *) echo "::error::STRIPE_SANDBOX_KEY is not a sandbox key. Remove it and add the one that starts with sk_test_."; exit 1;;
+          esac
+      - uses: actions/checkout@v4
+        if: steps.key.outputs.go == 'yes'
+      - uses: actions/setup-node@v4
+        if: steps.key.outputs.go == 'yes'
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: tests/backend/package-lock.json
+      - name: Start Supabase, the functions, and Stripe's webhook forwarding
+        if: steps.key.outputs.go == 'yes'
+        working-directory: tests/backend
+        run: |
+          npm ci
+          sudo sysctl -w net.ipv4.ip_local_reserved_ports=54320-54329
+          secret=$(docker run --rm -e STRIPE_API_KEY="$STRIPE_SANDBOX_KEY" stripe/stripe-cli:latest listen --print-secret | tr -d '\r' | tail -1)
+          case "$secret" in whsec_*) echo "::add-mask::$secret";; *) echo "no signing secret from Stripe"; exit 1;; esac
+          printf 'STRIPE_SECRET_KEY=%s\nSTRIPE_WEBHOOK_SECRET=%s\n' "$STRIPE_SANDBOX_KEY" "$secret" > ../../supabase/functions/.env
+          npx supabase start --workdir ../.. -x studio,storage-api,imgproxy,logflare,vector,postgres-meta,supavisor,mailpit > /dev/null
+          for i in $(seq 30); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:54321/functions/v1/billing -d '{}' || true)
+            [ "$code" = 401 ] && break; sleep 2
+          done
+          [ "$code" = 401 ] || { echo "last answer: $code"; exit 1; }
+          docker run -d --name stripe-listen --network host -e STRIPE_API_KEY="$STRIPE_SANDBOX_KEY" stripe/stripe-cli:latest listen \
+            --events checkout.session.completed,customer.subscription.created,customer.subscription.updated,customer.subscription.deleted \
+            --forward-to http://127.0.0.1:54321/functions/v1/stripe-webhook
+          for i in $(seq 30); do docker logs stripe-listen 2>&1 | grep -q Ready && break; sleep 1; done
+      - name: Subscribe, decline, cancel
+        if: steps.key.outputs.go == 'yes'
+        working-directory: tests/backend
+        run: node --test --test-timeout=300000 --test-reporter=spec 5-stripe-sandbox.test.mjs
+      - name: What Stripe sent and what the functions said
+        if: always() && steps.key.outputs.go == 'yes'
+        run: |
+          docker logs --tail 60 stripe-listen 2>&1 | sed -E 's/whsec_[A-Za-z0-9]+/whsec_hidden/g' || true
+          docker logs --tail 60 supabase_edge_runtime_taxdeed-local 2>&1 | grep -v '^$' || true

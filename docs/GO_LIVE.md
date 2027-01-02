@@ -21,7 +21,11 @@ Do the steps in this order; each one is safe with whatever came before it.
    new `rev` column.
 4. **Functions.** Deploy `billing`, `stripe-webhook` and `analyze-property`, all
    with JWT verification off (each checks its caller itself).
-5. **Secrets and webhook.** In Stripe, add a webhook endpoint for
+   Before this, add the sandbox's `sk_test_` key as the GitHub repository secret
+   `STRIPE_SANDBOX_KEY` and run "Stripe sandbox test": the real functions against real
+   Stripe with test money.
+5. **Secrets and webhook.** In Stripe, add a webhook endpoint (payload format
+   **Snapshot**, not Thin) for
    `https://refjpdposfqlihsfbrri.supabase.co/functions/v1/stripe-webhook` with the events
    `checkout.session.completed`, `customer.subscription.created`, `.updated` and
    `.deleted`. In Supabase, under Edge Functions > Secrets, set
@@ -70,5 +74,7 @@ the very same field at the same moment, the later save wins.
   the checkout page (amount, renewal wording), the portal configuration and session,
   a paid start, an automatic $297 renewal, a declined first payment (`incomplete`), a declined renewal
   (`past_due`), cancel at period end, and the end (`canceled`). Every status and
-  field matches what the code reads. Not yet run there: the two functions themselves
-  and a card typed on the hosted page, which need the keys from step 5.
+  field matches what the code reads.
+- `stripe-sandbox.yml`: the two functions against that sandbox, with webhooks Stripe
+  sends itself. Waits for the `STRIPE_SANDBOX_KEY` secret. A card typed on Stripe's
+  page is the one step left for a person.
