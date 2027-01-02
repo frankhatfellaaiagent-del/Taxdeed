@@ -2370,6 +2370,7 @@ const REPORTALL = {
   minZoom: 14,                    // parcels typically only render above this zoom
   attribution: "Parcels &copy; ReportAll USA",
 };
+let _lotPin = null;   // the address pin, until the lot lines replace it
 let _parcelMap = null, _detailSat = true;   // parcel map basemap: satellite by default
 // A WKT POLYGON / MULTIPOLYGON (lng-lat order, as ReportAll returns it) ->
 // Leaflet ring arrays ([lat,lng]). Returns [] on anything it can't parse, so a
@@ -2394,73 +2395,213 @@ function wktToLatLngs(wkt) {
   return rings;
 }
 
+// ---------- lot lines (State of Florida parcel map, looked up when a parcel opens) ----------
+// The feed has no lot outlines. Florida publishes every county's, compiled by the
+// Department of Revenue from the county property appraisers, free to use. Found
+// by parcel number, so a match is this parcel and not a neighbor; no match means
+// no outline, never a guess.
+const LOTS_Q = "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query";
+// The state numbers the counties 11 to 77 in this order (Miami-Dade files under "Dade").
+const LOT_COUNTIES = ("alachua baker bay bradford brevard broward calhoun charlotte citrus clay collier columbia miamidade desoto dixie "
+  + "duval escambia flagler franklin gadsden gilchrist glades gulf hamilton hardee hendry hernando highlands hillsborough holmes "
+  + "indianriver jackson jefferson lafayette lake lee leon levy liberty madison manatee marion martin monroe nassau okaloosa "
+  + "okeechobee orange osceola palmbeach pasco pinellas polk putnam stjohns stlucie santarosa sarasota seminole sumter suwannee "
+  + "taylor union volusia wakulla walton washington").split(" ");
+// These auctions list the appraiser's account number, which the state keeps in a
+// second column that is too slow to search without knowing roughly where to look.
+const LOT_BY_ACCOUNT = new Set(["brevard", "citrus", "hernando", "hillsborough"]);
+const lotCounty = (p) => String(p.county || "").toLowerCase().replace(/[^a-z]/g, "");
+// The ways the state may have written this parcel number.
+function lotIds(p) {
+  const raw = String(p.parcel || "").trim(), bare = raw.replace(/[^A-Za-z0-9]/g, ""), county = lotCounty(p);
+  const cut = (sep, ...sizes) => { let i = 0; return sizes.map((n) => bare.slice(i, i += n)).join(sep); };
+  const ids = [raw, bare, raw.replace(/-/g, " "), raw.replace(/ /g, "")];
+  if (county === "duval") ids.push(bare + "R");
+  if (county === "clay" && bare.length === 17) ids.push(cut("-", 2, 2, 2, 6, 3, 2));
+  if (county === "flagler" && bare.length === 19) ids.push(cut("-", 2, 2, 2, 4, 5, 4));
+  if (county === "lake" && bare.length === 18) ids.push(cut("-", 2, 2, 2, 4, 3, 5));
+  if (county === "leon" && bare.length === 11) ids.push(bare.slice(0, 6) + "  " + bare.slice(6));
+  if (county === "pinellas") { const t = raw.split("-"); if (t.length === 6) ids.push([t[2], t[1], t[0], ...t.slice(3)].join(" ")); }
+  // Lehigh Acres: the state adds the quarter section (L1 to L4) and drops two zeros.
+  const lehigh = county === "lee" && /^(\d{6})(\d{2})00(\d{3})(\w{4})$/.exec(bare);
+  if (lehigh) for (const n of [1, 2, 3, 4]) ids.push(`${lehigh[1]}L${n}${lehigh[2]}${lehigh[3]}${lehigh[4]}`);
+  return [...new Set(ids)].filter(Boolean);
+}
+async function lotQuery(where, extra = "") {
+  const r = await fetch(`${LOTS_Q}?f=json&where=${encodeURIComponent(where)}&outFields=PARCEL_ID&returnGeometry=true&outSR=4326&geometryPrecision=6${extra}`);
+  if (!r.ok) throw new Error("lots " + r.status);
+  const j = await r.json();
+  if (j.error || !Array.isArray(j.features)) throw new Error("lots error");
+  return j.features.filter((f) => f.geometry && (f.geometry.rings || []).length);
+}
+async function lotFind(p) {
+  const no = LOT_COUNTIES.indexOf(lotCounty(p)) + 11;
+  if (no < 11 || !p.parcel) return null;
+  const q = (v) => "'" + String(v).replace(/'/g, "''") + "'", placed = p.lat != null && p.lng != null;
+  let hits = [];
+  if (!LOT_BY_ACCOUNT.has(lotCounty(p))) hits = await lotQuery(`CO_NO=${no} AND PARCEL_ID IN (${lotIds(p).map(q).join(",")})`);
+  else if (placed) hits = await lotQuery(`CO_NO=${no} AND ALT_KEY=${q(p.parcel)}`, "&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects"
+    + "&geometry=" + [p.lng - 0.006, p.lat - 0.006, p.lng + 0.006, p.lat + 0.006].join(","));
+  // Two different parcels answering to one number is not an answer.
+  if (!hits.length || new Set(hits.map((f) => f.attributes.PARCEL_ID)).size > 1) return null;
+  const rings = hits.flatMap((f) => f.geometry.rings).filter((r) => r.length > 3);
+  // An outline miles from the street address is somebody else's.
+  if (!rings.length || (placed && Math.min(...rings.map((r) => lcLineGap([[p.lng, p.lat]], r))) > 3000)) return null;
+  return "MULTIPOLYGON(" + rings.map((r) => "((" + r.map((c) => c[0] + " " + c[1]).join(", ") + "))").join(", ") + ")";
+}
+const LOT_ASKED = {};   // one lookup per parcel; a failed one may be tried again
+function lotLines(p) {
+  if (p.geometry) return Promise.resolve(true);
+  return LOT_ASKED[p.id] = LOT_ASKED[p.id] || lotFind(p).then((wkt) => {
+    if (!wkt) return false;
+    p.geometry = wkt; p.lotLines = "state";
+    const at = parcelLatLng({ geometry: wkt });
+    if (at) [p.lat, p.lng] = at;      // the lot itself, not the curb in front of it
+    return true;
+  }).catch(() => { delete LOT_ASKED[p.id]; return false; });
+}
+// Draw them into the open page without disturbing someone who is typing a note.
+function showLotLines(p) {
+  if (S.screen !== "detail" || S.selId !== p.id) return;
+  const typing = /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || "");
+  const msg = document.getElementById("lc-msg");
+  if (document.getElementById("parcelmap") && _parcelMap && (msg || typing)) {
+    drawLot(_parcelMap, p);
+    const btn = document.getElementById("run-landcheck");
+    if (msg && btn && !btn.disabled) msg.innerHTML = lcIntro(p);
+  } else if (!typing) renderDetail();
+}
+const lcIntro = (p) => p.geometry
+  ? "Check the dirt &mdash; is it wet, in a flood zone, or landlocked? Runs live on the public wetlands, flood and road maps."
+  : "Check the dirt &mdash; is it wet or in a flood zone? Runs live on the public wetlands and flood maps.";
+
 // ---------- on-demand land check (free public GIS, runs in the browser) ----------
 // The "dirt" research MADD asked for, run only when someone clicks: is the
 // parcel wet (USFWS National Wetlands Inventory), in a FEMA flood zone, or
-// landlocked (nearest OSM public road)? No key, no server, nothing pulled until
+// landlocked (nearest mapped road, US Census Bureau)? No key, no server, nothing pulled until
 // asked; the result is cached per parcel in this browser (and a feed-side bulk
 // pass can pre-fill it). Every call is guarded — a source that doesn't answer
 // is "unknown", never an error.
 const LC_MEM = {};
+// A location looked up from a street address sits beside that street by
+// definition, so it can't show whether the lot has road access. Results saved
+// before this was understood are corrected when they are read back.
+const LC_ROAD_NOT_CHECKED = "Access: not checked. We only have a street address for this parcel, not its lot lines, so look at the satellite map";
+function lcNoRoadGuess(r) {
+  if (!r || r.from !== "centroid" || (r.access && r.access.by_address)) return r;
+  const flagged = (r.wetland || {}).status === "wetland" || (r.flood || {}).status === "sfha";
+  const read = [r.wetland, r.flood].filter((d) => d && d.status !== "unknown").length;
+  return { ...r, access: { status: "unknown", by_address: true }, verdict: !read ? "unknown" : flagged || read < 2 ? "review" : "clear",
+           reasons: [...(r.reasons || []).filter((x) => !/^Access:/.test(x)), LC_ROAD_NOT_CHECKED] };
+}
 function landCheckCached(p) {
-  if (LC_MEM[p.id]) return LC_MEM[p.id];
-  try { const s = localStorage.getItem("tdd_lc_" + p.id); if (s) return (LC_MEM[p.id] = JSON.parse(s)); } catch (e) {}
-  return p.landCheck || null;
+  let r = LC_MEM[p.id];
+  if (!r) try { const s = localStorage.getItem("tdd_lc_" + p.id); if (s) r = LC_MEM[p.id] = lcNoRoadGuess(JSON.parse(s)); } catch (e) {}
+  r = r || lcNoRoadGuess(p.landCheck) || null;
+  return r && r.from === "centroid" && p.geometry ? null : r;   // lot lines arrived since: worth running again
 }
 const LC_SFHA = new Set(["A", "AE", "AH", "AO", "AR", "A99", "V", "VE"]);
-const LC_ROADS = new Set(["motorway", "trunk", "primary", "secondary", "tertiary",
-                          "unclassified", "residential", "living_street", "service"]);
-// Official public NWI REST host first, mirror second. (www.fws.gov/wetlands/...
+// Census road classes (MTFCC) a lot can be reached from: state and county roads,
+// local streets, frontage roads, alleys. Interstates and ramps are left out on
+// purpose: touching one is not a way in. S1740 is a private ranch or service road.
+const LC_ROADS = new Set(["S1200", "S1400", "S1640", "S1730"]);
+const LC_PRIVATE_ROADS = new Set(["S1740"]);
+// Official public NWI REST host (its old mirror is gone). (www.fws.gov/wetlands/...
 // is the website behind a WAF, not an API — it 403s — so it's not listed.)
 const NWI_Q = [
   "https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0/query",
-  "https://fwsprimary.wim.usgs.gov/server/rest/services/Wetlands/MapServer/0/query",
 ];
 const FEMA_Q = "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query";
-const OVERPASS_MIRRORS = ["https://overpass-api.de/api/interpreter",
-                          "https://overpass.kumi.systems/api/interpreter"];
-async function lcOverpass(q) {
-  for (const url of OVERPASS_MIRRORS) {
-    try { const r = await fetch(url + "?data=" + encodeURIComponent(q)); if (r.ok) return await r.json(); } catch (e) {}
-  }
-  throw new Error("overpass unreachable");
-}
+// US Census Bureau road centerlines: a US government work, so free for a paid app.
+// Layer 1 is secondary roads, layer 2 local roads (and their private/trail classes).
+const ROADS_Q = [1, 2].map((n) => `https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation_LargeScale/MapServer/${n}/query`);
 function lcAttr(a, name) {   // read a field by bare name, tolerating a layer-qualified key (Wetlands.WETLAND_TYPE)
   if (a[name] != null) return a[name];
   for (const k in a) if (k.split(".").pop() === name) return a[k];
   return null;
 }
-function lcHaversine(a, b) {   // a,b = [lng,lat]
-  const R = 6371000, r = Math.PI / 180;
-  const dLat = (b[1] - a[1]) * r, dLng = (b[0] - a[0]) * r;
-  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.sin(dLng / 2) ** 2;
-  return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
+// Shortest distance in metres between two lines, each a list of [lng,lat]. Works
+// on whole segments, not just corner points: a straight country road can run
+// half a mile between two points.
+function lcLineGap(a, b) {
+  const lat0 = a[0][1] * Math.PI / 180, kx = 111320 * Math.cos(lat0), ky = 110940;
+  const xy = (q) => [(q[0] - a[0][0]) * kx, (q[1] - a[0][1]) * ky];
+  const A = a.map(xy), B = b.map(xy);
+  const toSeg = (p, u, v) => {
+    const dx = v[0] - u[0], dy = v[1] - u[1], len = dx * dx + dy * dy;
+    const t = len ? Math.max(0, Math.min(1, ((p[0] - u[0]) * dx + (p[1] - u[1]) * dy) / len)) : 0;
+    return Math.hypot(p[0] - u[0] - t * dx, p[1] - u[1] - t * dy);
+  };
+  const side = (u, v, p) => Math.sign((v[0] - u[0]) * (p[1] - u[1]) - (v[1] - u[1]) * (p[0] - u[0]));
+  let best = Infinity;
+  for (let i = 0; i < Math.max(1, A.length - 1); i++) for (let j = 0; j < Math.max(1, B.length - 1); j++) {
+    const p = A[i], q = A[i + 1] || p, u = B[j], v = B[j + 1] || u;
+    if (side(p, q, u) * side(p, q, v) < 0 && side(u, v, p) * side(u, v, q) < 0) return 0;
+    best = Math.min(best, toSeg(p, u, v), toSeg(q, u, v), toSeg(u, p, q), toSeg(v, p, q));
+  }
+  return best;
+}
+// Only for a real lot outline. A location looked up from a street address is placed
+// beside that street by definition, so it would "have road access" every time.
+// roads: ArcGIS features ({attributes, geometry:{paths}}); g: what lcGeom returned.
+function lcAccess(roads, g) {
+  const nearest = (classes, rings) => {
+    let d = Infinity;
+    for (const f of roads) if (classes.has(lcAttr(f.attributes || {}, "MTFCC")))
+      for (const path of (f.geometry && f.geometry.paths) || []) if (path.length)
+        for (const ring of rings) d = Math.min(d, lcLineGap(path, ring));
+    return d;
+  };
+  const m = (d) => Number.isFinite(d) ? Math.round(d) : null;
+  const edge = nearest(LC_ROADS, g.rings), nearest_road_m = m(edge);
+  if (edge <= 35) return { status: "frontage", nearest_road_m };
+  if (edge < 150) return { status: "verify", nearest_road_m };
+  if (nearest(LC_PRIVATE_ROADS, g.rings) <= 35) return { status: "verify", nearest_road_m, private_road: true };
+  return { status: "landlocked", nearest_road_m };
 }
 function lcGeom(p) {
-  const pts = [];   // [lng,lat]
-  const rings = p.geometry ? wktToLatLngs(p.geometry) : [];
-  for (const ring of rings) for (const [lat, lng] of ring) pts.push([lng, lat]);
-  const fromBoundary = pts.length > 0;
-  if (!pts.length && p.lat != null && p.lng != null) {
+  let rings = (p.geometry ? wktToLatLngs(p.geometry) : []).map((ring) => ring.map(([lat, lng]) => [lng, lat]));
+  const fromBoundary = rings.length > 0;
+  if (!fromBoundary && p.lat != null && p.lng != null) {
     const d = 0.0009;
-    pts.push([p.lng - d, p.lat - d], [p.lng + d, p.lat - d], [p.lng + d, p.lat + d], [p.lng - d, p.lat + d]);
+    rings = [[[p.lng - d, p.lat - d], [p.lng + d, p.lat - d], [p.lng + d, p.lat + d], [p.lng - d, p.lat + d]]];
   }
+  const pts = rings.flat();   // [lng,lat]
   if (!pts.length) return null;
+  for (const ring of rings) ring.push(ring[0]);   // close the outline so its last side counts
   const xs = pts.map((q) => q[0]), ys = pts.map((q) => q[1]);
   return {
     bbox: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)],
     cen: [xs.reduce((a, b) => a + b, 0) / xs.length, ys.reduce((a, b) => a + b, 0) / ys.length],
-    boundary: pts, from: fromBoundary ? "boundary" : "centroid",
+    rings, from: fromBoundary ? "boundary" : "centroid",
   };
 }
-async function lcArcgis(url, bbox, outFields) {
-  const q = `${url}?f=json&geometry=${bbox.join(",")}&geometryType=esriGeometryEnvelope`
-    + `&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=${encodeURIComponent(outFields)}&returnGeometry=false`;
-  const r = await fetch(q);
+// What the map shows on the lot itself, or inside the box around an address.
+async function lcArcgis(url, g, outFields) {
+  const lot = g.from === "boundary";
+  const body = new URLSearchParams({ f: "json", inSR: "4326", spatialRel: "esriSpatialRelIntersects", outFields, returnGeometry: "false",
+    geometryType: lot ? "esriGeometryPolygon" : "esriGeometryEnvelope",
+    geometry: lot ? JSON.stringify({ rings: g.rings, spatialReference: { wkid: 4326 } }) : g.bbox.join(",") });
+  const r = await (lot ? fetch(url, { method: "POST", body }) : fetch(url + "?" + body));
   if (!r.ok) throw new Error("gis " + r.status);
   const j = await r.json();
   if (j.error) throw new Error("gis error");
   return (j.features || []).map((f) => f.attributes || {});
+}
+// Every mapped road within reach of the parcel. Throws unless all layers answer:
+// half a road map would call a lot landlocked when it isn't.
+async function lcRoadsNear(g) {
+  const pad = 400, dy = pad / 110940, dx = pad / (111320 * Math.cos(g.cen[1] * Math.PI / 180));
+  const box = [g.bbox[0] - dx, g.bbox[1] - dy, g.bbox[2] + dx, g.bbox[3] + dy].join(",");
+  const layers = await Promise.all(ROADS_Q.map(async (url) => {
+    const r = await fetch(`${url}?f=json&geometry=${box}&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326`
+      + "&spatialRel=esriSpatialRelIntersects&outFields=MTFCC&returnGeometry=true");
+    if (!r.ok) throw new Error("roads " + r.status);
+    const j = await r.json();
+    if (j.error || !Array.isArray(j.features) || j.exceededTransferLimit) throw new Error("roads error");
+    return j.features;
+  }));
+  return layers.flat();
 }
 async function lcArcgisPoint(url, cen, outFields) {   // cen = [lng,lat]
   const geom = encodeURIComponent(JSON.stringify({ x: cen[0], y: cen[1], spatialReference: { wkid: 4326 } }));
@@ -2473,6 +2614,7 @@ async function lcArcgisPoint(url, cen, outFields) {   // cen = [lng,lat]
   return (j.features || []).map((f) => f.attributes || {});
 }
 async function lcRun(p) {
+  await lotLines(p);
   const g = lcGeom(p);
   if (!g) return { verdict: "unknown", reasons: ["No parcel location to check"],
                    wetland: { status: "unknown" }, flood: { status: "unknown" }, access: { status: "unknown" } };
@@ -2483,7 +2625,7 @@ async function lcRun(p) {
     // with the layer name (Wetlands.WETLAND_TYPE), so naming a bare field draws a
     // 400. Envelope first (full parcel extent); centroid point as a fallback on
     // the same host in case the envelope is rejected or times out.
-    try { f = await lcArcgis(nwi, g.bbox, "*"); }
+    try { f = await lcArcgis(nwi, g, "*"); }
     catch (e) { try { f = await lcArcgisPoint(nwi, g.cen, "*"); } catch (e2) {} }
     if (f) {
       wet = f.length ? { status: "wetland", types: [...new Set(f.map((a) => (lcAttr(a, "WETLAND_TYPE") || "").trim()).filter(Boolean))] } : { status: "none" };
@@ -2491,49 +2633,40 @@ async function lcRun(p) {
     }
   }
   try {
-    const f = await lcArcgis(FEMA_Q, g.bbox, "FLD_ZONE");
+    const f = await lcArcgis(FEMA_Q, g, "FLD_ZONE");
     const zones = [...new Set(f.map((a) => (a.FLD_ZONE || "").trim()).filter(Boolean))];
     const sfha = zones.filter((z) => LC_SFHA.has(z));
     flood = !zones.length ? { status: "none" } : { status: sfha.length ? "sfha" : "mapped", zones, sfha_zones: sfha };
   } catch (e) {}
-  try {
-    const [lng, lat] = g.cen;
-    const oq = `[out:json][timeout:20];way(around:350,${lat},${lng})[highway];out geom;`;
-    const els = (await lcOverpass(oq)).elements || [];
-    let nearest = null;
-    for (const el of els) {
-      if (!LC_ROADS.has((el.tags || {}).highway)) continue;
-      for (const nd of el.geometry || []) for (const bp of g.boundary) {
-        const d = lcHaversine([nd.lon, nd.lat], bp);
-        if (nearest == null || d < nearest) nearest = d;
-      }
-    }
-    access = nearest == null ? { status: "landlocked", nearest_road_m: null }
-      : nearest <= 35 ? { status: "frontage", nearest_road_m: Math.round(nearest) }
-      : nearest >= 150 ? { status: "landlocked", nearest_road_m: Math.round(nearest) }
-      : { status: "verify", nearest_road_m: Math.round(nearest) };
-  } catch (e) {}
+  const byAddress = g.from === "centroid", where = byAddress ? "within about 100 m of the address" : "on the parcel";
+  if (byAddress) access = { status: "unknown", by_address: true };
+  else try { access = lcAccess(await lcRoadsNear(g), g); } catch (e) {}
   // Always give a plain read of ALL THREE, whether they flag or not — so the
   // card says "no wetland here" out loud instead of going silent when a parcel
   // is clean. avoid/review only trip on real problems; the verdict is unchanged.
   let avoid = false, review = false;
   let wetLine;
-  if (wet.status === "wetland") { review = true; wetLine = "Wetland: mapped on the parcel (" + (wet.types || []).join(", ") + ") — confirm"; }
-  else if (wet.status === "none") wetLine = "Wetland: none mapped on the parcel";
+  if (wet.status === "wetland") { review = true; wetLine = "Wetland: mapped " + where + " (" + (wet.types || []).join(", ") + ") — confirm"; }
+  else if (wet.status === "none") wetLine = "Wetland: none mapped " + where;
   else wetLine = "Wetland: couldn’t read the map — check it yourself";
   let floodLine;
-  if (flood.status === "sfha") { review = true; floodLine = "Flood: in a FEMA high-risk zone (" + (flood.sfha_zones || []).join(", ") + ")"; }
+  if (flood.status === "sfha") { review = true; floodLine = "Flood: " + (byAddress ? "FEMA high-risk zone " + where : "in a FEMA high-risk zone") + " (" + (flood.sfha_zones || []).join(", ") + ")"; }
   else if (flood.status === "mapped") floodLine = "Flood: outside the FEMA high-risk zone" + ((flood.zones || []).length ? " (zone " + flood.zones.join(", ") + ")" : "");
   else if (flood.status === "none") floodLine = "Flood: not in a mapped FEMA flood zone";
   else floodLine = "Flood: couldn’t read the map — check it yourself";
   let accessLine;
-  if (access.status === "landlocked") { avoid = true; accessLine = "Access: no public road on the parcel" + (access.nearest_road_m ? ` — nearest ~${access.nearest_road_m} m away` : "") + " — likely landlocked"; }
-  else if (access.status === "verify") { review = true; accessLine = `Access: nearest public road ~${access.nearest_road_m} m away — confirm legal access`; }
-  else if (access.status === "frontage") accessLine = `Access: a public road runs along the parcel (~${access.nearest_road_m} m)`;
+  if (access.status === "landlocked") { avoid = true; accessLine = "Access: no road mapped on the parcel" + (access.nearest_road_m ? ` — nearest ~${access.nearest_road_m} m away` : "") + " — likely landlocked"; }
+  else if (access.status === "verify") { review = true; accessLine = access.private_road
+    ? "Access: only a private road is mapped next to the parcel — confirm you’d have the right to use it"
+    : `Access: nearest road ~${access.nearest_road_m} m away — confirm legal access`; }
+  else if (access.status === "frontage") accessLine = `Access: a mapped road runs along the parcel (~${access.nearest_road_m} m)`;
+  else if (access.by_address) accessLine = LC_ROAD_NOT_CHECKED;
   else accessLine = "Access: couldn’t read the road map — check it yourself";
   const reasons = [wetLine, floodLine, accessLine];
+  // A map we couldn't read is not a clean result.
+  if ([wet, flood, access].some((d) => d.status === "unknown" && !d.by_address)) review = true;
   let verdict = avoid ? "avoid" : review ? "review" : "clear";
-  if (verdict === "clear" && [wet, flood, access].every((d) => d.status === "unknown")) verdict = "unknown";
+  if ([wet, flood, access].every((d) => d.status === "unknown")) verdict = "unknown";
   return { verdict, reasons, wetland: wet, flood, access, from: g.from, checked_at: new Date().toISOString() };
 }
 function runLandCheck(p) {
@@ -2541,7 +2674,7 @@ function runLandCheck(p) {
   const btn = document.getElementById("run-landcheck");
   const msg = document.getElementById("lc-msg");
   if (btn) { btn.disabled = true; btn.textContent = "Checking…"; }
-  if (msg) msg.innerHTML = '<span class="ai-spin"></span> Checking wetlands, flood and road access…';
+  if (msg) msg.innerHTML = `<span class="ai-spin"></span> ${p.geometry ? "Checking wetlands, flood and road access…" : "Checking wetlands and flood…"}`;
   lcRun(p).then((res) => {
     LC_MEM[p.id] = res;
     try { localStorage.setItem("tdd_lc_" + p.id, JSON.stringify(res)); } catch (e) {}
@@ -2575,7 +2708,7 @@ function initParcelMap(p) {
   if (!window.L || p.lat == null || p.lng == null) return;
   const el = document.getElementById("parcelmap");
   if (!el) return;
-  if (_parcelMap) { try { _parcelMap.remove(); } catch (e) {} _parcelMap = null; }
+  if (_parcelMap) { try { _parcelMap.stop(); _parcelMap.remove(); } catch (e) {} _parcelMap = null; _lotPin = null; }
   el.classList.toggle("map-glow", !_detailSat);   // dark-theme tint on street tiles only
   const map = L.map(el, { zoomControl: false, scrollWheelZoom: false, attributionControl: true }).setView([p.lat, p.lng], 17);
   _parcelMap = map;
@@ -2587,21 +2720,26 @@ function initParcelMap(p) {
       minZoom: REPORTALL.minZoom, maxZoom: 20, opacity: 1, attribution: REPORTALL.attribution,
     }).addTo(map);
   }
-  // The real lot lines: outline the parcel boundary in gold and frame the map to
-  // it, with a centered acreage label — so the card shows the exact parcel.
+  drawLot(map, p);
+  // The container is laid out after innerHTML; let Leaflet re-measure it.
+  setTimeout(() => { try { map.invalidateSize(); } catch (e) {} }, 60);
+}
+// The real lot lines: outline the parcel boundary in gold and frame the map to
+// it, with a centered acreage label — so the card shows the exact parcel.
+function drawLot(map, p) {
+  if (_lotPin) { _lotPin.remove(); _lotPin = null; }
   const rings = wktToLatLngs(p.geometry);
   if (rings.length) {
     const poly = L.polygon(rings, {
       color: "#d9a92a", weight: 2.5, opacity: 1, fillColor: "#e6c25a", fillOpacity: 0.3,
+      attribution: p.lotLines === "state" ? "Lot lines: county property appraisers, FL Dept. of Revenue" : "",
     }).addTo(map);
     if (p.acreage) poly.bindTooltip(esc(p.acreage) + " ac", { permanent: true, direction: "center", className: "ac" });
-    try { map.fitBounds(poly.getBounds(), { padding: [26, 26], maxZoom: 18 }); } catch (e) {}
+    try { map.fitBounds(poly.getBounds(), { padding: [26, 26], maxZoom: 18, animate: false }); } catch (e) {}
   } else {
-    L.circleMarker([p.lat, p.lng], { radius: 7, color: "#fff", weight: 2, fillColor: "#c6a147", fillOpacity: 1 })
+    _lotPin = L.circleMarker([p.lat, p.lng], { radius: 7, color: "#fff", weight: 2, fillColor: "#c6a147", fillOpacity: 1 })
       .addTo(map).bindPopup("Parcel " + p.parcel);
   }
-  // The container is laid out after innerHTML; let Leaflet re-measure it.
-  setTimeout(() => { try { map.invalidateSize(); } catch (e) {} }, 60);
 }
 
 function renderDetail() {
@@ -2630,14 +2768,14 @@ function renderDetail() {
   // query — an address alone can't be checked, so we say so instead of offering
   // a check that can only fail.
   const lc = landCheckCached(p);
-  const LC_LABEL = { avoid: "Likely a pass", review: "Worth a closer look", clear: "No land red flags found" };
+  const LC_LABEL = { avoid: "Likely a pass", review: "Worth a closer look", clear: lc && lc.from === "centroid" ? "No wetland or flood flags found" : "No land red flags found" };
   const canRunLc = ll || !!p.geometry;
   const landText = !isPaid()
     ? `<span style="display:block;margin-bottom:10px">The land check &mdash; is it wet, in a FEMA flood zone, or landlocked, read live from the public maps &mdash; is a paid feature.</span>${upgradeChip("Unlock the land check")}`
     : (lc && lc.verdict && lc.verdict !== "unknown")
-    ? `<b>${LC_LABEL[lc.verdict] || "Checked"}.</b> ${esc((lc.reasons || []).join(" · "))} &mdash; read live from the National Wetlands, FEMA flood and road maps${lc.from === "centroid" ? " (from the parcel's point, not its full boundary — confirm)" : ""}. Confirm it yourself on the maps linked above.`
+    ? `<b>${LC_LABEL[lc.verdict] || "Checked"}.</b> ${esc((lc.reasons || []).join(" · "))} &mdash; read live from the National Wetlands${lc.from === "centroid" ? " and FEMA flood maps" : ", FEMA flood and road maps, using the county appraiser&rsquo;s lot lines, which are not a survey"}. Confirm it yourself on the maps linked above.`
     : canRunLc
-      ? `<span id="lc-msg" style="display:block;margin-bottom:10px">Check the dirt &mdash; is it wet, in a flood zone, or landlocked? Runs live on the public wetlands, flood and road maps.</span>
+      ? `<span id="lc-msg" style="display:block;margin-bottom:10px">${lcIntro(p)}</span>
          <button id="run-landcheck" class="btn btn-secondary" style="font-size:15px;padding:11px 24px">Run land check</button>`
       : `The county didn&rsquo;t publish coordinates for this parcel, so it can&rsquo;t be auto-checked. Use the wetlands, flood and satellite map links above to eyeball it.`;
   const findings = [
@@ -2682,12 +2820,12 @@ function renderDetail() {
       <div style="display:flex;flex-direction:column;gap:26px;min-width:0">
         <div style="position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)">
           ${ll
-            ? `<div id="parcelmap" style="height:400px"></div>
+            ? `<div id="parcelmap" style="height:400px;isolation:isolate"></div>
                <div style="position:absolute;top:12px;right:12px;z-index:5;display:inline-flex;border-radius:999px;overflow:hidden;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)">
                  <button class="seg3 ${!_detailSat ? "on" : ""}" data-detmap="map" style="padding:7px 16px">Map</button>
                  <button class="seg3 ${_detailSat ? "on" : ""}" data-detmap="sat" style="padding:7px 16px">Satellite</button>
                </div>
-               <button class="btn btn-secondary" id="open-full-map" style="position:absolute;left:12px;bottom:12px;z-index:5;font-size:13px;box-shadow:var(--shadow);display:inline-flex;align-items:center;gap:7px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg> Open full map</button>`
+               <button class="btn btn-secondary" id="open-full-map" style="position:absolute;left:12px;bottom:12px;z-index:5;background:var(--card);font-size:13px;box-shadow:var(--shadow);display:inline-flex;align-items:center;gap:7px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path></svg> Open full map</button>`
             : hasAddr
               ? `<iframe src="https://maps.google.com/maps?q=${mapQ}&t=k&z=16&output=embed" style="width:100%;height:400px;border:0;display:block" loading="lazy"></iframe>`
               : `<div class="ph" style="height:400px"><span>The county didn&rsquo;t publish an address.<br>Use the appraiser link to locate it.</span></div>`}
@@ -2863,6 +3001,7 @@ function renderDetail() {
     if (pv) pv.onclick = () => stepParcel(-1);
     if (nx) nx.onclick = () => stepParcel(1); }
   initParcelMap(p);
+  if (!p.geometry && !LOT_ASKED[p.id]) lotLines(p).then((found) => { if (found) showLotLines(p); });
   // Map / Satellite toggle on the parcel map.
   $("scr-detail").querySelectorAll("[data-detmap]").forEach((b) => b.onclick = () => {
     const sat = b.dataset.detmap === "sat";
