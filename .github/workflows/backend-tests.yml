@@ -18,6 +18,15 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  probe-temporary:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          Q='f=json&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&geometry=-81.3796,28.5379,-81.3788,28.5387'
+          W='f=json&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&geometry=-80.8010,26.9490,-80.7990,26.9510'
+          for u in https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0 https://fwsprimary.wim.usgs.gov/server/rest/services/Wetlands/MapServer/0 https://ca.dep.state.fl.us/arcgis/rest/services/Map_Direct/Program_Support/MapServer/6; do
+            for q in "$Q" "$W"; do for i in 1 2; do echo "== $u"; curl -sS -m 25 -D - -H 'Origin: https://taxdeed.app' "$u/query?$q" -o /tmp/b -w 'time %{time_total}\n' | grep -iE '^HTTP|access-control|content-type|^time|server:' || true; head -c 500 /tmp/b; echo; done; done
+          done
   backend:
     name: ${{ matrix.suite }}
     runs-on: ubuntu-latest
