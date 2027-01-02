@@ -68,7 +68,7 @@ the very same field at the same moment, the later save wins.
   credentials, and refuses to run against anything but the local machine.
 - Checked by hand in Stripe's own sandbox on Jan 2, 2027: both prices, the customer,
   the checkout page (amount, renewal wording), the portal configuration and session,
-  a paid start, a declined first payment (`incomplete`), a declined later payment
+  a paid start, an automatic $297 renewal, a declined first payment (`incomplete`), a declined renewal
   (`past_due`), cancel at period end, and the end (`canceled`). Every status and
   field matches what the code reads. Not yet run there: the two functions themselves
   and a card typed on the hosted page, which need the keys from step 5.
