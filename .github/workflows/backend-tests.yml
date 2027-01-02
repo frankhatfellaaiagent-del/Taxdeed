@@ -22,8 +22,13 @@ concurrency:
 
 jobs:
   backend:
+    name: ${{ matrix.suite }}
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [1-accounts, 2-billing, 3-app]
     services:
       stripe-mock:
         image: stripe/stripe-mock:latest
@@ -53,7 +58,7 @@ jobs:
           echo "last answer: $code"; docker logs --tail 80 supabase_edge_runtime_taxdeed-local; exit 1
       - name: Run
         working-directory: tests/backend
-        run: npm test
+        run: node --test --test-timeout=90000 --test-reporter=spec ${{ matrix.suite }}.test.mjs
         env:
           STRIPE_MOCK_URL: http://127.0.0.1:12111
       - name: Function logs
