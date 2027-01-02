@@ -19,6 +19,8 @@ export const PASSWORD = "synthetic-Pass-123";
 export const APP_PORT = 4173;
 export const APP = `http://127.0.0.1:${APP_PORT}/app/`;
 let n = 0;
+// Pictures for a person to look over; kept with the run.
+export const shot = async (target, name) => { const dir = path.join(root, "test-results"); fs.mkdirSync(dir, { recursive: true }); await target.screenshot({ path: path.join(dir, name + ".jpg"), type: "jpeg", quality: 70 }); };
 export const newEmail = (who) => `qa-${who}-${Date.now().toString(36)}${n++}@example.test`;
 export const call = async (name, body, token, headers = {}) => {
   const res = await fetch(FN + name, { method: "POST", body: JSON.stringify(body),
@@ -57,12 +59,14 @@ export function serveApp() {
   const swap = (s, a, b) => { if (!a.test(s)) throw new Error("marker missing: " + a); return s.replace(a, b); };
   const server = http.createServer((req, res) => {
     const p = decodeURIComponent(new URL(req.url, "http://x").pathname);
-    if (!p.startsWith("/app/")) { res.writeHead(404); return res.end(); }
-    const rel = p.slice(5) || "index.html";
-    const file = rel.startsWith("data/exports/") ? path.join(root, rel) : path.join(root, "dashboard", rel);
+    const landing = !p.startsWith("/app/");                       // the site root, assembled the way pages.yml does it
+    const rel = (landing ? p.slice(1) : p.slice(5)) || "index.html";
+    const file = landing && rel.startsWith("ds/") ? path.join(root, "dashboard", rel)
+      : landing && !rel.startsWith("data/exports/") ? path.join(root, "site", rel)
+      : rel.startsWith("data/exports/") ? path.join(root, rel) : path.join(root, "dashboard", rel);
     if (!file.startsWith(root) || !fs.existsSync(file)) { res.writeHead(404); return res.end(); }
     let body = fs.readFileSync(file);
-    if (rel === "index.html") {
+    if (rel === "index.html" && !landing) {
       let s = body.toString();
       s = swap(s, /const SUPABASE_URL\s*=\s*"[^"]*"/, `const SUPABASE_URL = "${API}"`);
       s = swap(s, /const SUPABASE_ANON_KEY\s*=\s*"[^"]*"/, `const SUPABASE_ANON_KEY = "${ANON}"`);

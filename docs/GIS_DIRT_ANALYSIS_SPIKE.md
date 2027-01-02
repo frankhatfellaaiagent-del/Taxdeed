@@ -49,7 +49,7 @@ needed for the *facts*:
 | **Wet / wetlands** | USFWS **National Wetlands Inventory** MapServer | **High** | Intersect parcel ↔ wetland polygons → % of lot wet + wetland type. The single strongest "you don't want it" signal, and we already link NWI on each card. |
 | **Flood** | FEMA **National Flood Hazard Layer** (NFHL) | **High** | Zone A/AE/VE vs X by geometry. Not "bad" per se but a real value/insurability flag. |
 | **Topography / slope / "hole"** | USGS **3DEP** elevation (National Map) | **Medium** | Sample elevation across the lot → slope range and low-spot depth. Detects steep or a borrow-pit "hole". Heavier compute. |
-| **Landlocked (road access)** | Parcel boundary ↔ road centerlines (OSM/Overpass or state DOT) | **Medium** | Does any edge of the lot touch a public road? No public *legal-easement* layer exists, so this is "physical frontage", a strong proxy but not a title opinion. |
+| **Landlocked (road access)** | Parcel boundary ↔ road centerlines (US Census Bureau) | **Medium** | Does any edge of the lot touch a public road? No public *legal-easement* layer exists, so this is "physical frontage", a strong proxy but not a title opinion. |
 | **Utilities (water/sewer/power)** | — | **Low (public)** | No consistent nationwide public layer. Proxy only: distance to nearest structure/road. This is the weakest one from free data. |
 
 **Finding #2 — the geometric facts don't need an LLM.** Wetland/flood/slope/

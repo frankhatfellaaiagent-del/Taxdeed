@@ -7,10 +7,7 @@ name: Backend tests (local Supabase, no live data)
 
 on:
   pull_request:
-    paths: ["dashboard/**", "supabase/**", "tests/backend/**", ".github/workflows/backend-tests.yml"]
-  push:
-    branches: ["claude/**"]
-    paths: ["dashboard/**", "supabase/**", "tests/backend/**", ".github/workflows/backend-tests.yml"]
+    paths: ["dashboard/**", "site/**", "supabase/**", "tests/backend/**", ".github/workflows/backend-tests.yml"]
   workflow_dispatch:
 
 permissions:
@@ -28,7 +25,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [1-accounts, 2-billing, 3-app]
+        suite: [1-accounts, 2-billing, 3-app, 4-land]
     services:
       stripe-mock:
         image: stripe/stripe-mock:latest
@@ -64,3 +61,10 @@ jobs:
       - name: Function logs
         if: failure()
         run: docker logs --tail 200 supabase_edge_runtime_taxdeed-local 2>&1 | grep -v '^$'
+      - name: Keep the pictures
+        if: always() && (matrix.suite == '3-app' || matrix.suite == '4-land')
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-pictures-${{ matrix.suite }}
+          path: test-results/
+          if-no-files-found: ignore
