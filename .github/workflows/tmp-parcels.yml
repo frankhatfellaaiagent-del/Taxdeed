@@ -1,0 +1,21 @@
+name: Temporary
+on: { push: { branches: [claude/tmp-baseline-check] } }
+permissions: { contents: read }
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: main, path: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: The live files are the merged files
+        run: |
+          for p in "app/ dashboard/index.html" " site/index.html" "app/ds/styles.css dashboard/ds/styles.css"; do set -- $p; [ $# = 1 ] && { u=""; f=$1; } || { u=$1; f=$2; }
+            curl -sSf -H 'Cache-Control: no-cache' "https://taxdeed.app/$u" -o got; cmp got "main/$f" && echo "RESULT same: /$u"; done
+          for u in data/exports/master_list.json app/data/exports/master_list.json; do echo "RESULT $u $(curl -sS -o /dev/null -w '%{http_code} %{size_download}' https://taxdeed.app/$u)"; done
+      - run: cd tests/backend && npm ci && npx playwright install --with-deps chromium && cp ../../live.mjs . && node live.mjs
+      - if: always()
+        run: for f in tests/backend/*.jpg; do [ -f "$f" ] && { echo "PIC-START $(basename "$f")"; base64 -w 3000 "$f"; echo "PIC-END"; }; done; true
