@@ -29,8 +29,9 @@ BATCH_URL = "https://geocoding.geo.census.gov/geocoder/locations/addressbatch"
 BATCH_SIZE = 500          # well under the 10k API limit; keeps retries cheap
 TIMEOUT = 300             # the batch endpoint is slow on big files
 
-# "STREET, CITY, FL- 32401" (sometimes "CITY FL, FL- 32405" or extra commas)
-_ZIP_RE = re.compile(r"\bFL[-\s]*\s*(\d{5})\s*$", re.I)
+# "STREET, CITY, FL- 32401" (sometimes "CITY FL, FL- 32405" or extra commas).
+# Citrus leaves the state out: "STREET, CITY, 34428". Florida ZIPs start with 3.
+_ZIP_RE = re.compile(r"(?:\bFL[-\s]*|,\s*)(3\d{4})\s*$", re.I)
 _NO_SITUS_RE = re.compile(r"^\s*(NO\s+SITUS|0*\s*UNASSIGNED\s+LOC)", re.I)
 
 

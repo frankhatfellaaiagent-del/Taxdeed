@@ -1,0 +1,44 @@
+# Local stack for the automated backend tests (.github/workflows/backend-tests.yml).
+# The live project is configured in the Supabase dashboard; don't `config push` this.
+project_id = "taxdeed-local"
+
+[api]
+port = 54321
+
+[db]
+port = 54322
+major_version = 17
+
+[auth]
+site_url = "http://127.0.0.1:4173/app/"
+additional_redirect_urls = ["http://127.0.0.1:4173/app/"]
+jwt_expiry = 3600
+
+[auth.rate_limit]
+sign_in_sign_ups = 1000
+token_refresh = 1000
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+
+[studio]
+enabled = false
+
+[analytics]
+enabled = false
+
+[storage]
+enabled = false
+
+[functions.signup]
+verify_jwt = false
+
+[functions.billing]
+verify_jwt = false
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.analyze-property]
+verify_jwt = false

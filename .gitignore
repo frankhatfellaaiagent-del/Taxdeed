@@ -7,3 +7,8 @@ output/
 !docs/**/*.xlsx
 !data/**/*.xlsx
 .DS_Store
+node_modules/
+test-results/
+supabase/.temp/
+supabase/.branches/
+supabase/functions/.env
