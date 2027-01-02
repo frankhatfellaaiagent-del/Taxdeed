@@ -92,6 +92,14 @@ export async function ourSubscriptions(customer: string): Promise<Stripe.Subscri
 }
 export const hasAccess = (s: Stripe.Subscription) => HAS_ACCESS.has(s.status);
 
+// When the paid period ends. Stripe's API versions since 2025-03-31 keep this on the
+// subscription's item instead of the subscription, so read either.
+export const periodEnd = (s: Stripe.Subscription): string | null => {
+  const item = s.items.data[0] as { current_period_end?: number } | undefined;
+  const at = s.current_period_end ?? item?.current_period_end;
+  return at ? new Date(at * 1000).toISOString() : null;
+};
+
 // Re-read a customer from Stripe and make the app match. Reading current state,
 // instead of trusting the event that woke us, makes repeats, late deliveries and
 // out-of-order events harmless.
@@ -114,7 +122,7 @@ export async function syncCustomer(customer: string, hint: { user?: string | nul
     p_subscription: best.id,
     p_status: best.status,
     p_interval: best.items.data[0]?.price?.recurring?.interval ?? null,
-    p_period_end: best.current_period_end ? new Date(best.current_period_end * 1000).toISOString() : null,
+    p_period_end: periodEnd(best),
     p_cancel_at_end: best.cancel_at_period_end || !!best.cancel_at,
     p_entitled: hasAccess(best),
     p_as_of: asOf,

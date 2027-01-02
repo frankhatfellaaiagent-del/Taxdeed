@@ -74,6 +74,16 @@ test("a failed renewal keeps access while Stripe retries, then ends it", async (
   p = await profile(u.id); assert.equal(p.plan, "free");
 });
 
+test("the renewal date is saved from either place Stripe keeps it", async () => {
+  const u = await subscriber("dates"), at = u.sub.current_period_end;
+  const saved = async () => Date.parse((await profile(u.id)).billing_period_end) / 1000;
+  assert.equal(await saved(), at);
+  // Since 2025-03-31 Stripe's API has the date on the item (as seen in the real sandbox).
+  delete u.sub.current_period_end; u.sub.items.data[0].current_period_end = at + 86400;
+  await stripe.send("customer.subscription.updated", u.sub);
+  assert.equal(await saved(), at + 86400);
+});
+
 test("nobody is sold a second subscription", async () => {
   const u = await subscriber("twice"), sessions = Object.keys(stripe.db.sessions).length;
   const again = await checkout(u);
