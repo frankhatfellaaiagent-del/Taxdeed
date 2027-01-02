@@ -41,7 +41,9 @@ test("the wetlands map answers the app's query and lets taxdeed.app read it", as
   const page = await openApp(browser), asked = [];
   page.on("request", (r) => { if (/wetlandsmapservice/.test(r.url())) asked.push(r); });
   await page.evaluate((p) => lcRun(p), { geometry: box(-80.8, 26.95) });
-  const r = await fetch(asked[0].url(), { method: asked[0].method(), body: asked[0].postData(), headers: { Origin: "https://taxdeed.app", "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" } });
+  const ask = () => fetch(asked[0].url(), { method: asked[0].method(), body: asked[0].postData(), headers: { Origin: "https://taxdeed.app", "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" } });
+  // A public service has busy moments (the app says "couldn't read" then). Still has to answer within a minute.
+  let r = await ask(); for (let i = 0; i < 4 && r.status >= 500; i++) { await new Promise((ok) => setTimeout(ok, 15000)); r = await ask(); }
   assert.equal(r.status, 200); assert.match(r.headers.get("access-control-allow-origin"), /^(\*|https:\/\/taxdeed\.app)$/);
   const types = (await r.json()).features.map((f) => f.attributes.WETLAND_TYPE ?? f.attributes["Wetlands.WETLAND_TYPE"]);
   assert(types.includes("Lake"), JSON.stringify(types));
