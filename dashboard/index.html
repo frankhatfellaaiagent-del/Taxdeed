@@ -13,7 +13,6 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.min.css">
-<script src="state-sync.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
 <script>
@@ -262,7 +261,7 @@ tr.redeem td{color:color-mix(in srgb,var(--color-text) 55%, transparent)}
     <div style="display:flex;align-items:center;justify-content:flex-end;gap:18px;flex-wrap:wrap">
       <span id="last-scrape" class="text-muted" style="font-size:12px"></span>
       <button id="btn-theme" title="Toggle theme" aria-label="Toggle theme" style="display:flex;align-items:center;gap:6px;height:38px;padding:0 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;box-shadow:var(--shadow)"></button>
-      <button id="btn-settings" aria-label="Settings" style="display:flex;align-items:center;gap:8px;border:0;background:transparent;color:var(--ink);font-size:15px;cursor:pointer;padding:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg><span class="hdr-lbl">Settings</span></button>
+      <button id="btn-settings" style="display:flex;align-items:center;gap:8px;border:0;background:transparent;color:var(--ink);font-size:15px;cursor:pointer;padding:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg><span class="hdr-lbl">Settings</span></button>
       <button class="btn btn-secondary" id="btn-export" style="font-size:13px;height:38px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg><span class="hdr-lbl">Export</span></button>
       <div id="account-box"></div>
     </div>
@@ -305,7 +304,7 @@ tr.redeem td{color:color-mix(in srgb,var(--color-text) 55%, transparent)}
   <div id="checkout-step" class="blueprint" hidden style="width:min(400px,100%);background:var(--color-bg);padding:24px 26px"></div>
 </div>
 
-<div id="undo-toast" hidden style="position:fixed;left:50%;bottom:24px;border-radius:12px;transform:translateX(-50%);z-index:70;background:var(--color-action);color:var(--color-action-text);padding:10px 16px;display:flex;gap:16px;align-items:center;box-shadow:var(--shadow-lg);font-size:13.5px;max-width:calc(100% - 32px)"></div>
+<div id="undo-toast" hidden style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:70;background:var(--color-action);color:var(--color-action-text);padding:10px 16px;display:flex;gap:16px;align-items:center;box-shadow:var(--shadow-lg);font-size:13.5px;max-width:calc(100% - 32px)"></div>
 
 <div id="day-modal" hidden style="position:fixed;inset:0;z-index:65;display:grid;place-items:center;padding:20px;background:color-mix(in srgb, var(--color-neutral-900) 45%, transparent)"></div>
 <div id="newlist-modal" hidden style="position:fixed;inset:0;z-index:66;display:grid;place-items:center;padding:20px;background:color-mix(in srgb, var(--color-neutral-900) 45%, transparent)"></div>
@@ -344,50 +343,47 @@ const TYPES = ["Single family", "Vacant land", "Multi-family", "Commercial", "Co
 const BRAND = "Tax Deed Radar";
 const SUPPORT_EMAIL = "frankhatfellaaiagent@gmail.com";
 // ---------- pricing / access tier ----------
-// One product, sold monthly or yearly. The `billing` edge function opens Stripe
-// Checkout and Stripe's own manage/cancel page for the signed-in account; no
-// Stripe key or card detail ever touches this app. The amounts below are what we
-// advertise, and checkout refuses to open if Stripe's price differs from them.
-const BILLING_FN_URL = `${SUPABASE_URL}/functions/v1/billing`;
+// One product, sold monthly or yearly through Stripe payment links (public
+// hosted URLs — no API key lives in the app). Fill these in with the real
+// Stripe links; while blank, the Subscribe/Upgrade buttons fall back to the
+// landing page's pricing section. The 30-day money-back guarantee on the annual
+// plan is a Stripe refund + copy, not code.
+const STRIPE_MONTHLY_URL = "https://buy.stripe.com/cNi28qgVzbirfKVdmIbV600";  // $297/month
+const STRIPE_YEARLY_URL  = "https://buy.stripe.com/fZu00ifRv9aj0Q1dmIbV601";  // $997/year (30-day guarantee)
+const STRIPE_PORTAL_URL  = "";                 // customer portal (manage / cancel) — set up later
+// Stripe can't take live payments until the business verification is finished.
 // While false, every Upgrade button offers "email us to upgrade" (a personal
-// hand-off) instead of checkout. Flip to true at go-live (docs/GO_LIVE.md).
+// hand-off) instead of a Stripe checkout that would fail. Flip to true once
+// Stripe is verified — nothing else needs to change.
 const PAYMENTS_LIVE = false;
 const PRICE_MONTHLY = "$297";
 const PRICE_YEARLY  = "$997";
 const FREE_DAYS = 5;                            // Free tier: auctions within this many days
+const UPGRADE_FALLBACK = "../#pricing";         // landing page pricing anchor (app is at /app/)
 // Self-serve account creation (supabase/functions/signup): the account is
 // created confirmed server-side, so no confirmation email is needed to get in.
 const SIGNUP_FN_URL = `${SUPABASE_URL}/functions/v1/signup`;
-// Ask the billing function for a Stripe page and go there. Same tab on purpose:
-// phones block pop-ups opened after a network call, and Stripe sends people back.
-// Unsaved work is journaled per account, so leaving the page can't lose it.
-let _billingBusy = false;
-async function openBilling(body) {
-  if (_billingBusy || !(CLOUD && CLOUD.user)) return;
-  const epoch = AUTH_EPOCH, userId = CLOUD.user.id, sb = CLOUD.sb;
-  _billingBusy = true;
-  showNotice("Opening secure billing\u2026", 15000);
-  try {
-    const { data } = await sb.auth.getSession();
-    const token = data && data.session && data.session.access_token;
-    const res = await fetch(BILLING_FN_URL, { method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Bearer ${token || ""}` }, body: JSON.stringify(body) });
-    const out = await res.json().catch(() => ({}));
-    if (!isCurrentSession(epoch, userId, sb)) return;
-    if (res.ok && /^https:\/\/|^http:\/\/127\.0\.0\.1:/.test(out.url || "")) { location.assign(out.url); return; }
-    if (out.error === "already_active") { await refreshPlan(); go("settings"); }
-    showNotice(out.message || "Billing isn't responding right now. Nothing was charged. Please try again in a minute.", 9000);
-  } catch (e) {
-    if (isCurrentSession(epoch, userId, sb)) showNotice("Couldn't reach billing. Nothing was charged. Check your connection and try again.", 9000);
-  } finally { _billingBusy = false; }
+// A Stripe checkout for the signed-in account. client_reference_id ties the
+// payment to this exact account (the webhook upgrades it) and prefilled_email
+// saves retyping. Promo codes (e.g. a first month free) are entered at checkout.
+function checkoutUrl(plan) {
+  const base = plan === "yearly" ? STRIPE_YEARLY_URL : STRIPE_MONTHLY_URL;
+  if (!base) return UPGRADE_FALLBACK;
+  const u = CLOUD && CLOUD.user;
+  if (!u) return base;
+  const q = new URLSearchParams();
+  if (u.email) q.set("prefilled_email", u.email);
+  q.set("client_reference_id", u.id);
+  return base + (base.includes("?") ? "&" : "?") + q.toString();
 }
 // Every upgrade entry point lands here: signed out -> create an account first
-// (the plan is remembered); signed in -> open checkout.
+// (the plan is remembered); signed in -> open checkout and watch for the upgrade.
 function startCheckout(plan) {
   plan = plan === "yearly" ? "yearly" : "monthly";
   if (!(CLOUD && CLOUD.user)) { PENDING_PLAN = plan; openAuth("signup"); return; }
   if (!PAYMENTS_LIVE) { showCheckoutStep(plan); return; }   // "email us to upgrade"
-  return openBilling({ action: "checkout", plan });
+  window.open(checkoutUrl(plan), "_blank", "noopener");
+  watchForUpgrade(false);
 }
 const openUpgrade = () => startCheckout("monthly");
 // A small "Upgrade to unlock" link used in place of a gated control; clicks go
@@ -401,7 +397,6 @@ let PLAN_TIER = "free";
 // drops an expired trial to Free on the next load; isPaid() also stops the
 // moment it passes, so a tab left open can't outlive the month.
 let PLAN_EXPIRES = null;
-let BILLING = null;     // the Stripe subscription behind the plan (see refreshPlan)
 const trialEnded = () => !!PLAN_EXPIRES && Date.parse(PLAN_EXPIRES) <= Date.now();
 const isPaid = () => PLAN_TIER === "pro" && !trialEnded();
 const onTrial = () => isPaid() && !!PLAN_EXPIRES;
@@ -514,11 +509,10 @@ const LINK_SVG = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" st
 // is one click to reverse.
 let _undoTimer = null;
 function pushUndo(label, undoFn) {
-  const epoch = AUTH_EPOCH;
   const el = $("undo-toast"); if (!el) return;
   el.innerHTML = `<span>${esc(label)}</span><button class="btn" id="undo-btn" style="color:inherit;border:1px solid currentColor;font-size:12.5px;padding:2px 12px">Undo</button>`;
   el.hidden = false;
-  $("undo-btn").onclick = () => { el.hidden = true; clearTimeout(_undoTimer); if (AUTH_EPOCH === epoch) undoFn(); };
+  $("undo-btn").onclick = () => { el.hidden = true; clearTimeout(_undoTimer); undoFn(); };
   clearTimeout(_undoTimer);
   _undoTimer = setTimeout(() => { el.hidden = true; }, 6000);
 }
@@ -533,22 +527,9 @@ function showNotice(msg, ms = 7000) {
 }
 
 // ---------- persisted team state (browser-local) ----------
-// Account-specific caches prevent one person's browser data from being merged
-// into a different account. Legacy unscoped keys are retained, never auto-imported.
-// A separate, explicit migration UI is required before importing legacy data.
-const PRIVATE_CACHE_KEYS = new Set(["tdd_interest", "tdd_recent", "tdd_lists", "tdd_prefs", "tdd_buybox", "tdd_team"]);
-let CACHE_OWNER = null, CACHE_TEAM = null;
-const cacheKey = (k) => {
-  if (!PRIVATE_CACHE_KEYS.has(k)) return k;
-  const owner = CACHE_OWNER ? "user:" + encodeURIComponent(CACHE_OWNER) : "guest";
-  const workspace = CACHE_OWNER && (k === "tdd_buybox" || k === "tdd_team")
-    ? ":team:" + encodeURIComponent(CACHE_TEAM || "unassigned") : "";
-  return `tdd_cache_v2:${owner}${workspace}:${k}`;
-};
-const cloneCacheValue = (v) => v === undefined ? undefined : JSON.parse(JSON.stringify(v));
 const store = {
-  get(k, fallback) { try { return JSON.parse(localStorage.getItem(cacheKey(k))) ?? cloneCacheValue(fallback); } catch { return cloneCacheValue(fallback); } },
-  set(k, v) { localStorage.setItem(cacheKey(k), JSON.stringify(v)); },
+  get(k, fallback) { try { return JSON.parse(localStorage.getItem(k)) ?? fallback; } catch { return fallback; } },
+  set(k, v) { localStorage.setItem(k, JSON.stringify(v)); },
 };
 // Two generic starter lists every new account (and the signed-out demo) begins
 // with. Existing users keep whatever lists are already in their browser/cloud.
@@ -570,7 +551,7 @@ let prefs = store.get("tdd_prefs", DEFAULT_PREFS);
 const saveInterest = () => { store.set("tdd_interest", interest); cloudPush("interest", () => ({ data: interest })); };
 const savePrefs = () => { store.set("tdd_prefs", prefs); cloudPush("prefs", () => ({ data: prefs })); };
 const saveLists = () => { store.set("tdd_lists", lists); cloudPush("lists", () => ({ data: lists })); };
-const saveTeam = () => { store.set("tdd_team", team); cloudPush("team", () => team); };
+const saveTeam = () => cloudPush("team", () => team);
 const saveBuybox = () => { store.set("tdd_buybox", buybox); cloudPush("teambuybox", () => buybox); };
 
 // ---------- buy-box (per-team, editable in Settings) ----------
@@ -595,7 +576,7 @@ const kwHits = (keywords, text) => keywords.filter((k) => new RegExp("\\b" + k.r
 // both keyword lists are empty, seed the feed's default land/non-land keywords
 // so grading works; the team's own counties and limits are left untouched.
 function ensureKeywords(bb) {
-  const b = { ...cloneCacheValue(EMPTY_BUYBOX), ...(bb || {}) };
+  const b = { ...EMPTY_BUYBOX, ...(bb || {}) };
   const hasLand = Array.isArray(b.land_use_keywords) && b.land_use_keywords.length;
   const hasNon = Array.isArray(b.non_land_keywords) && b.non_land_keywords.length;
   if (!hasLand && !hasNon) {
@@ -687,8 +668,8 @@ function setInt(id, patch, rec) {
   const next = { ...cur, ...patch, _ts: ts };
   if (rec) next.snap = snapOf(rec);
   interest[id] = next;
-  if (CLOUD && CLOUD.user) setSaveState("saving");   // saveInterest may synchronously report an error
   saveInterest();
+  if (CLOUD && CLOUD.user) setSaveState("saving");   // reflect the in-flight save
 }
 // Bookmark = saved without a named list (a list is optional, added later).
 const isBookmarked = (id) => !!getInt(id).bookmark;
@@ -860,180 +841,39 @@ function paintSaveStatus() {
   });
 }
 function setSaveState(s) {
-  clearTimeout(_saveIdleTimer);
   SAVE_STATE = s; paintSaveStatus();
-  if (s === "saved") { const epoch = AUTH_EPOCH; _saveIdleTimer = setTimeout(() => { if (AUTH_EPOCH === epoch && SAVE_STATE === "saved") { SAVE_STATE = "idle"; paintSaveStatus(); } }, 1800); }
+  if (s === "saved") { clearTimeout(_saveIdleTimer); _saveIdleTimer = setTimeout(() => { SAVE_STATE = "idle"; paintSaveStatus(); }, 1800); }
 }
-function retrySave() {
-  if (!(CLOUD && CLOUD.user)) return;
-  if (SYNC_LOADING) return;
-  return onSignedIn(CLOUD.user);
-}
+function retrySave() { setSaveState("saving"); saveInterest(); }
 
-// Session-bound cache and sync guard.
-let AUTH_EPOCH = 0;
-let SYNC_READY = false;
-let SYNC_LOADING = false;
-let SYNC_QUEUE = null;
-let SYNC_ABORT = null;
-let SYNC_BASES = {};
-let SYNC_ACK_TIMES = {};
-function clearSessionUi() {
-  ++AUTH_FORM_VERSION;
-  clearTimeout(_undoTimer);
-  clearTimeout(_saveIdleTimer);
-  if (_upgradeWatch) _upgradeWatch.stop();
-  for (const id of ["undo-toast", "newlist-modal", "filters-modal", "day-modal", "quick-card"]) {
-    const el = $(id);
-    if (el) { el.hidden = true; el.innerHTML = ""; }
-  }
-  _acctMenuOpen = false;
-  const checkout = $("checkout-step"); if (checkout) checkout.innerHTML = "";
-  const password = $("login-pass"); if (password) password.value = "";
-  SAVE_STATE = "idle";
-}
-function cancelCloudTimers() {
-  for (const name of Object.keys(cloudTimers)) { clearTimeout(cloudTimers[name]); delete cloudTimers[name]; }
-  if (SYNC_QUEUE) SYNC_QUEUE.cancel();
-  SYNC_QUEUE = null;
-  if (SYNC_ABORT) SYNC_ABORT.abort();
-  SYNC_ABORT = null;
-}
-function defaultBuybox() {
-  return cloneCacheValue({ ...EMPTY_BUYBOX, ...((META && META.default_buybox) || {}) });
-}
-function switchCacheOwner(userId) {
-  CACHE_OWNER = userId || null;
-  CACHE_TEAM = null;
-  interest = store.get("tdd_interest", {});
-  recent = store.get("tdd_recent", []);
-  lists = store.get("tdd_lists", DEFAULT_LISTS);
-  prefs = store.get("tdd_prefs", DEFAULT_PREFS);
-  team = { lists: [], membership: {} };
-  buybox = CACHE_OWNER ? defaultBuybox() : store.get("tdd_buybox", null) || defaultBuybox();
-  // Remove the previous account's navigation and rendered private controls now,
-  // before the first asynchronous profile request can complete.
-  if (typeof S !== "undefined") {
-    S.screen = "home"; S.selId = null; S.listName = null; S.listShared = false;
-    S.savedView = "all"; S.origin = null; S.quickId = null; S.q = "";
-    S.counties = Array.isArray(prefs.counties) ? prefs.counties.slice() : [];
-    S.sort = normSort(prefs.sort); S.ld = { county:"All",status:"All",buybox:"All",sort:"soonest",q:"" };
-    const q = $("q"); if (q) q.value = "";
-    if (DATA.length) {
-      for (const id of ["scr-home","scr-dashboard","scr-detail","scr-lists","scr-listdetail","scr-calendar","scr-settings"]) { const el = $(id); if (el) el.innerHTML = ""; }
-      go("home");
-    }
-  }
-}
-function isCurrentSession(epoch, userId, sb) {
-  return AUTH_EPOCH === epoch && CLOUD && CLOUD.sb === sb && CLOUD.user && CLOUD.user.id === userId;
-}
-function syncValue(name) {
-  return ({ interest, prefs, lists, team, teambuybox: buybox })[name];
-}
-function setSyncValue(name, value) {
-  const copy = cloneCacheValue(value);
-  if (name === "interest") interest = copy;
-  else if (name === "prefs") prefs = copy;
-  else if (name === "lists") lists = copy;
-  else if (name === "team") team = copy;
-  else if (name === "teambuybox") buybox = copy;
-  const key = {interest:"tdd_interest",prefs:"tdd_prefs",lists:"tdd_lists",team:"tdd_team",teambuybox:"tdd_buybox"}[name];
-  if (key) store.set(key, copy);
-}
-function scopedRequest(query) {
-  return SYNC_ABORT && typeof query.abortSignal === "function" ? query.abortSignal(SYNC_ABORT.signal) : query;
-}
-function makeSyncQueue(epoch, userId, teamId, sb, journalKey, userJournalKey, retained = {}) {
-  const current = () => isCurrentSession(epoch, userId, sb) && TEAM_ID === teamId;
-  return TaxDeedState.createQueue({
-    current,
-    initial: retained,
-    changed: (pending) => {
-      store.set(journalKey,Object.fromEntries(Object.entries(pending).filter(([key]) => SYNC_MAP[key].scope === "team")));
-      store.set(userJournalKey,Object.fromEntries(Object.entries(pending).filter(([key]) => SYNC_MAP[key].scope === "user")));
-    },
-    status: (state) => {
-      if (!current()) return;
-      const changed = SYNC_ERROR !== (state === "error");
-      SYNC_ERROR = state === "error";
-      setSaveState(state);
-      const status = $("settings-sync-status");
-      if (status) status.textContent = state === "error" ? "Some changes could not sync. Your account-scoped browser work is retained for retry." : state === "saving" ? "Changes are syncing…" : "Account sync is ready.";
-      if (changed) renderAccount();
-    },
-    write: async (name, payload, entry) => {
-      if (!current()) return { error: new Error("Session changed") };
-      const m = SYNC_MAP[name];
-      const table = m.scope === "team" ? "team_state" : "user_state";
-      const ownerColumn = m.scope === "team" ? "team_id" : "user_id", ownerId = m.scope === "team" ? teamId : userId;
-      const fields = "data, rev, updated_at";
-      // Compare-and-swap: read the row, apply only this edit's changes to it, and
-      // write back only if nobody saved in between (the row's `rev` still matches;
-      // the server advances it on every write). If someone did, read again and
-      // re-apply, so two people saving at once both keep their work. Where both
-      // changed the very same field, the later save wins.
-      for (let attempt = 0; attempt < 8; attempt++) {
-        if (attempt) await new Promise((done) => setTimeout(done, 40 * attempt + Math.random() * 120));
-        if (!current()) return { error: new Error("Session changed") };
-        const read = await scopedRequest(sb.from(table).select(fields).eq(ownerColumn, ownerId).eq("key", m.key).maybeSingle());
-        if (!current()) return { error: new Error("Session changed") };
-        if (read.error) return read;
-        let saved = read.data, result = null;
-        if (!read.data) {
-          const empty = name === "team" ? { lists: [], membership: {} } : name === "lists" ? [] : {};
-          const data = entry.seed || m.scope === "user" ? payload : TaxDeedState.rebase(entry.base, payload, empty);
-          result = await scopedRequest(sb.from(table).upsert({ [ownerColumn]: ownerId, key: m.key, data: cloneCacheValue(data) },
-            { onConflict: ownerColumn + ",key", ignoreDuplicates: true }).select(fields));
-        } else if (!entry.seed) {   // a seed never replaces a row that exists
-          const data = TaxDeedState.rebase(entry.base, payload, read.data.data);
-          if (!TaxDeedState.equal(data, read.data.data))
-            result = await scopedRequest(sb.from(table).update({ data: cloneCacheValue(data) })
-              .eq(ownerColumn, ownerId).eq("key", m.key).eq("rev", read.data.rev).select(fields));
-        }
-        if (!current()) return { error: new Error("Session changed") };
-        if (result) {
-          if (result.error) return result;
-          saved = result.data && result.data[0];
-          if (!saved) continue;   // someone else saved first
-        }
-        SYNC_BASES[name] = cloneCacheValue(saved.data);
-        if (saved.updated_at && (!SYNC_ACK_TIMES[name] || Date.parse(saved.updated_at) > Date.parse(SYNC_ACK_TIMES[name]))) SYNC_ACK_TIMES[name] = saved.updated_at;
-        // Keep an edit made while the request was in flight, and pick up what
-        // others changed; redraw only if that differs from what is on screen.
-        const shown = syncValue(name), merged = TaxDeedState.rebase(payload, shown, saved.data);
-        if (!TaxDeedState.equal(shown, merged)) {
-          setSyncValue(name, merged);
-          if (SYNC_READY && DATA.length) { if (name === "teambuybox") recomputeBuybox(); rerender(); }
-        }
-        return { error: null };
-      }
-      return { error: new Error("This is being edited in several places at once") };
-    },
-  });
-}
 function cloudPush(name, payload) {
-  if (!CLOUD || !CLOUD.user) return;
+  if (!CLOUD || !CLOUD.user || !TEAM_ID) return;
   const m = SYNC_MAP[name]; if (!m) return;
-  if (!TEAM_ID || !SYNC_QUEUE) {
-    if (SYNC_LOADING && m.scope === "user") {
-      const key = `tdd_pending_user_v1:${encodeURIComponent(CLOUD.user.id)}`;
-      const pending = store.get(key,{});
-      pending[name] = {data:cloneCacheValue(m.value(payload)),base:cloneCacheValue(pending[name] ? pending[name].base : SYNC_BASES[name])};
-      store.set(key,pending);
-      setSaveState("saving");
+  clearTimeout(cloudTimers[name]);
+  // Debounced whole-row upsert: rows are small and mostly per-person (the two
+  // shared team rows have a ~1s clobber window, fine for a small team).
+  cloudTimers[name] = setTimeout(async () => {
+    const row = m.scope === "team"
+      ? { team_id: TEAM_ID, key: m.key, data: m.value(payload), updated_at: new Date().toISOString() }
+      : { user_id: CLOUD.user.id, key: m.key, data: m.value(payload), updated_at: new Date().toISOString() };
+    const table = m.scope === "team" ? "team_state" : "user_state";
+    const onConflict = m.scope === "team" ? "team_id,key" : "user_id,key";
+    const { error } = await CLOUD.sb.from(table).upsert(row, { onConflict });
+    if (error) {
+      console.warn("sync push failed:", error.message);
+      if (name === "interest") setSaveState("error");
+      if (!SYNC_ERROR) { SYNC_ERROR = true; renderAccount(); }
+    } else {
+      if (name === "interest") setSaveState("saved");   // the whole interest row (this field's value + _ts) is acknowledged
+      if (SYNC_ERROR) { SYNC_ERROR = false; renderAccount(); }
     }
-    if (!SYNC_LOADING) { SYNC_ERROR = true; setSaveState("error"); renderAccount(); }
-    return;  // private cache is retained for the next successful read
-  }
-  SYNC_QUEUE.enqueue(name, m.value(payload), {base:SYNC_BASES[name]});
-  if (!SYNC_READY && !SYNC_LOADING) { SYNC_ERROR = true; setSaveState("error"); renderAccount(); }
+  }, 800);
 }
 
 // Apply an incoming change only when it truly differs — this swallows the echo
 // of our own writes, so typing in a notes box never loses the caret.
 function applySnap(current, next) {
-  return TaxDeedState.equal(current, next) ? null : next;
+  return JSON.stringify(current) === JSON.stringify(next) ? null : next;
 }
 
 // Union two devices' personal lists by name for the first-contact merge. A
@@ -1066,132 +906,96 @@ function applyUserRow(key, data) {
     // field this device just edited; only rerender on a real change, which keeps
     // the echo of our own write from disturbing the notes caret.
     const merged = mergeInterest(interest, remapIdKeys(data || {}).out);
-    if (!TaxDeedState.equal(merged, interest)) { interest = merged; store.set("tdd_interest", interest); rerender(); }
+    if (JSON.stringify(merged) !== JSON.stringify(interest)) { interest = merged; store.set("tdd_interest", interest); rerender(); }
   }
-  else if (key === "prefs") { const n = applySnap(prefs, { ...cloneCacheValue(DEFAULT_PREFS), ...(data || {}) }); if (n) { prefs = n; store.set("tdd_prefs", prefs); rerender(); } }
+  else if (key === "prefs") { const n = applySnap(prefs, { ...DEFAULT_PREFS, ...(data || {}) }); if (n) { prefs = n; store.set("tdd_prefs", prefs); rerender(); } }
   else if (key === "lists") { const n = applySnap(lists, data || []); if (n) { lists = n; store.set("tdd_lists", lists); rerender(); } }
 }
 function applyTeamRow(key, data) {
   if (key === "lists") { const n = applySnap(team, { lists: (data && data.lists) || [], membership: (data && data.membership) || {} }); if (n) { team = n; rerender(); } }
-  else if (key === "buybox") { const n = applySnap(buybox, { ...cloneCacheValue(EMPTY_BUYBOX), ...(data || {}) }); if (n) { buybox = n; recomputeBuybox(); rerender(); } }
+  else if (key === "buybox") { const n = applySnap(buybox, { ...EMPTY_BUYBOX, ...(data || {}) }); if (n) { buybox = n; recomputeBuybox(); rerender(); } }
 }
 
 async function onSignedIn(user) {
-  const epoch = ++AUTH_EPOCH;
-  SYNC_READY = false; SYNC_LOADING = true;
-  cancelCloudTimers(); clearSessionUi();
-  (CLOUD.channels || []).forEach((c) => { try { CLOUD.sb.removeChannel(c); } catch {} });
-  CLOUD.channels = []; CLOUD.user = user;
-  TEAM_ID = null; TEAM_NAME = ""; IS_ADMIN = false; PLAN_TIER = "free"; PLAN_EXPIRES = null; BILLING = null;
-  WORKSPACE_ERROR = false; SYNC_ERROR = false; SYNC_ACK_TIMES = {};
-  switchCacheOwner(user.id);
-  SYNC_BASES = Object.fromEntries(Object.keys(SYNC_MAP).map((key) => [key,cloneCacheValue(syncValue(key))]));
-  renderAccount();
+  CLOUD.user = user;
   $("login-overlay").hidden = true;
   const sb = CLOUD.sb;
-  SYNC_ABORT = new AbortController();
-  const current = () => isCurrentSession(epoch, user.id, sb);
   try {
-    const name = (PENDING_SIGNUP_EMAIL && PENDING_SIGNUP_EMAIL === user.email ? PENDING_NAME : null) || (user.user_metadata && user.user_metadata.name) || null;
-    PENDING_NAME = null; PENDING_SIGNUP_EMAIL = null;
+    // The profile names this account's team workspace, plan, and operator flag.
+    // ensure_my_profile() also gives a brand-new self-serve account its own
+    // private workspace on the Free plan, and applies any payment that arrived
+    // before the account existed. If it can't be reached, fall back to reading
+    // the row; a still-missing workspace fails VISIBLY rather than syncing wrong.
+    const name = PENDING_NAME || (user.user_metadata && user.user_metadata.name) || null;
+    PENDING_NAME = null;
     let profile = null;
-    const ens = await scopedRequest(sb.rpc("ensure_my_profile", {p_name:name}));
-    if (!current()) return;
+    const ens = await sb.rpc("ensure_my_profile", { p_name: name });
     if (!ens.error && ens.data && ens.data[0]) profile = ens.data[0];
     else {
-      const result = await scopedRequest(sb.from("profiles").select("team_id, is_admin, plan, plan_expires_at").eq("id", user.id).maybeSingle());
-      if (!current()) return;
-      profile = result.data;
+      console.warn("ensure_my_profile failed:", ens.error);
+      const { data: p } = await sb.from("profiles").select("team_id, is_admin, plan, plan_expires_at").eq("id", user.id).maybeSingle();
+      profile = p;
     }
-    if (!profile || !profile.team_id) { WORKSPACE_ERROR = true; throw new Error("Account workspace unavailable"); }
-    const teamId = profile.team_id;
-    TEAM_ID = teamId; CACHE_TEAM = teamId;
-    TEAM_NAME = profile.team_name || ""; IS_ADMIN = !!profile.is_admin;
-    PLAN_TIER = profile.plan === "pro" ? "pro" : "free"; PLAN_EXPIRES = profile.plan_expires_at || null;
-    team = store.get("tdd_team", {lists:[],membership:{}});
-    buybox = store.get("tdd_buybox", null) || defaultBuybox();
-    SYNC_BASES = Object.fromEntries(Object.keys(SYNC_MAP).map((key) => [key, cloneCacheValue(syncValue(key))]));
-    const journalKey = `tdd_pending_v1:${encodeURIComponent(user.id)}:${encodeURIComponent(teamId)}`;
-    const userJournalKey = `tdd_pending_user_v1:${encodeURIComponent(user.id)}`;
-    const retained = Object.fromEntries(Object.entries({...store.get(journalKey, {}),...store.get(userJournalKey,{})})
-      .filter(([key,entry]) => SYNC_MAP[key] && entry && Object.prototype.hasOwnProperty.call(entry,"data")));
-    const queue = makeSyncQueue(epoch, user.id, teamId, sb, journalKey,userJournalKey,retained);
-    SYNC_QUEUE = queue;
-    renderAccount();
+    if (!profile || !profile.team_id) { WORKSPACE_ERROR = true; renderAccount(); return; }
+    WORKSPACE_ERROR = false;
+    TEAM_ID = profile.team_id;
+    TEAM_NAME = profile.team_name || "";
+    IS_ADMIN = !!profile.is_admin;
+    PLAN_TIER = profile.plan === "pro" ? "pro" : "free";
+    PLAN_EXPIRES = profile.plan_expires_at || null;
+    renderAccount();   // reflect admin (Refresh appears in the account menu)
+
+    // First contact: merge this device's local state with the cloud. Cloud wins
+    // per key; anything only known locally is kept (union). After this the cloud
+    // is the source of truth and realtime keeps every device live.
     const [us, ts] = await Promise.all([
-      scopedRequest(sb.from("user_state").select("key, data, updated_at").eq("user_id", user.id)),
-      scopedRequest(sb.from("team_state").select("key, data, updated_at").eq("team_id", teamId)),
+      sb.from("user_state").select("key, data").eq("user_id", user.id),
+      sb.from("team_state").select("key, data").eq("team_id", TEAM_ID),
     ]);
-    if (!current()) return;
-    if (us.error || ts.error || !Array.isArray(us.data) || !Array.isArray(ts.data)) throw new Error("Could not read account state; no seed writes were attempted.");
-    const U = Object.fromEntries(us.data.map((r) => [r.key,r.data]));
-    const T = Object.fromEntries(ts.data.map((r) => [r.key,r.data]));
-    for (const [scope,rows] of [["user",us.data],["team",ts.data]]) for (const row of rows) {
-      const key = Object.keys(SYNC_MAP).find((key) => SYNC_MAP[key].scope === scope && SYNC_MAP[key].key === row.key);
-      if (key && Number.isFinite(Date.parse(row.updated_at))) SYNC_ACK_TIMES[key] = row.updated_at;
-    }
-    const edits = {...retained, ...queue.snapshot()};
-    const fresh = {
-      interest: mergeInterest(interest, remapIdKeys(U.interest || {}).out),
-      prefs: {...prefs, ...(U.prefs || {})}, lists: mergeLists(U.lists || [], lists),
-      team: {lists:(T.lists && T.lists.lists) || [], membership:remapIdKeys((T.lists && T.lists.membership) || {}).out},
-      teambuybox: T.buybox ? {...cloneCacheValue(EMPTY_BUYBOX), ...T.buybox} : defaultBuybox(),
-    };
-    for (const key of Object.keys(SYNC_MAP)) {
-      let edit = edits && edits[key];
-      if (key === "teambuybox" && edit && edit.seed && T.buybox) { edit = null; queue.discard(key); }
-      const base = cloneCacheValue(fresh[key]);
-      let value = base;
-      if (edit && Object.prototype.hasOwnProperty.call(edit,"data")) {
-        value = TaxDeedState.rebase(edit.base, edit.data, base);
-      }
-      setSyncValue(key, value);
-      SYNC_BASES[key] = base;
-      // Personal merges are owner-scoped. Shared rows are written only for an
-      // actual retained/new edit, or an insert-only missing buy-box seed.
-      // For personal rows the baseline is what the server really holds, so work
-      // that exists only in this browser counts as a change and gets saved.
-      const stored = SYNC_MAP[key].scope === "user" ? cloneCacheValue(U[SYNC_MAP[key].key] || (key === "lists" ? [] : {})) : base;
-      if (SYNC_MAP[key].scope === "user" || edit) queue.enqueue(key, value, {base:stored,seed:!!(edit && edit.seed),replaceBase:true});
-      else if (key === "teambuybox" && !T.buybox) queue.enqueue(key, value, {base,seed:true,replaceBase:true});
-    }
-    if (!(await queue.start())) throw new Error("Could not save pending account changes");
-    if (!current()) return;
-    SYNC_READY = true; SYNC_LOADING = false; SYNC_ERROR = false;
-    const incoming = (scope) => (event) => {
-      if (!current() || TEAM_ID !== teamId) return;
-      const row = event.new || {};
-      if (scope === "user" && row.user_id && row.user_id !== user.id) return;
-      if (scope === "team" && row.team_id && row.team_id !== teamId) return;
-      const key = Object.keys(SYNC_MAP).find((key) => SYNC_MAP[key].scope === scope && SYNC_MAP[key].key === row.key);
-      if (!key || queue.has(key)) return;
-      const stamp = Date.parse(row.updated_at), watermark = Date.parse(SYNC_ACK_TIMES[key]);
-      if (Number.isFinite(watermark) && (!Number.isFinite(stamp) || stamp < watermark)) return;
-      if (Number.isFinite(stamp)) SYNC_ACK_TIMES[key] = row.updated_at;
-      SYNC_BASES[key] = cloneCacheValue(row.data);
-      if (scope === "user") applyUserRow(row.key,row.data); else applyTeamRow(row.key,row.data);
-    };
-    const userCh = sb.channel("user_state:" + user.id).on("postgres_changes", {event:"*",schema:"public",table:"user_state",filter:"user_id=eq."+user.id}, incoming("user")).subscribe();
-    const teamCh = sb.channel("team_state:" + teamId).on("postgres_changes", {event:"*",schema:"public",table:"team_state",filter:"team_id=eq."+teamId}, incoming("team")).subscribe();
-    CLOUD.channels = [userCh,teamCh];
-  } catch (e) {
-    if (!current()) return;
-    console.warn("first sync failed:", e.message);
-    SYNC_LOADING = false; SYNC_READY = false; SYNC_ERROR = true; setSaveState("error");
-  }
-  if (!current()) return;
+    const U = Object.fromEntries((us.data || []).map((r) => [r.key, r.data]));
+    const T = Object.fromEntries((ts.data || []).map((r) => [r.key, r.data]));
+    // Field-level merge with the cloud (ids canonicalised first), so nothing this
+    // device changed offline is lost and no stale cloud field overwrites it.
+    interest = mergeInterest(interest, remapIdKeys(U.interest || {}).out);
+    prefs = { ...prefs, ...(U.prefs || {}) };
+    // Union cloud + local by name, but let deletions (tombstones) win so a
+    // list deleted on another device stays deleted instead of being resurrected.
+    lists = mergeLists(U.lists || [], lists);
+    team = { lists: (T.lists && T.lists.lists) || [], membership: (T.lists && T.lists.membership) || {} };
+    team.membership = remapIdKeys(team.membership).out;   // canonicalise shared list membership ids
+    // The team shares one buy box — a personal edit made before signing in is a
+    // starting point, not something that overrides what the team already set.
+    const cloudBuybox = T.buybox;
+    if (cloudBuybox) buybox = { ...EMPTY_BUYBOX, ...cloudBuybox };
+    store.set("tdd_interest", interest); store.set("tdd_prefs", prefs); store.set("tdd_lists", lists);
+
+    // Push the merged state up. Realtime echoes come back through applySnap,
+    // which no-ops on identical values, so the merge can't be clobbered.
+    const stamp = new Date().toISOString();
+    await Promise.all([
+      sb.from("user_state").upsert({ user_id: user.id, key: "interest", data: interest, updated_at: stamp }, { onConflict: "user_id,key" }),
+      sb.from("user_state").upsert({ user_id: user.id, key: "prefs", data: prefs, updated_at: stamp }, { onConflict: "user_id,key" }),
+      sb.from("user_state").upsert({ user_id: user.id, key: "lists", data: lists, updated_at: stamp }, { onConflict: "user_id,key" }),
+      ...(cloudBuybox ? [] : [sb.from("team_state").upsert({ team_id: TEAM_ID, key: "buybox", data: buybox || EMPTY_BUYBOX, updated_at: stamp }, { onConflict: "team_id,key" })]),
+    ]);
+
+    // Live subscriptions: this user's personal rows + the whole team's shared rows.
+    const userCh = sb.channel("user_state:" + user.id)
+      .on("postgres_changes", { event: "*", schema: "public", table: "user_state", filter: "user_id=eq." + user.id },
+          (p) => { const r = p.new || {}; applyUserRow(r.key, r.data); })
+      .subscribe();
+    const teamCh = sb.channel("team_state:" + TEAM_ID)
+      .on("postgres_changes", { event: "*", schema: "public", table: "team_state", filter: "team_id=eq." + TEAM_ID },
+          (p) => { const r = p.new || {}; applyTeamRow(r.key, r.data); })
+      .subscribe();
+    CLOUD.channels = [userCh, teamCh];
+  } catch (e) { console.warn("first sync failed:", e); }
   renderAccount();
-  if (DATA.length) { recomputeBuybox(); rerender(); }
-  if (SYNC_READY) afterSignedIn();
+  if (DATA.length) rerender();
+  afterSignedIn();
 }
 
 function onSignedOut() {
-  ++AUTH_EPOCH;
-  SYNC_READY = false;
-  SYNC_LOADING = false;
-  cancelCloudTimers();
-  clearSessionUi();
-  switchCacheOwner(null);
   if (CLOUD) {
     (CLOUD.channels || []).forEach((c) => { try { CLOUD.sb.removeChannel(c); } catch {} });
     CLOUD.channels = []; CLOUD.user = null;
@@ -1201,7 +1005,6 @@ function onSignedOut() {
   IS_ADMIN = false;
   PLAN_TIER = "free";
   PLAN_EXPIRES = null;
-  BILLING = null;
   WORKSPACE_ERROR = false;
   SYNC_ERROR = false;
   team = { lists: [], membership: {} };
@@ -1209,7 +1012,7 @@ function onSignedOut() {
   lists = store.get("tdd_lists", DEFAULT_LISTS);
   prefs = store.get("tdd_prefs", DEFAULT_PREFS);
   buybox = store.get("tdd_buybox", null) ||
-    defaultBuybox();
+    (META && META.default_buybox ? { ...EMPTY_BUYBOX, ...META.default_buybox } : { ...EMPTY_BUYBOX });
   recomputeBuybox();
   renderAccount();
   if (DATA.length) rerender();
@@ -1227,7 +1030,7 @@ async function initCloud() {
       if (u && (!CLOUD.user || CLOUD.user.id !== u.id)) onSignedIn(u);
       else if (!u && CLOUD.user) onSignedOut();
       // A password-reset link signs the person in; send them to set a new one.
-      if (event === "PASSWORD_RECOVERY" && u) { const epoch = AUTH_EPOCH; go("settings"); setTimeout(() => { if (isCurrentSession(epoch,u.id,sb)) openPasswordBox("Set a new password for your account."); }, 60); }
+      if (event === "PASSWORD_RECOVERY") { go("settings"); setTimeout(() => openPasswordBox("Set a new password for your account."), 60); }
     });
   } catch (e) {
     console.warn("sync unavailable:", e);
@@ -1249,7 +1052,7 @@ function renderAccount() {
     const initial = (email[0] || "?").toUpperCase();
     const warn = WORKSPACE_ERROR
       ? '<span title="Workspace not set up — changes won’t sync" style="color:var(--danger);font-size:14px">&#9888;</span>'
-      : SYNC_ERROR ? '<span title="Changes could not sync — open Settings to retry" style="color:var(--icon-warn);font-size:14px">&#8635;</span>' : "";
+      : SYNC_ERROR ? '<span title="Sync issue — retrying" style="color:var(--icon-warn);font-size:14px">&#8635;</span>' : "";
     box.innerHTML = `<div style="position:relative">
       <button id="acct-btn" aria-haspopup="menu" aria-expanded="${_acctMenuOpen ? "true" : "false"}" title="Account"
         style="display:flex;align-items:center;gap:6px;background:none;border:0;cursor:pointer;padding:0">
@@ -1284,21 +1087,18 @@ function renderAccount() {
 
 // The sign-in overlay doubles as "Create account"; openAuth(mode) shows it.
 let AUTH_MODE = "signin";
-let AUTH_FORM_VERSION = 0;
 let PENDING_PLAN = null;   // plan picked before the account existed ("monthly" | "yearly")
-let PENDING_SIGNUP_EMAIL = null;
 let PENDING_NAME = null;   // name typed at signup — labels the new workspace
 let PENDING_CODE = null;   // promo code from a shared link (?code=FEEDBACK)
 let JUST_STARTED_TRIAL = false;
 let RETURNED_FROM_CHECKOUT = false;
-let RETURNED_FROM_PORTAL = false;
 const planLabel = (plan) => plan === "yearly" ? `${PRICE_YEARLY}/yr` : `${PRICE_MONTHLY}/mo`;
 
 // The form's subtitle: what happens when they press the button.
 function authSub() {
   if (AUTH_MODE !== "signup") return "Your lists, notes and positions follow you to any device.";
   if ($("login-code").value.trim())
-    return "We&rsquo;ll check your promo code when you create your account. Your access details will appear after sign-in. No card is needed to create your account.";
+    return "Create your login and your <b>free month</b> starts right away &mdash; full access, no card needed.";
   if (PENDING_PLAN)
     return PAYMENTS_LIVE
       ? `Step 1 of 2 &mdash; create your login. Next is secure checkout for <b>${planLabel(PENDING_PLAN)}</b>, where you can enter a promo code.`
@@ -1307,8 +1107,6 @@ function authSub() {
 }
 
 function setAuthMode(mode) {
-  ++AUTH_FORM_VERSION;
-  $("login-submit").disabled = false;
   AUTH_MODE = mode === "signup" ? "signup" : "signin";
   const up = AUTH_MODE === "signup";
   $("login-form").hidden = false; $("checkout-step").hidden = true;
@@ -1350,7 +1148,7 @@ function showCheckoutStep(plan) {
       + `&body=${encodeURIComponent(`Account: ${who}\nPlan: ${yearly ? "Yearly" : "Monthly"} (${planLabel(plan)})\n\n`)}`;
     $("checkout-step").innerHTML = `${CORNERS}
       <div style="font-family:var(--font-heading);font-weight:600;font-size:22px;margin-bottom:4px">Let&rsquo;s get you set up.</div>
-      <div class="text-muted" style="font-size:13px;margin-bottom:16px">Online checkout is coming soon. Email us and we&rsquo;ll set your account up on <b>${planLabel(plan)}</b> personally.</div>
+      <div class="text-muted" style="font-size:13px;margin-bottom:16px">Online checkout is coming soon. Email us and we&rsquo;ll switch your account to <b>${planLabel(plan)}</b> personally &mdash; usually the same day.</div>
       <a class="btn btn-primary" id="co-mail" href="${esc(href)}" style="width:100%;display:flex;justify-content:center">Email us to upgrade &middot; ${planLabel(plan)}</a>
       <div style="display:flex;justify-content:space-between;gap:8px;margin-top:10px;font-size:12.5px">
         <button class="btn btn-ghost" type="button" id="co-switch" style="font-size:12.5px;padding:2px 4px">Switch to ${other} &middot; ${planLabel(other)}</button>
@@ -1366,13 +1164,13 @@ function showCheckoutStep(plan) {
   }
   $("checkout-step").innerHTML = `${CORNERS}
     <div style="font-family:var(--font-heading);font-weight:600;font-size:22px;margin-bottom:4px">You&rsquo;re in. One more step.</div>
-    <div class="text-muted" style="font-size:13px;margin-bottom:16px">Finish at Stripe&rsquo;s secure checkout. It renews at <b>${planLabel(plan)}</b> until you cancel, which you can do any time in Settings.</div>
+    <div class="text-muted" style="font-size:13px;margin-bottom:16px">Finish at Stripe&rsquo;s secure checkout. <b>Have a promo code?</b> Enter it there.</div>
     <button class="btn btn-primary" type="button" id="co-go" style="width:100%">Continue to checkout &middot; ${planLabel(plan)}</button>
     <div style="display:flex;justify-content:space-between;gap:8px;margin-top:10px;font-size:12.5px">
       <button class="btn btn-ghost" type="button" id="co-switch" style="font-size:12.5px;padding:2px 4px">Switch to ${other} &middot; ${planLabel(other)}</button>
       <button class="btn btn-ghost" type="button" id="co-later" style="font-size:12.5px;padding:2px 4px">Not now</button>
     </div>
-    <div class="text-muted" style="font-size:11.5px;margin-top:12px"><b>Have a promo code?</b> Enter it at checkout. You&rsquo;ll come straight back here with your account unlocked.</div>`;
+    <div class="text-muted" style="font-size:11.5px;margin-top:12px">Checkout opens in a new tab. Come back here when you&rsquo;re done &mdash; your account unlocks automatically.</div>`;
   $("login-form").hidden = true; $("checkout-step").hidden = false;
   $("login-overlay").hidden = false;
   $("co-go").onclick = () => { $("login-overlay").hidden = true; startCheckout(plan); };
@@ -1385,21 +1183,17 @@ function showCheckoutStep(plan) {
 // lands, and flip the board to Full access without a reload.
 let _upgradeWatch = null;
 function watchForUpgrade(now) {
-  if (!(CLOUD && CLOUD.user)) return;
-  const epoch = AUTH_EPOCH, userId = CLOUD.user.id, sb = CLOUD.sb;
   if (_upgradeWatch) { if (now) _upgradeWatch.burst(); return; }
   let timer = null, tries = 0;
   const stop = () => {
     clearInterval(timer);
     document.removeEventListener("visibilitychange", onBack);
     window.removeEventListener("focus", onBack);
-    if (_upgradeWatch === watch) _upgradeWatch = null;
+    _upgradeWatch = null;
   };
   const check = async () => {
-    if (!isCurrentSession(epoch, userId, sb) || (isPaid() && !PLAN_EXPIRES)) { stop(); return; }
-    const { data } = await sb.from("profiles").select("plan, plan_expires_at").eq("id", userId).maybeSingle();
-    if (!isCurrentSession(epoch, userId, sb)) { stop(); return; }
-    BILLING = null;
+    if (!(CLOUD && CLOUD.user) || (isPaid() && !PLAN_EXPIRES)) { stop(); return; }
+    const { data } = await CLOUD.sb.from("profiles").select("plan, plan_expires_at").eq("id", CLOUD.user.id).maybeSingle();
     if (data && data.plan === "pro" && !data.plan_expires_at) {
       PLAN_TIER = "pro"; PLAN_EXPIRES = null; stop(); renderAccount(); rerender();
       showNotice("You're on Full access — every date, the land check, downloads and lists are unlocked.", 9000);
@@ -1407,58 +1201,16 @@ function watchForUpgrade(now) {
   };
   const burst = () => {
     clearInterval(timer); tries = 0; check();
-    timer = setInterval(() => {
-      if (++tries <= 20) { check(); return; }
-      clearInterval(timer);
-      if (now && isCurrentSession(epoch, userId, sb) && !isPaid())
-        showNotice(`Stripe hasn't confirmed a payment yet. If you finished checkout, reload in a few minutes, or write to ${SUPPORT_EMAIL}.`, 15000);
-    }, 3000);
+    timer = setInterval(() => { if (++tries > 20) clearInterval(timer); else check(); }, 3000);
   };
   const onBack = () => { if (document.visibilityState === "visible") burst(); };
   document.addEventListener("visibilitychange", onBack);
   window.addEventListener("focus", onBack);
-  const watch = { stop, burst };
-  _upgradeWatch = watch;
+  _upgradeWatch = { stop, burst };
   if (now) burst();
 }
 
-// The subscription behind this account, for Settings: when it renews or ends, and
-// whether a payment failed. BILLING: null = not read yet; {} = nothing from Stripe.
-async function refreshPlan() {
-  if (!(CLOUD && CLOUD.user)) return;
-  const epoch = AUTH_EPOCH, userId = CLOUD.user.id, sb = CLOUD.sb;
-  const { data, error } = await sb.from("profiles")
-    .select("plan, plan_expires_at, stripe_customer, billing_status, billing_interval, billing_period_end, billing_cancel_at_end, billing_entitled")
-    .eq("id", userId).maybeSingle();
-  if (!isCurrentSession(epoch, userId, sb)) return;
-  if (error || !data) { const el = $("sub-detail"); if (el) el.textContent = "Couldn't load your billing details just now."; return; }
-  BILLING = data.stripe_customer ? data : {};
-  const tier = data.plan === "pro" ? "pro" : "free";
-  if (tier !== PLAN_TIER || (data.plan_expires_at || null) !== PLAN_EXPIRES) {
-    PLAN_TIER = tier; PLAN_EXPIRES = data.plan_expires_at || null; renderAccount();
-  }
-  if (S.screen === "settings") renderSettings();
-}
-function billingLine() {
-  const b = BILLING || {};
-  if (!b.billing_entitled) return "Your access was set up by us and has no renewal.";
-  const price = b.billing_interval === "year" ? planLabel("yearly") : planLabel("monthly");
-  const on = b.billing_period_end ? fmtDay(b.billing_period_end) : null;
-  if (b.billing_status === "past_due") return `<b style="color:var(--color-danger)">Your last payment didn&rsquo;t go through.</b> Update your card under Manage billing to keep full access.`;
-  if (b.billing_cancel_at_end) return `Cancelled. You keep full access${on ? ` until <b>${esc(on)}</b>` : " until the end of the period you paid for"}, and you won&rsquo;t be charged again.`;
-  return `${price}${on ? `, renews <b>${esc(on)}</b>` : ""}. Cancel any time under Manage billing.`;
-}
-
-function clearAuthDeepLink() {
-  const p = new URLSearchParams(location.search);
-  ["plan", "signup", "code", "upgraded", "billing"].forEach((k) => p.delete(k));
-  const qs = p.toString();
-  history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
-}
-
 function afterSignedIn() {
-  clearAuthDeepLink();
-  if (RETURNED_FROM_PORTAL) { RETURNED_FROM_PORTAL = false; BILLING = null; go("settings"); }
   if (RETURNED_FROM_CHECKOUT) {
     RETURNED_FROM_CHECKOUT = false;
     if (isPaid()) showNotice("You're on Full access — welcome aboard.", 9000);
@@ -1490,21 +1242,23 @@ function readDeepLink() {
   const plan = p.get("plan");
   if (plan === "monthly" || plan === "yearly") PENDING_PLAN = plan;
   RETURNED_FROM_CHECKOUT = p.has("upgraded");
-  RETURNED_FROM_PORTAL = p.has("billing");
   const code = (p.get("code") || "").trim();
   if (code) PENDING_CODE = code.toUpperCase().slice(0, 40);
   const signup = p.has("signup");
-  return signup || PENDING_PLAN || PENDING_CODE ? "signup" : RETURNED_FROM_CHECKOUT || RETURNED_FROM_PORTAL ? "signin" : null;
+  if (plan || signup || code || RETURNED_FROM_CHECKOUT) {
+    ["plan", "signup", "code", "upgraded"].forEach((k) => p.delete(k));
+    const qs = p.toString();
+    history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+  }
+  return signup || PENDING_PLAN || PENDING_CODE ? "signup" : RETURNED_FROM_CHECKOUT ? "signin" : null;
 }
 
 function wireLogin() {
-  $("login-cancel").onclick = () => { ++AUTH_FORM_VERSION; $("login-overlay").hidden = true; PENDING_PLAN = null; };
+  $("login-cancel").onclick = () => { $("login-overlay").hidden = true; PENDING_PLAN = null; };
   $("login-code").oninput = () => { $("login-sub").innerHTML = authSub(); };
   $("login-form").onsubmit = async (e) => {
     e.preventDefault();
-    if (!CLOUD || $("login-submit").disabled) return;
-    const formVersion = AUTH_FORM_VERSION, epoch = AUTH_EPOCH, client = CLOUD.sb;
-    const fresh = () => AUTH_FORM_VERSION === formVersion && AUTH_EPOCH === epoch && CLOUD && CLOUD.sb === client;
+    if (!CLOUD) return;
     const email = $("login-email").value.trim(), pass = $("login-pass").value;
     $("login-error").textContent = "";
     $("login-submit").disabled = true;
@@ -1518,7 +1272,6 @@ function wireLogin() {
           res = await fetch(SIGNUP_FN_URL, { method: "POST", headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ email, password: pass, name, code }) });
           out = await res.json().catch(() => ({}));
-          if (!fresh()) return;
         } catch (netErr) { throw new Error("Couldn't reach the server — check your connection and try again."); }
         if (res.status === 409) {
           setAuthMode("signin");
@@ -1528,15 +1281,12 @@ function wireLogin() {
           return;
         }
         if (!res.ok) throw new Error(out.message || "Couldn't create the account — please try again.");
-        PENDING_NAME = name || null; PENDING_SIGNUP_EMAIL = email;
+        PENDING_NAME = name || null;
         JUST_STARTED_TRIAL = !!out.trial_days;
       }
-      if (!fresh()) return;
       await cloudSignIn(email, pass);
-      if (!fresh()) return;
       $("login-pass").value = "";
     } catch (err) {
-      if (!fresh()) return;
       const raw = (err && err.message) || "";
       const msg = raw.toLowerCase();
       $("login-error").textContent =
@@ -1547,16 +1297,13 @@ function wireLogin() {
               ? "Too many attempts — wait a minute and try again."
               : "Couldn't sign in (" + (raw || "network") + ").";
     }
-    if (fresh()) $("login-submit").disabled = false;
+    $("login-submit").disabled = false;
   };
   $("login-forgot").onclick = async () => {
     if (!CLOUD) return;
     const email = $("login-email").value.trim();
     if (!email) { $("login-error").textContent = "Type your email above first, then tap Forgot password."; return; }
-    const epoch = AUTH_EPOCH, client = CLOUD.sb, formVersion = AUTH_FORM_VERSION;
-    let error;
-    try { ({error} = await client.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname })); } catch (e) { error = e; }
-    if (AUTH_EPOCH !== epoch || AUTH_FORM_VERSION !== formVersion || !CLOUD || CLOUD.sb !== client) return;
+    const { error } = await CLOUD.sb.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
     $("login-error").innerHTML = error
       ? "Couldn't send the reset email (" + esc(error.message) + ")."
       : `If ${esc(email)} has an account, a reset link is on its way. Nothing after a few minutes? Email <a href="mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(BRAND + " password reset")}">${SUPPORT_EMAIL}</a>.`;
@@ -1864,7 +1611,7 @@ async function loadFeed() {
       META = j; DATA = j.records.map(mapRecord);
       // Seed this team's buy-box from the feed's default the first time
       // there's nothing saved yet (new team, or first load ever).
-      if (!buybox) buybox = defaultBuybox();
+      if (!buybox) buybox = j.default_buybox ? { ...EMPTY_BUYBOX, ...j.default_buybox } : { ...EMPTY_BUYBOX };
       recomputeBuybox();
       return true;
     } catch (e) { /* try next */ }
@@ -2623,7 +2370,6 @@ const REPORTALL = {
   minZoom: 14,                    // parcels typically only render above this zoom
   attribution: "Parcels &copy; ReportAll USA",
 };
-let _lotPin = null;   // the address pin, until the lot lines replace it
 let _parcelMap = null, _detailSat = true;   // parcel map basemap: satellite by default
 // A WKT POLYGON / MULTIPOLYGON (lng-lat order, as ReportAll returns it) ->
 // Leaflet ring arrays ([lat,lng]). Returns [] on anything it can't parse, so a
@@ -2648,94 +2394,19 @@ function wktToLatLngs(wkt) {
   return rings;
 }
 
-// ---------- lot lines (State of Florida parcel map, looked up when a parcel opens) ----------
-// The feed has no lot outlines. Florida publishes every county's, compiled by the
-// Department of Revenue from the county property appraisers, free to use. Found
-// by parcel number, so a match is this parcel and not a neighbor; no match means
-// no outline, never a guess.
-const LOTS_Q = "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query";
-// The state numbers the counties 11 to 77 in this order (Miami-Dade files under "Dade").
-const LOT_COUNTIES = ("alachua baker bay bradford brevard broward calhoun charlotte citrus clay collier columbia miamidade desoto dixie "
-  + "duval escambia flagler franklin gadsden gilchrist glades gulf hamilton hardee hendry hernando highlands hillsborough holmes "
-  + "indianriver jackson jefferson lafayette lake lee leon levy liberty madison manatee marion martin monroe nassau okaloosa "
-  + "okeechobee orange osceola palmbeach pasco pinellas polk putnam stjohns stlucie santarosa sarasota seminole sumter suwannee "
-  + "taylor union volusia wakulla walton washington").split(" ");
-// These auctions list the appraiser's account number, which the state keeps in a
-// second column that is too slow to search without knowing roughly where to look.
-const LOT_BY_ACCOUNT = new Set(["brevard", "citrus", "hernando", "hillsborough"]);
-const lotCounty = (p) => String(p.county || "").toLowerCase().replace(/[^a-z]/g, "");
-// The ways the state may have written this parcel number.
-function lotIds(p) {
-  const raw = String(p.parcel || "").trim(), bare = raw.replace(/[^A-Za-z0-9]/g, ""), county = lotCounty(p);
-  const cut = (sep, ...sizes) => { let i = 0; return sizes.map((n) => bare.slice(i, i += n)).join(sep); };
-  const ids = [raw, bare, raw.replace(/-/g, " "), raw.replace(/ /g, "")];
-  if (county === "duval") ids.push(bare + "R");
-  if (county === "clay" && bare.length === 17) ids.push(cut("-", 2, 2, 2, 6, 3, 2));
-  if (county === "flagler" && bare.length === 19) ids.push(cut("-", 2, 2, 2, 4, 5, 4));
-  if (county === "lake" && bare.length === 18) ids.push(cut("-", 2, 2, 2, 4, 3, 5));
-  if (county === "leon" && bare.length === 11) ids.push(bare.slice(0, 6) + "  " + bare.slice(6));
-  if (county === "pinellas") { const t = raw.split("-"); if (t.length === 6) ids.push([t[2], t[1], t[0], ...t.slice(3)].join(" ")); }
-  // Lehigh Acres: the state adds the quarter section (L1 to L4) and drops two zeros.
-  const lehigh = county === "lee" && /^(\d{6})(\d{2})00(\d{3})(\w{4})$/.exec(bare);
-  if (lehigh) for (const n of [1, 2, 3, 4]) ids.push(`${lehigh[1]}L${n}${lehigh[2]}${lehigh[3]}${lehigh[4]}`);
-  return [...new Set(ids)].filter(Boolean);
-}
-async function lotQuery(where, extra = "") {
-  const r = await fetch(`${LOTS_Q}?f=json&where=${encodeURIComponent(where)}&outFields=PARCEL_ID&returnGeometry=true&outSR=4326&geometryPrecision=6${extra}`);
-  if (!r.ok) throw new Error("lots " + r.status);
-  const j = await r.json();
-  if (j.error || !Array.isArray(j.features)) throw new Error("lots error");
-  return j.features.filter((f) => f.geometry && (f.geometry.rings || []).length);
-}
-async function lotFind(p) {
-  const no = LOT_COUNTIES.indexOf(lotCounty(p)) + 11;
-  if (no < 11 || !p.parcel) return null;
-  const q = (v) => "'" + String(v).replace(/'/g, "''") + "'", placed = p.lat != null && p.lng != null;
-  let hits = [];
-  if (!LOT_BY_ACCOUNT.has(lotCounty(p))) hits = await lotQuery(`CO_NO=${no} AND PARCEL_ID IN (${lotIds(p).map(q).join(",")})`);
-  else if (placed) hits = await lotQuery(`CO_NO=${no} AND ALT_KEY=${q(p.parcel)}`, "&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects"
-    + "&geometry=" + [p.lng - 0.006, p.lat - 0.006, p.lng + 0.006, p.lat + 0.006].join(","));
-  // Two different parcels answering to one number is not an answer.
-  if (!hits.length || new Set(hits.map((f) => f.attributes.PARCEL_ID)).size > 1) return null;
-  const rings = hits.flatMap((f) => f.geometry.rings).filter((r) => r.length > 3);
-  // An outline miles from the street address is somebody else's.
-  if (!rings.length || (placed && Math.min(...rings.map((r) => lcLineGap([[p.lng, p.lat]], r))) > 3000)) return null;
-  return "MULTIPOLYGON(" + rings.map((r) => "((" + r.map((c) => c[0] + " " + c[1]).join(", ") + "))").join(", ") + ")";
-}
-const LOT_ASKED = {};   // one lookup per parcel; a failed one may be tried again
-function lotLines(p) {
-  if (p.geometry) return Promise.resolve(true);
-  return LOT_ASKED[p.id] = LOT_ASKED[p.id] || lotFind(p).then((wkt) => {
-    if (!wkt) return false;
-    p.geometry = wkt; p.lotLines = "state";
-    const at = parcelLatLng({ geometry: wkt });
-    if (at) [p.lat, p.lng] = at;      // the lot itself, not the curb in front of it
-    return true;
-  }).catch(() => { delete LOT_ASKED[p.id]; return false; });
-}
-// Draw them into the open page without disturbing someone who is typing a note.
-function showLotLines(p) {
-  if (S.screen !== "detail" || S.selId !== p.id) return;
-  const typing = /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || "");
-  const msg = document.getElementById("lc-msg");
-  if (document.getElementById("parcelmap") && _parcelMap && (msg || typing)) {
-    drawLot(_parcelMap, p);
-    const btn = document.getElementById("run-landcheck");
-    if (msg && btn && !btn.disabled) msg.innerHTML = lcIntro(p);
-  } else if (!typing) renderDetail();
-}
-const lcIntro = (p) => p.geometry
-  ? "Check the dirt &mdash; is it wet, in a flood zone, or landlocked? Runs live on the public wetlands, flood and road maps."
-  : "Check the dirt &mdash; is it wet or in a flood zone? Runs live on the public wetlands and flood maps.";
-
 // ---------- on-demand land check (free public GIS, runs in the browser) ----------
 // The "dirt" research MADD asked for, run only when someone clicks: is the
 // parcel wet (USFWS National Wetlands Inventory), in a FEMA flood zone, or
-// landlocked (nearest mapped road, US Census Bureau)? No key, no server, nothing pulled until
+// landlocked (nearest OSM public road)? No key, no server, nothing pulled until
 // asked; the result is cached per parcel in this browser (and a feed-side bulk
 // pass can pre-fill it). Every call is guarded — a source that doesn't answer
 // is "unknown", never an error.
 const LC_MEM = {};
+function landCheckCached(p) {
+  if (LC_MEM[p.id]) return LC_MEM[p.id];
+  try { const s = localStorage.getItem("tdd_lc_" + p.id); if (s) return (LC_MEM[p.id] = lcNoRoadGuess(JSON.parse(s))); } catch (e) {}
+  return lcNoRoadGuess(p.landCheck) || null;
+}
 // A location looked up from a street address sits beside that street by
 // definition, so it can't show whether the lot has road access. Results saved
 // before this was understood are corrected when they are read back.
@@ -2743,118 +2414,64 @@ const LC_ROAD_NOT_CHECKED = "Access: not checked. We only have a street address 
 function lcNoRoadGuess(r) {
   if (!r || r.from !== "centroid" || (r.access && r.access.by_address)) return r;
   const flagged = (r.wetland || {}).status === "wetland" || (r.flood || {}).status === "sfha";
-  const read = [r.wetland, r.flood].filter((d) => d && d.status !== "unknown").length;
-  return { ...r, access: { status: "unknown", by_address: true }, verdict: !read ? "unknown" : flagged || read < 2 ? "review" : "clear",
+  const read = [r.wetland, r.flood].some((d) => d && d.status !== "unknown");
+  return { ...r, access: { status: "unknown", by_address: true }, verdict: flagged ? "review" : read ? "clear" : "unknown",
            reasons: [...(r.reasons || []).filter((x) => !/^Access:/.test(x)), LC_ROAD_NOT_CHECKED] };
 }
-function landCheckCached(p) {
-  let r = LC_MEM[p.id];
-  if (!r) try { const s = localStorage.getItem("tdd_lc_" + p.id); if (s) r = LC_MEM[p.id] = lcNoRoadGuess(JSON.parse(s)); } catch (e) {}
-  r = r || lcNoRoadGuess(p.landCheck) || null;
-  return r && r.from === "centroid" && p.geometry ? null : r;   // lot lines arrived since: worth running again
-}
 const LC_SFHA = new Set(["A", "AE", "AH", "AO", "AR", "A99", "V", "VE"]);
-// Census road classes (MTFCC) a lot can be reached from: state and county roads,
-// local streets, frontage roads, alleys. Interstates and ramps are left out on
-// purpose: touching one is not a way in. S1740 is a private ranch or service road.
-const LC_ROADS = new Set(["S1200", "S1400", "S1640", "S1730"]);
-const LC_PRIVATE_ROADS = new Set(["S1740"]);
-// Official public NWI REST host (its old mirror is gone). (www.fws.gov/wetlands/...
+const LC_ROADS = new Set(["motorway", "trunk", "primary", "secondary", "tertiary",
+                          "unclassified", "residential", "living_street", "service"]);
+// Official public NWI REST host first, mirror second. (www.fws.gov/wetlands/...
 // is the website behind a WAF, not an API — it 403s — so it's not listed.)
 const NWI_Q = [
   "https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0/query",
+  "https://fwsprimary.wim.usgs.gov/server/rest/services/Wetlands/MapServer/0/query",
 ];
 const FEMA_Q = "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query";
-// US Census Bureau road centerlines: a US government work, so free for a paid app.
-// Layer 1 is secondary roads, layer 2 local roads (and their private/trail classes).
-const ROADS_Q = [1, 2].map((n) => `https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation_LargeScale/MapServer/${n}/query`);
+const OVERPASS_MIRRORS = ["https://overpass-api.de/api/interpreter",
+                          "https://overpass.kumi.systems/api/interpreter"];
+async function lcOverpass(q) {
+  for (const url of OVERPASS_MIRRORS) {
+    try { const r = await fetch(url + "?data=" + encodeURIComponent(q)); if (r.ok) return await r.json(); } catch (e) {}
+  }
+  throw new Error("overpass unreachable");
+}
 function lcAttr(a, name) {   // read a field by bare name, tolerating a layer-qualified key (Wetlands.WETLAND_TYPE)
   if (a[name] != null) return a[name];
   for (const k in a) if (k.split(".").pop() === name) return a[k];
   return null;
 }
-// Shortest distance in metres between two lines, each a list of [lng,lat]. Works
-// on whole segments, not just corner points: a straight country road can run
-// half a mile between two points.
-function lcLineGap(a, b) {
-  const lat0 = a[0][1] * Math.PI / 180, kx = 111320 * Math.cos(lat0), ky = 110940;
-  const xy = (q) => [(q[0] - a[0][0]) * kx, (q[1] - a[0][1]) * ky];
-  const A = a.map(xy), B = b.map(xy);
-  const toSeg = (p, u, v) => {
-    const dx = v[0] - u[0], dy = v[1] - u[1], len = dx * dx + dy * dy;
-    const t = len ? Math.max(0, Math.min(1, ((p[0] - u[0]) * dx + (p[1] - u[1]) * dy) / len)) : 0;
-    return Math.hypot(p[0] - u[0] - t * dx, p[1] - u[1] - t * dy);
-  };
-  const side = (u, v, p) => Math.sign((v[0] - u[0]) * (p[1] - u[1]) - (v[1] - u[1]) * (p[0] - u[0]));
-  let best = Infinity;
-  for (let i = 0; i < Math.max(1, A.length - 1); i++) for (let j = 0; j < Math.max(1, B.length - 1); j++) {
-    const p = A[i], q = A[i + 1] || p, u = B[j], v = B[j + 1] || u;
-    if (side(p, q, u) * side(p, q, v) < 0 && side(u, v, p) * side(u, v, q) < 0) return 0;
-    best = Math.min(best, toSeg(p, u, v), toSeg(q, u, v), toSeg(u, p, q), toSeg(v, p, q));
-  }
-  return best;
-}
-// Only for a real lot outline. A location looked up from a street address is placed
-// beside that street by definition, so it would "have road access" every time.
-// roads: ArcGIS features ({attributes, geometry:{paths}}); g: what lcGeom returned.
-function lcAccess(roads, g) {
-  const nearest = (classes, rings) => {
-    let d = Infinity;
-    for (const f of roads) if (classes.has(lcAttr(f.attributes || {}, "MTFCC")))
-      for (const path of (f.geometry && f.geometry.paths) || []) if (path.length)
-        for (const ring of rings) d = Math.min(d, lcLineGap(path, ring));
-    return d;
-  };
-  const m = (d) => Number.isFinite(d) ? Math.round(d) : null;
-  const edge = nearest(LC_ROADS, g.rings), nearest_road_m = m(edge);
-  if (edge <= 35) return { status: "frontage", nearest_road_m };
-  if (edge < 150) return { status: "verify", nearest_road_m };
-  if (nearest(LC_PRIVATE_ROADS, g.rings) <= 35) return { status: "verify", nearest_road_m, private_road: true };
-  return { status: "landlocked", nearest_road_m };
+function lcHaversine(a, b) {   // a,b = [lng,lat]
+  const R = 6371000, r = Math.PI / 180;
+  const dLat = (b[1] - a[1]) * r, dLng = (b[0] - a[0]) * r;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
 }
 function lcGeom(p) {
-  let rings = (p.geometry ? wktToLatLngs(p.geometry) : []).map((ring) => ring.map(([lat, lng]) => [lng, lat]));
-  const fromBoundary = rings.length > 0;
-  if (!fromBoundary && p.lat != null && p.lng != null) {
+  const pts = [];   // [lng,lat]
+  const rings = p.geometry ? wktToLatLngs(p.geometry) : [];
+  for (const ring of rings) for (const [lat, lng] of ring) pts.push([lng, lat]);
+  const fromBoundary = pts.length > 0;
+  if (!pts.length && p.lat != null && p.lng != null) {
     const d = 0.0009;
-    rings = [[[p.lng - d, p.lat - d], [p.lng + d, p.lat - d], [p.lng + d, p.lat + d], [p.lng - d, p.lat + d]]];
+    pts.push([p.lng - d, p.lat - d], [p.lng + d, p.lat - d], [p.lng + d, p.lat + d], [p.lng - d, p.lat + d]);
   }
-  const pts = rings.flat();   // [lng,lat]
   if (!pts.length) return null;
-  for (const ring of rings) ring.push(ring[0]);   // close the outline so its last side counts
   const xs = pts.map((q) => q[0]), ys = pts.map((q) => q[1]);
   return {
     bbox: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)],
     cen: [xs.reduce((a, b) => a + b, 0) / xs.length, ys.reduce((a, b) => a + b, 0) / ys.length],
-    rings, from: fromBoundary ? "boundary" : "centroid",
+    boundary: pts, from: fromBoundary ? "boundary" : "centroid",
   };
 }
-// What the map shows on the lot itself, or inside the box around an address.
-async function lcArcgis(url, g, outFields) {
-  const lot = g.from === "boundary";
-  const body = new URLSearchParams({ f: "json", inSR: "4326", spatialRel: "esriSpatialRelIntersects", outFields, returnGeometry: "false",
-    geometryType: lot ? "esriGeometryPolygon" : "esriGeometryEnvelope",
-    geometry: lot ? JSON.stringify({ rings: g.rings, spatialReference: { wkid: 4326 } }) : g.bbox.join(",") });
-  const r = await (lot ? fetch(url, { method: "POST", body }) : fetch(url + "?" + body));
+async function lcArcgis(url, bbox, outFields) {
+  const q = `${url}?f=json&geometry=${bbox.join(",")}&geometryType=esriGeometryEnvelope`
+    + `&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=${encodeURIComponent(outFields)}&returnGeometry=false`;
+  const r = await fetch(q);
   if (!r.ok) throw new Error("gis " + r.status);
   const j = await r.json();
   if (j.error) throw new Error("gis error");
   return (j.features || []).map((f) => f.attributes || {});
-}
-// Every mapped road within reach of the parcel. Throws unless all layers answer:
-// half a road map would call a lot landlocked when it isn't.
-async function lcRoadsNear(g) {
-  const pad = 400, dy = pad / 110940, dx = pad / (111320 * Math.cos(g.cen[1] * Math.PI / 180));
-  const box = [g.bbox[0] - dx, g.bbox[1] - dy, g.bbox[2] + dx, g.bbox[3] + dy].join(",");
-  const layers = await Promise.all(ROADS_Q.map(async (url) => {
-    const r = await fetch(`${url}?f=json&geometry=${box}&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326`
-      + "&spatialRel=esriSpatialRelIntersects&outFields=MTFCC&returnGeometry=true");
-    if (!r.ok) throw new Error("roads " + r.status);
-    const j = await r.json();
-    if (j.error || !Array.isArray(j.features) || j.exceededTransferLimit) throw new Error("roads error");
-    return j.features;
-  }));
-  return layers.flat();
 }
 async function lcArcgisPoint(url, cen, outFields) {   // cen = [lng,lat]
   const geom = encodeURIComponent(JSON.stringify({ x: cen[0], y: cen[1], spatialReference: { wkid: 4326 } }));
@@ -2867,7 +2484,6 @@ async function lcArcgisPoint(url, cen, outFields) {   // cen = [lng,lat]
   return (j.features || []).map((f) => f.attributes || {});
 }
 async function lcRun(p) {
-  await lotLines(p);
   const g = lcGeom(p);
   if (!g) return { verdict: "unknown", reasons: ["No parcel location to check"],
                    wetland: { status: "unknown" }, flood: { status: "unknown" }, access: { status: "unknown" } };
@@ -2878,7 +2494,7 @@ async function lcRun(p) {
     // with the layer name (Wetlands.WETLAND_TYPE), so naming a bare field draws a
     // 400. Envelope first (full parcel extent); centroid point as a fallback on
     // the same host in case the envelope is rejected or times out.
-    try { f = await lcArcgis(nwi, g, "*"); }
+    try { f = await lcArcgis(nwi, g.bbox, "*"); }
     catch (e) { try { f = await lcArcgisPoint(nwi, g.cen, "*"); } catch (e2) {} }
     if (f) {
       wet = f.length ? { status: "wetland", types: [...new Set(f.map((a) => (lcAttr(a, "WETLAND_TYPE") || "").trim()).filter(Boolean))] } : { status: "none" };
@@ -2886,51 +2502,60 @@ async function lcRun(p) {
     }
   }
   try {
-    const f = await lcArcgis(FEMA_Q, g, "FLD_ZONE");
+    const f = await lcArcgis(FEMA_Q, g.bbox, "FLD_ZONE");
     const zones = [...new Set(f.map((a) => (a.FLD_ZONE || "").trim()).filter(Boolean))];
     const sfha = zones.filter((z) => LC_SFHA.has(z));
     flood = !zones.length ? { status: "none" } : { status: sfha.length ? "sfha" : "mapped", zones, sfha_zones: sfha };
   } catch (e) {}
-  const byAddress = g.from === "centroid", where = byAddress ? "within about 100 m of the address" : "on the parcel";
-  if (byAddress) access = { status: "unknown", by_address: true };
-  else try { access = lcAccess(await lcRoadsNear(g), g); } catch (e) {}
+  if (g.from === "centroid") access = { status: "unknown", by_address: true };
+  else try {
+    const [lng, lat] = g.cen;
+    const oq = `[out:json][timeout:20];way(around:350,${lat},${lng})[highway];out geom;`;
+    const els = (await lcOverpass(oq)).elements || [];
+    let nearest = null;
+    for (const el of els) {
+      if (!LC_ROADS.has((el.tags || {}).highway)) continue;
+      for (const nd of el.geometry || []) for (const bp of g.boundary) {
+        const d = lcHaversine([nd.lon, nd.lat], bp);
+        if (nearest == null || d < nearest) nearest = d;
+      }
+    }
+    access = nearest == null ? { status: "landlocked", nearest_road_m: null }
+      : nearest <= 35 ? { status: "frontage", nearest_road_m: Math.round(nearest) }
+      : nearest >= 150 ? { status: "landlocked", nearest_road_m: Math.round(nearest) }
+      : { status: "verify", nearest_road_m: Math.round(nearest) };
+  } catch (e) {}
   // Always give a plain read of ALL THREE, whether they flag or not — so the
   // card says "no wetland here" out loud instead of going silent when a parcel
   // is clean. avoid/review only trip on real problems; the verdict is unchanged.
   let avoid = false, review = false;
   let wetLine;
-  if (wet.status === "wetland") { review = true; wetLine = "Wetland: mapped " + where + " (" + (wet.types || []).join(", ") + ") — confirm"; }
-  else if (wet.status === "none") wetLine = "Wetland: none mapped " + where;
+  if (wet.status === "wetland") { review = true; wetLine = "Wetland: mapped on the parcel (" + (wet.types || []).join(", ") + ") — confirm"; }
+  else if (wet.status === "none") wetLine = "Wetland: none mapped on the parcel";
   else wetLine = "Wetland: couldn’t read the map — check it yourself";
   let floodLine;
-  if (flood.status === "sfha") { review = true; floodLine = "Flood: " + (byAddress ? "FEMA high-risk zone " + where : "in a FEMA high-risk zone") + " (" + (flood.sfha_zones || []).join(", ") + ")"; }
+  if (flood.status === "sfha") { review = true; floodLine = "Flood: in a FEMA high-risk zone (" + (flood.sfha_zones || []).join(", ") + ")"; }
   else if (flood.status === "mapped") floodLine = "Flood: outside the FEMA high-risk zone" + ((flood.zones || []).length ? " (zone " + flood.zones.join(", ") + ")" : "");
   else if (flood.status === "none") floodLine = "Flood: not in a mapped FEMA flood zone";
   else floodLine = "Flood: couldn’t read the map — check it yourself";
   let accessLine;
-  if (access.status === "landlocked") { avoid = true; accessLine = "Access: no road mapped on the parcel" + (access.nearest_road_m ? ` — nearest ~${access.nearest_road_m} m away` : "") + " — likely landlocked"; }
-  else if (access.status === "verify") { review = true; accessLine = access.private_road
-    ? "Access: only a private road is mapped next to the parcel — confirm you’d have the right to use it"
-    : `Access: nearest road ~${access.nearest_road_m} m away — confirm legal access`; }
-  else if (access.status === "frontage") accessLine = `Access: a mapped road runs along the parcel (~${access.nearest_road_m} m)`;
+  if (access.status === "landlocked") { avoid = true; accessLine = "Access: no public road on the parcel" + (access.nearest_road_m ? ` — nearest ~${access.nearest_road_m} m away` : "") + " — likely landlocked"; }
+  else if (access.status === "verify") { review = true; accessLine = `Access: nearest public road ~${access.nearest_road_m} m away — confirm legal access`; }
+  else if (access.status === "frontage") accessLine = `Access: a public road runs along the parcel (~${access.nearest_road_m} m)`;
   else if (access.by_address) accessLine = LC_ROAD_NOT_CHECKED;
   else accessLine = "Access: couldn’t read the road map — check it yourself";
   const reasons = [wetLine, floodLine, accessLine];
-  // A map we couldn't read is not a clean result.
-  if ([wet, flood, access].some((d) => d.status === "unknown" && !d.by_address)) review = true;
   let verdict = avoid ? "avoid" : review ? "review" : "clear";
-  if ([wet, flood, access].every((d) => d.status === "unknown")) verdict = "unknown";
+  if (verdict === "clear" && [wet, flood, access].every((d) => d.status === "unknown")) verdict = "unknown";
   return { verdict, reasons, wetland: wet, flood, access, from: g.from, checked_at: new Date().toISOString() };
 }
 function runLandCheck(p) {
   if (!isPaid()) { openUpgrade(); return; }   // land check is a paid feature
-  const epoch = AUTH_EPOCH, userId = CLOUD && CLOUD.user && CLOUD.user.id, sb = CLOUD && CLOUD.sb;
   const btn = document.getElementById("run-landcheck");
   const msg = document.getElementById("lc-msg");
   if (btn) { btn.disabled = true; btn.textContent = "Checking…"; }
-  if (msg) msg.innerHTML = `<span class="ai-spin"></span> ${p.geometry ? "Checking wetlands, flood and road access…" : "Checking wetlands and flood…"}`;
+  if (msg) msg.innerHTML = '<span class="ai-spin"></span> Checking wetlands and flood…';
   lcRun(p).then((res) => {
-    if (!isCurrentSession(epoch, userId, sb)) return;
     LC_MEM[p.id] = res;
     try { localStorage.setItem("tdd_lc_" + p.id, JSON.stringify(res)); } catch (e) {}
     if (res.verdict === "unknown") {
@@ -2946,7 +2571,6 @@ function runLandCheck(p) {
     }, p);
     if (S.screen === "detail" && S.selId === p.id) renderDetail();
   }).catch(() => {
-    if (!isCurrentSession(epoch, userId, sb)) return;
     setResearch(p.id, "landCheck", { state: "couldntCheck", checkedAt: nowIso(), source: "land check" }, p);
     if (S.screen === "detail" && S.selId === p.id) renderDetail();
   });
@@ -2964,7 +2588,7 @@ function initParcelMap(p) {
   if (!window.L || p.lat == null || p.lng == null) return;
   const el = document.getElementById("parcelmap");
   if (!el) return;
-  if (_parcelMap) { try { _parcelMap.stop(); _parcelMap.remove(); } catch (e) {} _parcelMap = null; _lotPin = null; }
+  if (_parcelMap) { try { _parcelMap.remove(); } catch (e) {} _parcelMap = null; }
   el.classList.toggle("map-glow", !_detailSat);   // dark-theme tint on street tiles only
   const map = L.map(el, { zoomControl: false, scrollWheelZoom: false, attributionControl: true }).setView([p.lat, p.lng], 17);
   _parcelMap = map;
@@ -2976,26 +2600,21 @@ function initParcelMap(p) {
       minZoom: REPORTALL.minZoom, maxZoom: 20, opacity: 1, attribution: REPORTALL.attribution,
     }).addTo(map);
   }
-  drawLot(map, p);
-  // The container is laid out after innerHTML; let Leaflet re-measure it.
-  setTimeout(() => { try { map.invalidateSize(); } catch (e) {} }, 60);
-}
-// The real lot lines: outline the parcel boundary in gold and frame the map to
-// it, with a centered acreage label — so the card shows the exact parcel.
-function drawLot(map, p) {
-  if (_lotPin) { _lotPin.remove(); _lotPin = null; }
+  // The real lot lines: outline the parcel boundary in gold and frame the map to
+  // it, with a centered acreage label — so the card shows the exact parcel.
   const rings = wktToLatLngs(p.geometry);
   if (rings.length) {
     const poly = L.polygon(rings, {
       color: "#d9a92a", weight: 2.5, opacity: 1, fillColor: "#e6c25a", fillOpacity: 0.3,
-      attribution: p.lotLines === "state" ? "Lot lines: county property appraisers, FL Dept. of Revenue" : "",
     }).addTo(map);
     if (p.acreage) poly.bindTooltip(esc(p.acreage) + " ac", { permanent: true, direction: "center", className: "ac" });
-    try { map.fitBounds(poly.getBounds(), { padding: [26, 26], maxZoom: 18, animate: false }); } catch (e) {}
+    try { map.fitBounds(poly.getBounds(), { padding: [26, 26], maxZoom: 18 }); } catch (e) {}
   } else {
-    _lotPin = L.circleMarker([p.lat, p.lng], { radius: 7, color: "#fff", weight: 2, fillColor: "#c6a147", fillOpacity: 1 })
+    L.circleMarker([p.lat, p.lng], { radius: 7, color: "#fff", weight: 2, fillColor: "#c6a147", fillOpacity: 1 })
       .addTo(map).bindPopup("Parcel " + p.parcel);
   }
+  // The container is laid out after innerHTML; let Leaflet re-measure it.
+  setTimeout(() => { try { map.invalidateSize(); } catch (e) {} }, 60);
 }
 
 function renderDetail() {
@@ -3029,9 +2648,9 @@ function renderDetail() {
   const landText = !isPaid()
     ? `<span style="display:block;margin-bottom:10px">The land check &mdash; is it wet or in a FEMA flood zone, read live from the public maps &mdash; is a paid feature.</span>${upgradeChip("Unlock the land check")}`
     : (lc && lc.verdict && lc.verdict !== "unknown")
-    ? `<b>${LC_LABEL[lc.verdict] || "Checked"}.</b> ${esc((lc.reasons || []).join(" · "))} &mdash; read live from the National Wetlands${lc.from === "centroid" ? " and FEMA flood maps" : ", FEMA flood and road maps, using the county appraiser&rsquo;s lot lines, which are not a survey"}. Confirm it yourself on the maps linked above.`
+    ? `<b>${LC_LABEL[lc.verdict] || "Checked"}.</b> ${esc((lc.reasons || []).join(" · "))} &mdash; read live from the National Wetlands and FEMA flood maps${lc.from === "centroid" ? " (from the parcel's point, not its full boundary — confirm)" : ""}. Confirm it yourself on the maps linked above.`
     : canRunLc
-      ? `<span id="lc-msg" style="display:block;margin-bottom:10px">${lcIntro(p)}</span>
+      ? `<span id="lc-msg" style="display:block;margin-bottom:10px">Check the dirt &mdash; is it wet or in a flood zone? Runs live on the public wetlands and flood maps.</span>
          <button id="run-landcheck" class="btn btn-secondary" style="font-size:15px;padding:11px 24px">Run land check</button>`
       : `The county didn&rsquo;t publish coordinates for this parcel, so it can&rsquo;t be auto-checked. Use the wetlands, flood and satellite map links above to eyeball it.`;
   const findings = [
@@ -3076,7 +2695,7 @@ function renderDetail() {
       <div style="display:flex;flex-direction:column;gap:26px;min-width:0">
         <div style="position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)">
           ${ll
-            ? `<div id="parcelmap" style="height:400px;isolation:isolate"></div>
+            ? `<div id="parcelmap" style="height:400px"></div>
                <div style="position:absolute;top:12px;right:12px;z-index:5;display:inline-flex;border-radius:999px;overflow:hidden;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)">
                  <button class="seg3 ${!_detailSat ? "on" : ""}" data-detmap="map" style="padding:7px 16px">Map</button>
                  <button class="seg3 ${_detailSat ? "on" : ""}" data-detmap="sat" style="padding:7px 16px">Satellite</button>
@@ -3257,7 +2876,6 @@ function renderDetail() {
     if (pv) pv.onclick = () => stepParcel(-1);
     if (nx) nx.onclick = () => stepParcel(1); }
   initParcelMap(p);
-  if (!p.geometry && !LOT_ASKED[p.id]) lotLines(p).then((found) => { if (found) showLotLines(p); });
   // Map / Satellite toggle on the parcel map.
   $("scr-detail").querySelectorAll("[data-detmap]").forEach((b) => b.onclick = () => {
     const sat = b.dataset.detmap === "sat";
@@ -4194,71 +3812,6 @@ function openPasswordBox(msg) {
   box.hidden = false; $("pw-msg").textContent = msg || ""; $("pw-new").focus();
 }
 
-// Older unscoped and signed-out browser work is never auto-assigned to an account.
-function recoveryData(source) {
-  const out = {};
-  for (const key of ["tdd_interest","tdd_lists","tdd_recent","tdd_prefs","tdd_buybox"]) {
-    try { out[key] = JSON.parse(localStorage.getItem(source === "guest" ? `tdd_cache_v2:guest:${key}` : key)); }
-    catch { out[key] = null; }
-  }
-  return out;
-}
-function hasRecoveryData(source) {
-  const data = recoveryData(source);
-  return Object.keys(data.tdd_interest || {}).length > 0 || (Array.isArray(data.tdd_lists) && data.tdd_lists.length > 0);
-}
-function importBrowserWork(source, confirmed, epoch, userId) {
-  if (!confirmed || !["legacy","guest"].includes(source) || !SYNC_READY || !CLOUD ||
-      !isCurrentSession(epoch,userId,CLOUD.sb)) return false;
-  const data = recoveryData(source);
-  // Retain an untouched backup of both inputs before any merge or cloud write.
-  store.set(`tdd_recovery_v1:${encodeURIComponent(userId)}:${Date.now()}`, {
-    source, owner:userId, team:TEAM_ID, at:nowIso(), input:data,
-    before:{interest:cloneCacheValue(interest),lists:cloneCacheValue(lists),recent:cloneCacheValue(recent)},
-  });
-  interest = mergeInterest(interest, remapIdKeys(data.tdd_interest && typeof data.tdd_interest === "object" ? data.tdd_interest : {}).out);
-  lists = mergeLists(lists, Array.isArray(data.tdd_lists) ? data.tdd_lists : []);
-  recent = [...new Set([...recent, ...(Array.isArray(data.tdd_recent) ? data.tdd_recent.map(normId) : [])])].slice(0,7);
-  store.set("tdd_recent",recent);
-  saveInterest(); saveLists();
-  return true;
-}
-function recoveryHtml() {
-  if (!(CLOUD && CLOUD.user)) return "";
-  const sources = [["legacy","Older browser work"],["guest","Signed-out browser work"]].filter(([key]) => hasRecoveryData(key));
-  if (!sources.length) return "";
-  return `<div class="blueprint" style="padding:18px 20px">
-    <h6 style="color:var(--color-accent-700);margin-bottom:12px">Recover browser work</h6>
-    <p class="text-muted" style="font-size:13px;margin-bottom:12px">Older notes and lists have no verified account owner. They stay separate until you confirm they belong to this account. Original browser data is retained.</p>
-    <label for="recover-source">Work to recover</label>
-    <select class="input" id="recover-source">${sources.map(([key,label]) => `<option value="${key}">${label}</option>`).join("")}</select>
-    <label style="display:flex;gap:9px;align-items:start;margin:14px 0;font-size:13px"><input type="checkbox" id="recover-confirm"> <span>I confirm this work belongs to <b>${esc(CLOUD.user.email || CLOUD.user.id)}</b> and want to recover it into this account.</span></label>
-    <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-primary" id="recover-import" disabled>Recover notes and lists</button><button class="btn btn-secondary" id="recover-backup" disabled>Download original backup</button></div>
-    <p class="text-muted" style="font-size:12px;margin-top:12px">Only personal notes, lists and recent properties are imported. Preferences and buy-box settings are included in the backup for manual review; shared team settings are unchanged.</p>
-    <p id="recover-message" role="status" style="font-size:13px;margin-top:12px"></p>
-  </div>`;
-}
-function wireRecovery() {
-  const confirm = $("recover-confirm"); if (!confirm) return;
-  const epoch = AUTH_EPOCH, userId = CLOUD.user.id, client = CLOUD.sb;
-  const current = () => isCurrentSession(epoch,userId,client);
-  confirm.onchange = () => { $("recover-import").disabled = !confirm.checked || !SYNC_READY; $("recover-backup").disabled = !confirm.checked; };
-  $("recover-import").onclick = () => {
-    if (!current()) return;
-    try {
-      const ok = importBrowserWork($("recover-source").value,confirm.checked,epoch,userId);
-      $("recover-message").textContent = ok ? "Recovered into this account. Changes are queued for sync; the original browser data is retained." : "Confirm ownership and wait for this account to finish syncing before recovery.";
-    } catch { $("recover-message").textContent = "Recovery could not be saved. Original browser data is retained; download a backup and retry."; }
-  };
-  $("recover-backup").onclick = () => {
-    if (!current() || !confirm.checked) return;
-    const blob = new Blob([JSON.stringify(recoveryData($("recover-source").value),null,2)],{type:"application/json"});
-    const url = URL.createObjectURL(blob), a = document.createElement("a");
-    a.href = url; a.download = "taxdeed-browser-work-backup.json"; a.click();
-    setTimeout(() => URL.revokeObjectURL(url),0);
-  };
-}
-
 // ---------- settings screen: the person's account + workspace ----------
 function renderSettings() {
   const signedIn = !!(CLOUD && CLOUD.user);
@@ -4311,8 +3864,7 @@ function renderSettings() {
               <div style="font-family:var(--font-heading);font-weight:600;font-size:20px">Full access</div>
               <span class="tag tag-accent">active</span>
             </div>
-            <div class="text-muted" style="font-size:12.5px;margin-bottom:14px">Every county, all dates, the land check, downloads and lists.</div>
-            <div id="sub-detail" style="font-size:13px;margin-bottom:14px">${BILLING ? billingLine() : "Checking your billing&hellip;"}</div>
+            <div class="text-muted" style="font-size:12.5px;margin-bottom:14px">Every county, all dates, the land check, downloads and lists. Billed ${PRICE_MONTHLY}/month or ${PRICE_YEARLY}/year.</div>
             <div style="display:flex;gap:8px;flex-wrap:wrap">
               <button class="btn btn-secondary" id="sub-manage" style="font-size:12.5px;padding:5px 11px">Manage billing</button>
             </div>`
@@ -4326,8 +3878,7 @@ function renderSettings() {
               <button class="btn btn-primary" id="sub-monthly" style="font-size:12.5px;padding:6px 13px">Go monthly &middot; ${PRICE_MONTHLY}/mo</button>
               <button class="btn btn-secondary" id="sub-yearly" style="font-size:12.5px;padding:6px 13px">Go yearly &middot; ${PRICE_YEARLY}/yr</button>
             </div>
-            <div class="text-muted" style="font-size:12px;margin-top:10px">Renews until you cancel. Yearly includes a 30-day money-back guarantee.${PAYMENTS_LIVE ? " Have a promo code? Enter it at checkout." : ""}</div>
-            ${BILLING && BILLING.stripe_customer ? `<button class="btn btn-ghost" id="sub-manage" style="font-size:12.5px;padding:5px 9px;margin-top:8px">Past invoices</button>` : ""}`}
+            <div class="text-muted" style="font-size:12px;margin-top:10px">Yearly includes a 30-day money-back guarantee.${PAYMENTS_LIVE ? " Have a promo code? Enter it at checkout." : ""}</div>`}
         </div>
       </div>
 
@@ -4339,13 +3890,9 @@ function renderSettings() {
         </div>
       </div>
 
-      ${signedIn ? `<div class="blueprint" style="padding:18px 20px"><h6>Account sync</h6><p id="settings-sync-status" role="status">${SYNC_ERROR ? "Some changes could not sync. Your account-scoped browser work is retained for retry." : SYNC_LOADING ? "Loading and syncing this account…" : "Account sync is ready."}</p><button class="btn btn-secondary" id="sync-retry" ${SYNC_LOADING ? "disabled" : ""}>Retry account sync</button></div>` : ""}
-      ${recoveryHtml()}
       ${dataUpdatesHtml()}
     </div>`;
 
-  wireRecovery();
-  const retry = $("sync-retry"); if (retry) retry.onclick = retrySave;
   $("scr-settings").querySelectorAll("[data-theme-mode]").forEach((b) => b.onclick = () => setThemeMode(b.dataset.themeMode));
   const so = $("acct-signout");
   if (so) so.onclick = () => CLOUD.sb.auth.signOut();
@@ -4356,11 +3903,8 @@ function renderSettings() {
   if (ps) ps.onclick = async () => {
     const v = $("pw-new").value;
     if (v.length < 8) { $("pw-msg").textContent = "Use at least 8 characters."; return; }
-    const epoch = AUTH_EPOCH, userId = CLOUD.user.id, client = CLOUD.sb;
     ps.disabled = true;
-    let error;
-    try { ({error} = await client.auth.updateUser({ password: v })); } catch (e) { error = e; }
-    if (!isCurrentSession(epoch,userId,client)) return;
+    const { error } = await CLOUD.sb.auth.updateUser({ password: v });
     ps.disabled = false;
     $("pw-msg").textContent = error ? "Couldn't update the password (" + error.message + ")." : "Password updated.";
     if (!error) { $("pw-new").value = ""; $("pw-box").hidden = true; }
@@ -4373,10 +3917,9 @@ function renderSettings() {
   const sm = $("sub-monthly"); if (sm) sm.onclick = () => startCheckout("monthly");
   const sy = $("sub-yearly");  if (sy) sy.onclick = () => startCheckout("yearly");
   const smg = $("sub-manage"); if (smg) smg.onclick = () => {
-    if (BILLING && BILLING.stripe_customer) return openBilling({ action: "portal" });
-    window.location.href = mailto(`${BRAND} — manage my subscription`);
+    if (STRIPE_PORTAL_URL) window.open(STRIPE_PORTAL_URL, "_blank", "noopener");
+    else window.location.href = mailto(`${BRAND} — manage my subscription`);
   };
-  if (signedIn && !BILLING) refreshPlan();
 }
 
 // ---------- exports ----------
@@ -4457,9 +4000,7 @@ function initTheme() {
   // afterSignedIn instead).
   initCloud().then(async () => {
     if (!authFromLink || !CLOUD) return;
-    const epoch = AUTH_EPOCH, client = CLOUD.sb;
-    const { data } = await client.auth.getSession();
-    if (AUTH_EPOCH !== epoch || !CLOUD || CLOUD.sb !== client) return;
+    const { data } = await CLOUD.sb.auth.getSession();
     if (!(data && data.session)) openAuth(authFromLink);
   });
   // Every "Upgrade" chip routes through startCheckout (signup first if needed).
