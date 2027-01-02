@@ -2675,7 +2675,7 @@ function lotIds(p) {
   if (county === "leon" && bare.length === 11) ids.push(bare.slice(0, 6) + "  " + bare.slice(6));
   if (county === "pinellas") { const t = raw.split("-"); if (t.length === 6) ids.push([t[2], t[1], t[0], ...t.slice(3)].join(" ")); }
   // Lehigh Acres: the state adds the quarter section (L1 to L4) and drops two zeros.
-  const lehigh = county === "lee" && /^(\d{6})(\d{2})00(\d{3})(\d{4})$/.exec(bare);
+  const lehigh = county === "lee" && /^(\d{6})(\d{2})00(\d{3})(\w{4})$/.exec(bare);
   if (lehigh) for (const n of [1, 2, 3, 4]) ids.push(`${lehigh[1]}L${n}${lehigh[2]}${lehigh[3]}${lehigh[4]}`);
   return [...new Set(ids)].filter(Boolean);
 }
