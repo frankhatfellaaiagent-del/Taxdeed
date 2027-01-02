@@ -62,6 +62,9 @@ test("a subscriber opens a property, sees its lot lines, and gets a road answer"
     assert.match(text, /not a survey/); assert.doesNotMatch(text, /Access: (not checked|couldn.t read)/);
     await page.getByText(/Access: /).first().scrollIntoViewIfNeeded(); await shot(page, placed ? "land-check" : "land-check-no-address");
   }
+  await page.setViewportSize({ width: 390, height: 844 });
+  assert.equal(await page.evaluate(() => [...document.querySelectorAll("#scr-detail a, #scr-detail button, #scr-detail h3")].filter((e) => e.offsetParent && e.getBoundingClientRect().right > innerWidth).length), 0, "something runs off a phone screen");
+  await shot(page, "property-phone"); await page.setViewportSize({ width: 1280, height: 900 });
   // Lot lines turning up while someone types must not take the cursor away.
   await page.route("**/Florida_Statewide_Cadastral/**", async (r) => { await new Promise((ok) => setTimeout(ok, 1500)); await r.continue(); });
   await page.evaluate(() => { const p = DATA.filter((x) => !x.redeemed && x.county === "Polk" && x.lat != null && !x.geometry)[0]; openParcel(p.id, [p.id], "dashboard"); });

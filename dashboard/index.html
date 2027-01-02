@@ -3110,12 +3110,12 @@ function renderDetail() {
                 ? `<a href="${esc(href)}" target="_blank" rel="noopener" style="font-size:14px;white-space:nowrap;display:inline-flex;align-items:center;gap:5px">${esc(linkLabel)} ${LINK_SVG}</a>`
                 : `<button class="lnk" data-research-run="${key}" style="background:none;border:none;cursor:pointer;color:var(--gold-ink);font-size:14px;font-weight:500;white-space:nowrap;padding:0;display:inline-flex;align-items:center;gap:5px">${esc(linkLabel)} ${LINK_SVG}</button>`;
               const clickable = key !== "landCheck";
-              return `<div style="display:flex;align-items:center;gap:14px;padding:14px 0;${first ? "" : "border-top:1px solid var(--line)"}">
+              return `<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:14px 0;${first ? "" : "border-top:1px solid var(--line)"}">
                 <span style="width:40px;height:40px;border-radius:12px;background:var(--chip);display:grid;place-items:center;color:var(--ink2);flex:none">${icon}</span>
-                <span style="flex:1;font-size:16px;font-weight:500">${label}</span>
-                <span ${clickable ? `data-research-cycle="${key}" role="button" tabindex="0" title="Click to change" style="cursor:pointer;` : "style=\""}display:inline-flex;align-items:center;gap:8px;font-size:14px;color:${st.ink}">
-                  <span style="width:20px;height:20px;border-radius:50%;background:${st.bg};color:#fff;display:inline-grid;place-items:center;font-size:12px;font-weight:700">${st.sym}</span>${st.label}</span>
-                <span style="margin-left:18px">${link}</span></div>`;
+                <span style="flex:1;white-space:nowrap;font-size:16px;font-weight:500">${label}</span>
+                <span ${clickable ? `data-research-cycle="${key}" role="button" tabindex="0" title="Click to change" style="cursor:pointer;` : "style=\""}display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-size:14px;color:${st.ink}">
+                  <span style="width:20px;height:20px;flex:none;border-radius:50%;background:${st.bg};color:#fff;display:inline-grid;place-items:center;font-size:12px;font-weight:700">${st.sym}</span>${st.label}</span>
+                <span style="margin-left:auto;padding-left:4px">${link}</span></div>`;
             };
             const ICO_DOC = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h6"></path></svg>';
             const ICO_SEARCH = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path></svg>';
