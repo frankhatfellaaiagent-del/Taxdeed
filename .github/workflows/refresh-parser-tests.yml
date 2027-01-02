@@ -1,0 +1,22 @@
+name: Refresh parser tests
+
+# Offline checks of what the nightly refresh is allowed to save. Never runs the
+# refresh itself.
+on:
+  pull_request:
+    paths: ["scraper/**", "tests/**.py", ".github/workflows/refresh-parser-tests.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  parser-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: python -m unittest discover -s tests -p "test_*.py" -v
